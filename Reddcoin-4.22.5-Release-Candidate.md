@@ -1,0 +1,3 @@
+# Reddcoin 4.22.5 Release Candidate
+
+This document outlines some of the upcoming Reddcoin Core 4.22.5 release features.
