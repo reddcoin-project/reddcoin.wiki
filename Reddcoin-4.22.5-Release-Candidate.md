@@ -9,9 +9,10 @@ The various components that make up Reddcoin have been incorporated into code to
 
 ## Features
 
-### UI
+### GUI
 
 - Staking Probability Tab
+![Screenshot_2023-10-10_11-12-10](https://github.com/reddcoin-project/reddcoin-0.22/assets/10765021/dd638e51-4762-4310-9c99-cfa0192db425)
 - UI changes to display Staking (Icons, Information, Control)
 - Version Checking / New release available
 - UI notification if attempting to stake during IBD (Initial Blockchain Download)
