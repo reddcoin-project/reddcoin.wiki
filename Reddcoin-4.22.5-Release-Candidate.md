@@ -9,6 +9,8 @@ The various components that make up Reddcoin have been incorporated into code to
 
 ## Features
 
+With the release of 4.22.5, a number of new features have been included into the core code.
+
 ### GUI
 
 - Staking Probability Tab
@@ -59,6 +61,7 @@ The various components that make up Reddcoin have been incorporated into code to
 - Include multi language seed phases support Bip39
 - Include Bip44 (coin purpose) wallets
 - add getinterest RPC command
+- add gethdwalletinfo RPC command
 - add -stakenotify to get external stake notifications 
 - Staking of multiple wallets
 - Settings to select which wallets to stake on start up
