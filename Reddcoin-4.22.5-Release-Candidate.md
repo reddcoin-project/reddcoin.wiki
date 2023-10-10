@@ -9,22 +9,28 @@ The various components that make up Reddcoin have been incorporated into code to
 
 ## Features
 
-- Stake modifier Cache
+### UI
+
 - Staking Probability Tab
 - UI changes to display Staking (Icons, Information, Control)
-- Version Checking / New release available (UI, RPC)
-- Additional logging categories for POS and Staking
+- Version Checking / New release available
 - UI notification if attempting to stake during IBD (Initial Blockchain Download)
-- Add CLTV 
-- Add Height in Coinbase
 - Add social channel links into UI
-- Include Bip39 (seed phase) wallets
-- Include multi language seed phases support Bip39
-- Include Bip44 (coin purpose) wallets
 - Statusbar wallet icon to display wallet type (bip32, 39, 44).
 - Include create/restore wallet wizard
 - UI changes to display staking information in Tab
 - UI changes to display staking status in Status bar
+
+### Core
+
+- Stake modifier Cache
+- Additional logging categories for POS and Staking
+- Version Checking / New release available
+- Add CLTV 
+- Add Height in Coinbase
+- Include Bip39 (seed phase) wallets
+- Include multi language seed phases support Bip39
+- Include Bip44 (coin purpose) wallets
 - add getinterest RPC command
 - add -stakenotify to get external stake notifications 
 - Staking of multiple wallets
