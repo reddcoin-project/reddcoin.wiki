@@ -31,7 +31,7 @@ Core should also work on most other Unix-like systems but is not as
 frequently tested on them.  It is not recommended to use Reddcoin Core on
 unsupported systems.
 
-Windows binaries are provided for 64bit systems only.
+Support for Windows 32bit systems has been depreciated. Binaries are provided for Windows 64bit systems only.
 
 From Reddcoin Core 4.22.0 onwards, macOS versions earlier than 10.12 are no
 longer supported. Additionally, Reddcoin Core does not yet change appearance
