@@ -2,6 +2,8 @@
 
 ## Upgrading from 3.10.x
 
+### Installation
+
 ### Blockchain
 
 ### Wallet
