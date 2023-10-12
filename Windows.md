@@ -1,0 +1,1 @@
+Notes specific to Microsoft Windows ReddCoin Core wallet.
