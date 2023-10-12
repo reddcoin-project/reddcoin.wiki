@@ -9,8 +9,11 @@ or `reddcoind`/`reddcoin-qt` (on Linux).
 
 The first time you run Reddcoin version 4.22.x or newer,
 
-1. The txindex db will be migrated the first time you run 4.22.x or newer, which may take up to a few hours. Your node will not be functional until this migration completes.
-2. The chainstate database will be converted to a new format, which will take anywhere from a few minutes to half an hour, depending on the speed of your machine.
+1. The chainstate UTXO database will be converted to a new format, which will take anywhere from a few minutes to half an hour, depending on the speed of your machine.
+2. The txindex db will need to be migrated the first time you run 4.22.x or newer, which may take up to a few hours. Your node will not be functional until this migration completes.
+
+2023-10-11T07:18:45Z : Corrupted block database detected.
+Please restart with -reindex or -reindex-chainstate to recover.
 
 Upgrading directly from a version of Reddcoin Core that has reached its EOL is
 possible, but it might take some time if the data directory needs to be migrated. Old
