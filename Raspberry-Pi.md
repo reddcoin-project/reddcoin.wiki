@@ -1,1 +1,1 @@
-Guide for installing and running Reddcoin 
+# Getting Started with Raspberry Pi
