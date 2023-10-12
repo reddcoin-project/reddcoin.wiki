@@ -1,0 +1,1 @@
+Guide for installing and running Reddcoin 
