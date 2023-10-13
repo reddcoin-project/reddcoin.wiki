@@ -3,4 +3,5 @@
 + [Getting Started](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Getting-Started)
 + [Encountering Issues](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Encountering-Issues)
 + [Raspberry Pi](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Raspberry-Pi)
++ [Windows](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Windows)
 
