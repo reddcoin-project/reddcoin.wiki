@@ -1,1 +1,1 @@
-1.[Home]([https://github.com/reddcoin-project/](https://github.com/reddcoin-project/)reddcoin-0.22/wiki)
+1.[Home](https://github.com/reddcoin-project/reddcoin-0.22/wiki)
