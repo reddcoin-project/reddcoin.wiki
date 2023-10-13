@@ -1,2 +1,3 @@
-1. [Home](https://github.com/reddcoin-project/reddcoin-0.22/wiki)
+1.[Home](https://github.com/reddcoin-project/reddcoin-0.22/wiki)
 + [Getting Started](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Getting-Started)
++ [Encountering Issues](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Encountering-Problems)
