@@ -2,7 +2,8 @@
 
 Which Raspberry Pi to use.
 
-Early testing has shown that while Reddcoin Core has been compiled to run on ARM 32 and 64 bit devices, mileage will vary as to the behaviour and performance.
+Early testing has shown that while Reddcoin Core has been compiled to run on both ARM 32 and 64 bit devices, mileage will vary as to the behaviour and performance of the Core wallet.
+
 
 ## Raspberry Pi 4 B
 [Cortex-A72 (ARM v8) 64-bit, 1GB/2GB/4GB/8GB]
