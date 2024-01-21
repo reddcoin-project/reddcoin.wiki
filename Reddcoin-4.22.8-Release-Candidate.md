@@ -1,15 +1,15 @@
-# Reddcoin 4.22.5 Release Candidate Guide
+# Reddcoin 4.22.8 Release Candidate Guide
 
-This document outlines some of the upcoming Reddcoin Core 4.22.5 release features.
+This document outlines some of the features in the Reddcoin Core 4.22.8 release.
 
 ## History
 
-Reddcoin 4.22.5 is a rebase of Reddcoin code onto a fork of Bitcoin v22.0 Core.  
+Reddcoin 4.22.8 is a rebase of Reddcoin code onto a fork of Bitcoin v22.0 Core.  
 The various components that make up Reddcoin have been incorporated into code to improve the over all user experience and improve the security of user funds.
 
 ## Features
 
-With the release of 4.22.5, a number of new features have been included into the core code.
+With the release of 4.22.8, a number of new features have been included into the core code.
 
 ### GUI
 
