@@ -1,4 +1,4 @@
-# Reddcoin 4.22.8 Release Candidate Guide
+# Reddcoin 4.22.8 Feature Guide
 
 This document outlines some of the features available in the Reddcoin Core 4.22.8 release.
 
