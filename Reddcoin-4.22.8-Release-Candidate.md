@@ -1,6 +1,6 @@
 # Reddcoin 4.22.8 Release Candidate Guide
 
-This document outlines some of the features in the Reddcoin Core 4.22.8 release.
+This document outlines some of the features available in the Reddcoin Core 4.22.8 release.
 
 ## History
 
@@ -13,8 +13,8 @@ With the release of 4.22.8, a number of new features have been included into the
 
 ### GUI
 
-- Staking Probability Tab
-
+- Staking Probability Tab  
+The tab allows a user to visualise the probability of each UTXO (unspent transaction) to stake
 ![Staking Probability Tab](https://github.com/reddcoin-project/reddcoin-0.22/assets/10765021/dd638e51-4762-4310-9c99-cfa0192db425)
 - Statusbar changes to display Staking (Icons, Information, Control)
 
@@ -36,7 +36,8 @@ With the release of 4.22.8, a number of new features have been included into the
 ![Screenshot_2023-10-10_11-23-24](https://github.com/reddcoin-project/reddcoin-0.22/assets/10765021/b3b15976-7a91-42f4-94ed-b0c79ebc34a4)
 ![Screenshot_2023-10-10_11-24-05](https://github.com/reddcoin-project/reddcoin-0.22/assets/10765021/3527c94f-7161-43b5-adba-86efea4fc0d3)
 
-- Include create/restore wallet wizard
+- Include create/restore wallet wizard  
+A simple wizard to step a user through the creation or restoration of a wallet
 
 ![Screenshot_2023-10-10_11-25-37](https://github.com/reddcoin-project/reddcoin-0.22/assets/10765021/bc98a13b-4cba-43f9-bf08-2760ef40ae85)
 
@@ -52,7 +53,8 @@ With the release of 4.22.8, a number of new features have been included into the
 
 ### Core
 
-- Stake modifier Cache
+- Stake modifier Cache  
+The stakemodifiercache reduces the computational overhead and calls on a cache lookup before calculating a result  
 - Additional logging categories for POS and Staking
 - Version Checking / New release available
 - Add CLTV 
@@ -60,9 +62,13 @@ With the release of 4.22.8, a number of new features have been included into the
 - Include Bip39 (seed phase) wallets
 - Include multi language seed phases support Bip39
 - Include Bip44 (coin purpose) wallets
-- add getinterest RPC command
-- add gethdwalletinfo RPC command
+- New RPC calls
+  - add getinterest RPC command
+  - add gethdwalletinfo RPC command
 - add -stakenotify to get external stake notifications 
-- Staking of multiple wallets
-- Settings to select which wallets to stake on start up
+Allows a user to poll an external application with staking notifications
+- Staking of multiple wallets  
+While the wallet supports loading multiple wallets, it also allows a user to selectively determine which of those wallets will stake.
+- Settings to select which wallets to stake on start up  
+Save staking setting to determine which wallets will stake during start-up.
 
