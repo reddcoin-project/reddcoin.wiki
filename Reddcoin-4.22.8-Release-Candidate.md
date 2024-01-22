@@ -57,11 +57,14 @@ A simple wizard to step a user through the creation or restoration of a wallet
 The stakemodifiercache reduces the computational overhead and calls on a cache lookup before calculating a result  
 - Additional logging categories for POS and Staking
 - Version Checking / New release available
-- Add CLTV 
-- Add Height in Coinbase
-- Include Bip39 (seed phase) wallets
-- Include multi language seed phases support Bip39
-- Include Bip44 (coin purpose) wallets
+- Consensus
+  - Add CLTV 
+  - Add Height in Coinbase
+  - Segwit to be activated in the near future
+- HD Wallets
+  - Include Bip39 (seed phase) wallets
+  - Include Bip44 (coin purpose) wallets
+  - Include multi language seed phases support Bip39, Bip44
 - New RPC calls
   - add getinterest RPC command
   - add gethdwalletinfo RPC command
