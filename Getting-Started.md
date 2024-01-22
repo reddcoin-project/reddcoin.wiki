@@ -1,4 +1,4 @@
-# Getting Started with 4.22.5
+# Getting Started with 4.22.x
 
 ## Upgrading from 3.10.x
 
