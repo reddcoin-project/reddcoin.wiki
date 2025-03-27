@@ -3,6 +3,8 @@
 + [Redd Team Meetings](https://github.com/reddcoin-project/reddcoin/wiki/ReddCoin-Team-Meetings-%E2%80%90-Public)
 
 ## Reddid
++ [Home]()
++ [Introduction]()
 + [Redd Identity & Social Tipping Project 2025](https://github.com/reddcoin-project/reddcoin/wiki/Redd-Identity-&-Social-Tipping-Project)
 + [Getting Started](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Getting-Started-Reddid)
 
