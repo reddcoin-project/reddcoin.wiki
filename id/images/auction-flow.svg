@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500">
+  <!-- Background -->
+  <rect width="900" height="500" fill="#f8f9fa" rx="8" ry="8"/>
+  
+  <!-- Title -->
+  <text x="450" y="30" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" font-weight="bold" fill="#333">ReddID Auction System Flow</text>
+  
+  <!-- Auction States -->
+  <!-- Pending State -->
+  <rect x="100" y="100" width="120" height="60" rx="5" ry="5" fill="#e6f7ff" stroke="#1890ff" stroke-width="2"/>
+  <text x="160" y="135" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1890ff">Pending</text>
+  
+  <!-- Active State -->
+  <rect x="300" y="100" width="120" height="60" rx="5" ry="5" fill="#fff1f0" stroke="#ff4d4f" stroke-width="2"/>
+  <text x="360" y="135" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#ff4d4f">Active</text>
+  
+  <!-- Ended State -->
+  <rect x="500" y="100" width="120" height="60" rx="5" ry="5" fill="#f6ffed" stroke="#52c41a" stroke-width="2"/>
+  <text x="560" y="135" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#52c41a">Ended</text>
+  
+  <!-- Finalized State -->
+  <rect x="700" y="100" width="120" height="60" rx="5" ry="5" fill="#f9f0ff" stroke="#722ed1" stroke-width="2"/>
+  <text x="760" y="135" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#722ed1">Finalized</text>
+  
+  <!-- Canceled State -->
+  <rect x="300" y="220" width="120" height="60" rx="5" ry="5" fill="#fff2e8" stroke="#fa8c16" stroke-width="2"/>
+  <text x="360" y="255" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#fa8c16">Canceled</text>
+  
+  <!-- Arrows -->
+  <!-- Pending to Active -->
+  <path d="M220,130 L300,130" stroke="#333" stroke-width="2" fill="none"/>
+  <polygon points="295,125 305,130 295,135" fill="#333"/>
+  <text x="260" y="120" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#666">First Bid</text>
+  
+  <!-- Active to Ended -->
+  <path d="M420,130 L500,130" stroke="#333" stroke-width="2" fill="none"/>
+  <polygon points="495,125 505,130 495,135" fill="#333"/>
+  <text x="460" y="120" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#666">Time Expires</text>
+  
+  <!-- Ended to Finalized -->
+  <path d="M620,130 L700,130" stroke="#333" stroke-width="2" fill="none"/>
+  <polygon points="695,125 705,130 695,135" fill="#333"/>
+  <text x="660" y="120" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#666">Finalize</text>
+  
+  <!-- Pending to Canceled -->
+  <path d="M160,160 L160,250 L300,250" stroke="#333" stroke-width="2" fill="none"/>
+  <polygon points="295,245 305,250 295,255" fill="#333"/>
+  <text x="220" y="240" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#666">Cancel (No Bids)</text>
+  
+  <!-- Active to Canceled -->
+  <path d="M360,160 L360,220" stroke="#333" stroke-width="2" fill="none"/>
+  <polygon points="355,215 360,225 365,215" fill="#333"/>
+  <text x="425" y="190" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#666">Cancel (Creator Only)</text>
+  
+  <!-- Auction Process Details -->
+  <!-- User Actions -->
+  <rect x="100" y="320" width="700" height="140" rx="5" ry="5" fill="#fff" stroke="#d9d9d9" stroke-width="2"/>
+  <text x="450" y="345" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#333">Auction Process Details</text>
+  
+  <!-- Creation -->
+  <rect x="120" y="360" width="150" height="90" rx="5" ry="5" fill="#e6f7ff" stroke="#1890ff" stroke-width="1"/>
+  <text x="195" y="380" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1890ff">Creation</text>
+  <text x="195" y="400" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">- Set Reserve Price</text>
+  <text x="195" y="420" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">- Set Duration</text>
+  <text x="195" y="440" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">- Record on Blockchain</text>
+  
+  <!-- Bidding -->
+  <rect x="290" y="360" width="150" height="90" rx="5" ry="5" fill="#fff1f0" stroke="#ff4d4f" stroke-width="1"/>
+  <text x="365" y="380" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#ff4d4f">Bidding</text>
+  <text x="365" y="400" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">- Min Increment 5%</text>
+  <text x="365" y="420" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">- Deposit Required</text>
+  <text x="365" y="440" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">- Anti-Sniping (24h)</text>
+  
+  <!-- Settlement -->
+  <rect x="460" y="360" width="150" height="90" rx="5" ry="5" fill="#f6ffed" stroke="#52c41a" stroke-width="1"/>
+  <text x="535" y="380" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#52c41a">Settlement</text>
+  <text x="535" y="400" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">- Winner Determination</text>
+  <text x="535" y="420" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">- Fee Distribution</text>
+  <text x="535" y="440" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">- Refund Losing Bids</text>
+  
+  <!-- Ownership -->
+  <rect x="630" y="360" width="150" height="90" rx="5" ry="5" fill="#f9f0ff" stroke="#722ed1" stroke-width="1"/>
+  <text x="705" y="380" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#722ed1">Ownership</text>
+  <text x="705" y="400" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">- ID Registration</text>
+  <text x="705" y="420" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">- Profile Creation</text>
+  <text x="705" y="440" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">- Renewal Required</text>
+  
+  <!-- Legend -->
+  <rect x="100" y="470" width="700" height="20" rx="3" ry="3" fill="#f0f0f0" stroke="#d9d9d9" stroke-width="1"/>
+  <text x="450" y="485" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#666">Auction lifecycle states apply to both Namespace auctions and User ID auctions</text>
+</svg>

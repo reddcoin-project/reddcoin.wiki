@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#f8f9fa" rx="8" ry="8"/>
+  
+  <!-- Title -->
+  <text x="400" y="30" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" font-weight="bold" fill="#333">Namespace Integration Diagram</text>
+  
+  <!-- Namespace Level -->
+  <rect x="100" y="70" width="600" height="100" rx="5" ry="5" fill="#e6f7ff" stroke="#1890ff" stroke-width="2"/>
+  <text x="400" y="95" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1890ff">Namespace Layer</text>
+  
+  <!-- Example Namespaces -->
+  <rect x="130" y="110" width="100" height="40" rx="3" ry="3" fill="#ffffff" stroke="#1890ff" stroke-width="1"/>
+  <text x="180" y="135" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#333">.redd</text>
+  
+  <rect x="250" y="110" width="100" height="40" rx="3" ry="3" fill="#ffffff" stroke="#1890ff" stroke-width="1"/>
+  <text x="300" y="135" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#333">.crypto</text>
+  
+  <rect x="370" y="110" width="100" height="40" rx="3" ry="3" fill="#ffffff" stroke="#1890ff" stroke-width="1"/>
+  <text x="420" y="135" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#333">.dev</text>
+  
+  <rect x="490" y="110" width="100" height="40" rx="3" ry="3" fill="#ffffff" stroke="#1890ff" stroke-width="1"/>
+  <text x="540" y="135" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#333">.game</text>
+  
+  <rect x="610" y="110" width="60" height="40" rx="3" ry="3" fill="#ffffff" stroke="#1890ff" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="640" y="135" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#333">...</text>
+  
+  <!-- Rules & Configuration Layer -->
+  <rect x="100" y="190" width="600" height="100" rx="5" ry="5" fill="#fff1f0" stroke="#ff4d4f" stroke-width="2"/>
+  <text x="400" y="215" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#ff4d4f">Rules and Configuration Layer</text>
+  
+  <!-- Configuration boxes -->
+  <rect x="120" y="230" width="175" height="50" rx="3" ry="3" fill="#ffffff" stroke="#ff4d4f" stroke-width="1"/>
+  <text x="207" y="250" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">Character Rules</text>
+  <text x="207" y="270" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#666">(a-z, 0-9, symbols)</text>
+  
+  <rect x="310" y="230" width="175" height="50" rx="3" ry="3" fill="#ffffff" stroke="#ff4d4f" stroke-width="1"/>
+  <text x="397" y="250" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">Auction Parameters</text>
+  <text x="397" y="270" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#666">(duration, deposit, increment)</text>
+  
+  <rect x="500" y="230" width="175" height="50" rx="3" ry="3" fill="#ffffff" stroke="#ff4d4f" stroke-width="1"/>
+  <text x="587" y="250" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">Revenue Model</text>
+  <text x="587" y="270" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#666">(burn, nodes, dev, owner)</text>
+  
+  <!-- User ID Layer -->
+  <rect x="100" y="310" width="600" height="150" rx="5" ry="5" fill="#f6ffed" stroke="#52c41a" stroke-width="2"/>
+  <text x="400" y="335" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#52c41a">User ID Layer</text>
+  
+  <!-- User IDs under .redd -->
+  <rect x="120" y="355" width="130" height="90" rx="3" ry="3" fill="#ffffff" stroke="#52c41a" stroke-width="1"/>
+  <text x="185" y="375" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#52c41a">.redd IDs</text>
+  <text x="185" y="395" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">alice.redd</text>
+  <text x="185" y="415" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">bob.redd</text>
+  <text x="185" y="435" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">company.redd</text>
+  
+  <!-- User IDs under .crypto -->
+  <rect x="260" y="355" width="130" height="90" rx="3" ry="3" fill="#ffffff" stroke="#52c41a" stroke-width="1"/>
+  <text x="325" y="375" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#52c41a">.crypto IDs</text>
+  <text x="325" y="395" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">wallet.crypto</text>
+  <text x="325" y="415" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">exchange.crypto</text>
+  <text x="325" y="435" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">defi.crypto</text>
+  
+  <!-- User IDs under .dev -->
+  <rect x="400" y="355" width="130" height="90" rx="3" ry="3" fill="#ffffff" stroke="#52c41a" stroke-width="1"/>
+  <text x="465" y="375" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#52c41a">.dev IDs</text>
+  <text x="465" y="395" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">github.dev</text>
+  <text x="465" y="415" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">code.dev</text>
+  <text x="465" y="435" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">api.dev</text>
+  
+  <!-- User IDs under .game -->
+  <rect x="540" y="355" width="130" height="90" rx="3" ry="3" fill="#ffffff" stroke="#52c41a" stroke-width="1"/>
+  <text x="605" y="375" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#52c41a">.game IDs</text>
+  <text x="605" y="395" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">player.game</text>
+  <text x="605" y="415" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">team.game</text>
+  <text x="605" y="435" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">guild.game</text>
+  
+  <!-- ReddID Cross-Namespace Identity Layer -->
+  <rect x="100" y="480" width="600" height="100" rx="5" ry="5" fill="#f9f0ff" stroke="#722ed1" stroke-width="2"/>
+  <text x="400" y="500" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#722ed1">ReddID Identity Layer</text>
+  
+  <!-- ReddID boxes -->
+  <rect x="120" y="510" width="275" height="50" rx="3" ry="3" fill="#ffffff" stroke="#722ed1" stroke-width="1"/>
+  <text x="257" y="535" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#333">Cross-Namespace Resolution</text>
+  <text x="257" y="555" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#666">alice@reddid → alice.redd, alice.dev, etc.</text>
+  
+  <rect x="410" y="510" width="275" height="50" rx="3" ry="3" fill="#ffffff" stroke="#722ed1" stroke-width="1"/>
+  <text x="547" y="535" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#333">Reputation and Social Graph</text>
+  <text x="547" y="555" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#666">Connections, Verification, Scoring</text>
+  
+  <!-- Arrows connecting layers -->
+  <!-- Namespace to Rules -->
+  <line x1="180" y1="150" x2="180" y2="230" stroke="#333" stroke-width="1.5" stroke-dasharray="5,2"/>
+  <line x1="300" y1="150" x2="300" y2="230" stroke="#333" stroke-width="1.5" stroke-dasharray="5,2"/>
+  <line x1="420" y1="150" x2="420" y2="230" stroke="#333" stroke-width="1.5" stroke-dasharray="5,2"/>
+  <line x1="540" y1="150" x2="540" y2="230" stroke="#333" stroke-width="1.5" stroke-dasharray="5,2"/>
+  
+  <!-- Rules to User IDs -->
+  <line x1="180" y1="280" x2="180" y2="355" stroke="#333" stroke-width="1.5" stroke-dasharray="5,2"/>
+  <line x1="300" y1="280" x2="300" y2="355" stroke="#333" stroke-width="1.5" stroke-dasharray="5,2"/>
+  <line x1="420" y1="280" x2="420" y2="355" stroke="#333" stroke-width="1.5" stroke-dasharray="5,2"/>
+  <line x1="540" y1="280" x2="540" y2="355" stroke="#333" stroke-width="1.5" stroke-dasharray="5,2"/>
+  
+  <!-- User IDs to ReddID -->
+  <line x1="180" y1="435" x2="180" y2="510" stroke="#333" stroke-width="1.5" stroke-dasharray="5,2"/>
+  <line x1="300" y1="435" x2="300" y2="510" stroke="#333" stroke-width="1.5" stroke-dasharray="5,2"/>
+  <line x1="420" y1="435" x2="420" y2="510" stroke="#333" stroke-width="1.5" stroke-dasharray="5,2"/>
+  <line x1="540" y1="435" x2="540" y2="510" stroke="#333" stroke-width="1.5" stroke-dasharray="5,2"/>
+  
+  <!-- ReddID Cross Links -->
+  <path d="M257 560 L347 560 Q357 560 357 550 L357 480 Q357 470 367 470 L440 470" stroke="#722ed1" stroke-width="1" fill="none" stroke-dasharray="3,2"/>
+  <path d="M547 560 L637 560 Q647 560 647 550 L647 480 Q647 470 637 470 L560 470" stroke="#722ed1" stroke-width="1" fill="none" stroke-dasharray="3,2"/>
+</svg>

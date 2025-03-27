@@ -1,0 +1,285 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000">
+  <!-- Background -->
+  <rect width="1500" height="1000" fill="#f8f9fa" />
+  
+  <!-- Styles -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333" />
+    </marker>
+    
+    <marker id="circle" markerWidth="8" markerHeight="8" refX="4" refY="4">
+      <circle cx="4" cy="4" r="4" fill="#333" />
+    </marker>
+    
+    <style>
+      .entity {
+        fill: #e0f0ff;
+        stroke: #3182bd;
+        stroke-width: 2;
+        rx: 8;
+        ry: 8;
+      }
+      
+      .title {
+        font-family: Arial, sans-serif;
+        font-size: 16px;
+        font-weight: bold;
+        text-anchor: middle;
+      }
+      
+      .attribute {
+        font-family: Arial, sans-serif;
+        font-size: 13px;
+        text-anchor: start;
+      }
+      
+      .pk {
+        font-weight: bold;
+      }
+      
+      .fk {
+        font-style: italic;
+      }
+      
+      .relationship {
+        stroke: #333;
+        stroke-width: 2;
+        fill: none;
+        marker-end: url(#arrow);
+      }
+      
+      .one-to-one {
+        stroke: #333;
+        stroke-width: 2;
+        fill: none;
+        marker-start: url(#circle);
+        marker-end: url(#arrow);
+      }
+      
+      .many-to-many {
+        stroke: #333;
+        stroke-width: 2;
+        fill: none;
+        marker-start: url(#arrow);
+        marker-end: url(#arrow);
+      }
+      
+      .one-to-many {
+        stroke: #333;
+        stroke-width: 2;
+        fill: none;
+        marker-start: url(#circle);
+        marker-end: url(#arrow);
+      }
+      
+      .many-to-one {
+        stroke: #333;
+        stroke-width: 2;
+        fill: none;
+        marker-end: url(#circle);
+      }
+      
+      .legend-box {
+        fill: #f0f0f0;
+        stroke: #999;
+        stroke-width: 1;
+        rx: 5;
+        ry: 5;
+      }
+      
+      .legend-title {
+        font-family: Arial, sans-serif;
+        font-size: 14px;
+        font-weight: bold;
+        text-anchor: middle;
+      }
+      
+      .legend-text {
+        font-family: Arial, sans-serif;
+        font-size: 12px;
+        text-anchor: start;
+      }
+    </style>
+  </defs>
+  
+  <!-- Title -->
+  <text x="750" y="40" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">ReddID Database Entity Relationship Model</text>
+  
+  <!-- Legend Box-->
+  <rect class="legend-box" x="50" y="800" width="300" height="180" />
+  <text class="legend-title" x="200" y="820">Legend</text>
+  
+  <!-- Legend - Entity Box -->
+  <rect x="60" y="830" width="30" height="20" fill="#e0f0ff" stroke="#3182bd" stroke-width="2" rx="3" ry="3" />
+  <text class="legend-text" x="130" y="845">Entity</text>
+  
+  <!-- Legend - Primary Key -->
+  <text class="legend-text pk" x="60" y="870">attribute</text>
+  <text class="legend-text" x="130" y="870">Primary Key (PK)</text>
+  
+  <!-- Legend - Foreign Key -->
+  <text class="legend-text fk" x="60" y="890">attribute</text>
+  <text class="legend-text" x="130" y="890">Foreign Key (FK)</text>
+  
+  <!-- Legend - Relationship Types -->
+  <line x1="60" y1="910" x2="110" y2="910" stroke="#333" stroke-width="2" marker-start="url(#circle)" marker-end="url(#arrow)" />
+  <text class="legend-text" x="130" y="915">One-to-Many</text>
+  
+  <line x1="60" y1="930" x2="100" y2="930" stroke="#333" stroke-width="2" marker-start="url(#circle)" marker-end="url(#circle)" />
+  <text class="legend-text" x="130" y="935">One-to-One</text>
+  
+  <line x1="70" y1="950" x2="110" y2="950" stroke="#333" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+  <text class="legend-text" x="130" y="955">Many-to-Many</text>
+  
+  <line x1="70" y1="970" x2="100" y2="970" stroke="#333" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#circle)" />
+  <text class="legend-text" x="130" y="975">Many-to-One</text>
+  
+  <!-- Namespace Entity -->
+  <rect class="entity" x="100" y="100" width="240" height="240" />
+  <line x1="100" y1="130" x2="340" y2="130" stroke="#3182bd" stroke-width="2" />
+  <text class="title" x="220" y="120">Namespace</text>
+  <text class="attribute pk" x="110" y="150">id (PK)</text>
+  <text class="attribute" x="110" y="170">owner</text>
+  <text class="attribute" x="110" y="190">allow_numbers</text>
+  <text class="attribute" x="110" y="210">allow_hyphens</text>
+  <text class="attribute" x="110" y="230">allow_underscores</text>
+  <text class="attribute" x="110" y="250">min_length</text>
+  <text class="attribute" x="110" y="270">max_length</text>
+  <text class="attribute" x="110" y="290">renewal_period</text>
+  <text class="attribute" x="110" y="310">grace_period</text>
+  <text class="attribute" x="110" y="330">configHash</text>
+  
+  <!-- PricingTier Entity -->
+  <rect class="entity" x="100" y="400" width="240" height="120" />
+  <line x1="100" y1="430" x2="340" y2="430" stroke="#3182bd" stroke-width="2" />
+  <text class="title" x="220" y="420">PricingTier</text>
+  <text class="attribute pk" x="110" y="450">namespaceId (PK, FK)</text>
+  <text class="attribute pk" x="110" y="470">minLength (PK)</text>
+  <text class="attribute" x="110" y="490">minPrice</text>
+  
+  <!-- UserID Entity -->
+  <rect class="entity" x="480" y="100" width="240" height="200" />
+  <line x1="480" y1="130" x2="720" y2="130" stroke="#3182bd" stroke-width="2" />
+  <text class="title" x="600" y="120">UserID</text>
+  <text class="attribute pk" x="490" y="150">name (PK)</text>
+  <text class="attribute pk" x="490" y="170">namespaceId (PK, FK)</text>
+  <text class="attribute" x="490" y="190">owner</text>
+  <text class="attribute" x="490" y="210">registrationTime</text>
+  <text class="attribute" x="490" y="230">expirationTime</text>
+  <text class="attribute" x="490" y="250">lastTransaction</text>
+  <text class="attribute" x="490" y="270">transactionCount</text>
+  <text class="attribute" x="490" y="290">metadataHash</text>
+  
+  <!-- Auction Entity -->
+  <rect class="entity" x="480" y="350" width="240" height="260" />
+  <line x1="480" y1="380" x2="720" y2="380" stroke="#3182bd" stroke-width="2" />
+  <text class="title" x="600" y="370">Auction</text>
+  <text class="attribute pk" x="490" y="400">auctionId (PK)</text>
+  <text class="attribute" x="490" y="420">name</text>
+  <text class="attribute fk" x="490" y="440">namespaceId (FK)</text>
+  <text class="attribute" x="490" y="460">creator</text>
+  <text class="attribute" x="490" y="480">startTime</text>
+  <text class="attribute" x="490" y="500">endTime</text>
+  <text class="attribute" x="490" y="520">reservePrice</text>
+  <text class="attribute" x="490" y="540">currentBid</text>
+  <text class="attribute" x="490" y="560">currentBidder</text>
+  <text class="attribute" x="490" y="580">state</text>
+  <text class="attribute" x="490" y="600">type</text>
+  
+  <!-- Bid Entity -->
+  <rect class="entity" x="480" y="650" width="240" height="200" />
+  <line x1="480" y1="680" x2="720" y2="680" stroke="#3182bd" stroke-width="2" />
+  <text class="title" x="600" y="670">Bid</text>
+  <text class="attribute pk" x="490" y="700">bidId (PK)</text>
+  <text class="attribute fk" x="490" y="720">auctionId (FK)</text>
+  <text class="attribute" x="490" y="740">bidder</text>
+  <text class="attribute" x="490" y="760">bidderReddId</text>
+  <text class="attribute" x="490" y="780">bidAmount</text>
+  <text class="attribute" x="490" y="800">depositAmount</text>
+  <text class="attribute" x="490" y="820">bidTime</text>
+  <text class="attribute" x="490" y="840">isWinner</text>
+  
+  <!-- ReddIDProfile Entity -->
+  <rect class="entity" x="900" y="100" width="240" height="240" />
+  <line x1="900" y1="130" x2="1140" y2="130" stroke="#3182bd" stroke-width="2" />
+  <text class="title" x="1020" y="120">ReddIDProfile</text>
+  <text class="attribute pk" x="910" y="150">reddId (PK)</text>
+  <text class="attribute" x="910" y="170">owner</text>
+  <text class="attribute" x="910" y="190">displayName</text>
+  <text class="attribute" x="910" y="210">avatarHash</text>
+  <text class="attribute" x="910" y="230">bio</text>
+  <text class="attribute" x="910" y="250">emailHash</text>
+  <text class="attribute" x="910" y="270">messagingPubkey</text>
+  <text class="attribute" x="910" y="290">verificationStatus</text>
+  <text class="attribute" x="910" y="310">creationTime</text>
+  <text class="attribute" x="910" y="330">active</text>
+  
+  <!-- ReddIDConnection Entity -->
+  <rect class="entity" x="900" y="400" width="240" height="200" />
+  <line x1="900" y1="430" x2="1140" y2="430" stroke="#3182bd" stroke-width="2" />
+  <text class="title" x="1020" y="420">ReddIDConnection</text>
+  <text class="attribute pk" x="910" y="450">fromReddId (PK, FK)</text>
+  <text class="attribute pk" x="910" y="470">toReddId (PK, FK)</text>
+  <text class="attribute" x="910" y="490">connectionType</text>
+  <text class="attribute" x="910" y="510">creationTime</text>
+  <text class="attribute" x="910" y="530">lastInteraction</text>
+  <text class="attribute" x="910" y="550">visibility</text>
+  <text class="attribute" x="910" y="570">metadata</text>
+  <text class="attribute" x="910" y="590">txid</text>
+  
+  <!-- ReddIDReputation Entity -->
+  <rect class="entity" x="900" y="650" width="240" height="200" />
+  <line x1="900" y1="680" x2="1140" y2="680" stroke="#3182bd" stroke-width="2" />
+  <text class="title" x="1020" y="670">ReddIDReputation</text>
+  <text class="attribute pk" x="910" y="700">reddId (PK, FK)</text>
+  <text class="attribute" x="910" y="720">overallScore</text>
+  <text class="attribute" x="910" y="740">longevityScore</text>
+  <text class="attribute" x="910" y="760">transactionScore</text>
+  <text class="attribute" x="910" y="780">engagementScore</text>
+  <text class="attribute" x="910" y="800">verificationScore</text>
+  <text class="attribute" x="910" y="820">auctionScore</text>
+  <text class="attribute" x="910" y="840">lastCalculated</text>
+  
+  <!-- NamespaceResolution Entity -->
+  <rect class="entity" x="1270" y="250" width="240" height="160" />
+  <line x1="1270" y1="280" x2="1510" y2="280" stroke="#3182bd" stroke-width="2" />
+  <text class="title" x="1390" y="270">NamespaceResolution</text>
+  <text class="attribute pk" x="1280" y="300">reddId (PK, FK)</text>
+  <text class="attribute pk" x="1280" y="320">namespaceId (PK, FK)</text>
+  <text class="attribute" x="1280" y="340">userId</text>
+  <text class="attribute" x="1280" y="360">isPrimary</text>
+  <text class="attribute" x="1280" y="380">autoUpdate</text>
+  <text class="attribute" x="1280" y="400">lastSynced</text>
+  
+  <!-- Relationships -->
+  <!-- Namespace to PricingTier (one-to-many) -->
+  <path class="one-to-many" d="M220,340 V370 H220 V400" />
+  
+  <!-- Namespace to UserID (one-to-many) -->
+  <path class="one-to-many" d="M340,200 H410 Q425,200 425,215 V215 Q425,230 440,230 H480" />
+  
+  <!-- Namespace to Auction (one-to-many) -->
+  <path class="one-to-many" d="M220,340 V360 H375 Q390,360 390,375 V440 H480" />
+  
+  <!-- Auction to Bid (one-to-many) -->
+  <path class="one-to-many" d="M600,610 V630 H600 V650" />
+  
+  <!-- ReddIDProfile to ReddIDConnection (one-to-many) -->
+  <path class="one-to-many" d="M1020,340 V370 H1020 V400" />
+  
+  <!-- ReddIDProfile to ReddIDReputation (one-to-one) -->
+  <path class="one-to-one" d="M1020,340 V495 H1020 V650" />
+  
+  <!-- ReddIDProfile to NamespaceResolution (one-to-many) -->
+  <path class="one-to-many" d="M1140,220 H1205 Q1220,220 1220,235 V295 H1270" />
+  
+  <!-- Namespace to NamespaceResolution (one-to-many) -->
+  <path class="one-to-many" d="M340,220 H390 Q405,220 405,235 V320 H1200 Q1220,320 1235,320 H1270" />
+  
+  <!-- ReddIDProfile to UserID (many-to-many through NamespaceResolution) -->
+  <path class="many-to-many" d="M1270,330 H775 Q760,330 760,315 V250 H720" />
+  
+  <!-- Bid to ReddIDProfile (many-to-one) through bidderReddId -->
+  <path class="many-to-one" d="M720,760 H810 Q825,760 825,745 V425 Q825,410 840,410 V220 H900" />
+</svg>
