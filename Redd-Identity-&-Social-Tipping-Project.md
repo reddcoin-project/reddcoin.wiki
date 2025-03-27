@@ -1,4 +1,4 @@
-# #  Redd Identity & Social Tipping Project (work in progress)
+# Redd Identity & Social Tipping Project (work in progress)
 
 # Namespace Auction Concept
 
