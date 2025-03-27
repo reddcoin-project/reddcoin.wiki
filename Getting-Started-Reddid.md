@@ -6,13 +6,13 @@
 
 ## Namespace System
 * [Namespace Overview](Namespace-Overview)](Namespace-Overview)
-* [Namespace Auctions](Namespace-Auction-Systems)
+* [Namespace Auctions](Namespace-Auction-System)
 * [Namespace Configuration](Namespace-Configuration)](Namespace-Configuration)
 * [Pricing Tiers](Pricing-Tiers)](Pricing-Tiers)
 
 ## User ID System
 * [User ID Overview](UserID-Overview)](UserID-Overview)
-* [User ID Auctions](UserID-Auctions)](UserID-Auctions)
+* [User ID Auctions](UserID-Auction-System)
 * [User ID Management](UserID-Management)](UserID-Management)
 
 ## Identity & Social
