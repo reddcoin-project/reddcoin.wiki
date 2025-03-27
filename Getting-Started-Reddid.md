@@ -25,10 +25,15 @@
 * [Database](Database-Schema)
 
 ## Developer Resources
-* [API Reference](API-Reference)](API-Reference)
-* [RPC Commands](RPC-Commands)](RPC-Commands)
-* [Integration Guide](Integration-Guide)](Integration-Guide)
-* [SDK Documentation](SDK-Documentation)](SDK-Documentation)
+* [API Reference](API-Reference)
+* [RPC Introduction](RPC-Commands)
+* [Namespace RPC Commands](RPC-Namespace)
+* [UserID RPC Commands](RPC-UserID)
+* [Profile RPC Commands](RPC-Profile)
+* [Reputation RPC Commands](RPC-Reputation)
+* [Connection RPC Commands](RPC-Connection)
+* [Integration Guide](Integration-Guide)
+* [SDK Documentation](SDK-Documentation)
 
 ## Governance
 * [Dispute Resolution](Dispute-Resolution)](Dispute-Resolution)
