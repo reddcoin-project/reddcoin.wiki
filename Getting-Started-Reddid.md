@@ -2,6 +2,7 @@
 ## ReddID System
 * [Home](reddcoinHome)
 * [Introduction to ReddID](Redd-Identity-Social-Tipping-Project)
+* [Economics](Reddid-Economics)
 * [Architecture Overview](Architecture-Overview)
 
 ## Namespace System
