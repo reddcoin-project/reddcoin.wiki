@@ -1,6 +1,5 @@
 + [Home](https://github.com/reddcoin-project/reddcoin-0.22/wiki)
 + [Reddcoin 4.22.8](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Reddcoin-4.22.8)
-+ [Redd Identity & Social Tipping Project 2025](https://github.com/reddcoin-project/reddcoin/wiki/Redd-Identity-&-Social-Tipping-Project)
 + [Redd Team Meetings](https://github.com/reddcoin-project/reddcoin/wiki/ReddCoin-Team-Meetings-%E2%80%90-Public)
 + [Getting Started](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Getting-Started)
 + [Staking](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Staking)
@@ -8,4 +7,5 @@
 + [Raspberry Pi](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Raspberry-Pi)
 + [Windows](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Windows)
 
-
+## Reddid
++ [Redd Identity & Social Tipping Project 2025](https://github.com/reddcoin-project/reddcoin/wiki/Redd-Identity-&-Social-Tipping-Project)
