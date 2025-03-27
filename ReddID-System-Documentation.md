@@ -6,9 +6,9 @@ Welcome to the official documentation for the ReddID Auction System. This compre
 
 The ReddID Auction System consists of three primary components:
 
-1. [Namespace Auction System](Namespace-Auction-System.md) - The top-level auction system for namespaces
-2. [User ID Auction System](User-ID-Auction-System.md) - The secondary system for auctioning user IDs within namespaces
-3. [ReddID Profile System](ReddID-Profile-System.md) - The identity management system built on top of the auction infrastructure
+1. [Namespace Auction System](Namespace-Auction-System) - The top-level auction system for namespaces
+2. [User ID Auction System](User-ID-Auction-System) - The secondary system for auctioning user IDs within namespaces
+3. [ReddID Profile System](ReddID-Profile-System) - The identity management system built on top of the auction infrastructure
 
 ## System Architecture
 
