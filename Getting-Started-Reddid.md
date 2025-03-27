@@ -1,7 +1,7 @@
 
 ## ReddID System
 * [Home](reddcoinHome)
-* [Introduction to ReddID](Redd-Identity-Social-Tipping-Project)
+* [Introduction](ReddID-Introduction)
 * [Economics](Reddid-Economics)
 * [Architecture Overview](Architecture-Overview)
 
