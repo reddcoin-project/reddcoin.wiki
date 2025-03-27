@@ -21,6 +21,9 @@
 * [Reputation System](Reputation-System)](Reputation-System)
 * [Cross-Namespace Resolution](Cross-Namespace-Resolution)](Cross-Namespace-Resolution)
 
+## System
+* [Database](Database-Schema)
+
 ## Developer Resources
 * [API Reference](API-Reference)](API-Reference)
 * [RPC Commands](RPC-Commands)](RPC-Commands)
