@@ -1,6 +1,6 @@
 # Redd Identity & Social Tipping Project (work in progress)
 
-# Namespace Auction Concept
+## Namespace Auction Concept
 
 Having the creation of namespaces go through an auction process would create a more comprehensive and consistent economic model. This approach would have several benefits:
 
