@@ -1,5 +1,6 @@
 + [Home](https://github.com/reddcoin-project/reddcoin-0.22/wiki)
 
+## Meetings
 + [Redd Team Meetings](https://github.com/reddcoin-project/reddcoin/wiki/ReddCoin-Team-Meetings-%E2%80%90-Public)
 
 ## Reddid
