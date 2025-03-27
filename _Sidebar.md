@@ -4,6 +4,7 @@
 
 ## Reddid
 + [Redd Identity & Social Tipping Project 2025](https://github.com/reddcoin-project/reddcoin/wiki/Redd-Identity-&-Social-Tipping-Project)
++ [Getting Started](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Getting-Started-Reddid)
 
 ## Reddcoin
 + [Getting Started](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Getting-Started)
