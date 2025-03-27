@@ -22,10 +22,10 @@ The ReddID system implements a hierarchical approach to identity management:
 
 ## Technical Reference
 
-- [Database Schema](Database-Schema.md)
-- [API Reference](API-Reference.md)
-- [RPC Commands](RPC-Commands.md)
-- [P2P Protocol](P2P-Protocol.md)
+- [Database Schema](Database-Schema)
+- [API Reference](API-Reference)
+- [RPC Commands](RPC-Commands)
+- [P2P Protocol](P2P-Protocol)
 
 ## Economic Model
 
@@ -33,6 +33,6 @@ For details on the economic and governance models implemented in the system, see
 
 ## Implementation Details
 
-- [Blockchain Integration](Blockchain-Integration.md)
-- [Auction Mechanics](Auction-Mechanics.md)
-- [Reputation System](Reputation-System.md)
+- [Blockchain Integration](Blockchain-Integration)
+- [Auction Mechanics](Auction-Mechanics)
+- [Reputation System](Reputation-System)
