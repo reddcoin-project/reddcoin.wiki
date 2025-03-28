@@ -6,10 +6,10 @@
 * [Architecture Overview](ReddID-Architecture-Overview)
 
 ## Namespace System
-* [Namespace Overview](Namespace-Overview)](Namespace-Overview)
+* [Namespace Overview](Namespace-Overview)
 * [Namespace Auctions](Namespace-Auction-System)
-* [Namespace Configuration](Namespace-Configuration)](Namespace-Configuration)
-* [Pricing Tiers](Pricing-Tiers)](Pricing-Tiers)
+* [Namespace Configuration](Namespace-Configuration)
+* [Pricing Tiers](Pricing-Tiers)
 
 ## User ID System
 * [User ID Overview](UserID-Overview)](UserID-Overview)
