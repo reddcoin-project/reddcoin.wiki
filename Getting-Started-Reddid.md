@@ -5,6 +5,12 @@
 * [Economics](ReddID-Economics)
 * [Architecture Overview](ReddID-Architecture-Overview)
 
+## Design Documents
+* [Comprehensive Design Document Reddid v2](Comprehensive-Design-Document-Reddid-v2)
+* Obsolete
+  * [Comprehensive Design Document Reddid](Comprehensive-Design-Document-Reddid)
+  * [Comprehensive Design Document Namespaces](Comprehensive-Design-Document-Namespaces)
+
 ## Namespace System
 * [Namespace Overview](Namespace-Overview)
 * [Namespace Auctions](Namespace-Auction-System)

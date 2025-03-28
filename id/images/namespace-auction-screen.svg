@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#f0f0f0"/>
+  
+  <!-- Window frame -->
+  <rect x="10" y="10" width="780" height="580" rx="5" ry="5" fill="#ffffff" stroke="#cccccc" stroke-width="1"/>
+  
+  <!-- Title bar -->
+  <rect x="10" y="10" width="780" height="40" rx="5" ry="5" fill="#E74C3C"/>
+  <text x="30" y="35" font-family="Arial" font-size="18" fill="#ffffff">Reddcoin Namespace Auction Browser</text>
+  
+  <!-- Filter section -->
+  <rect x="20" y="60" width="760" height="50" rx="5" ry="5" fill="#f5f5f5" stroke="#cccccc" stroke-width="1"/>
+  <text x="30" y="85" font-family="Arial" font-size="14" fill="#333333">Filter:</text>
+  
+  <!-- Filter dropdown -->
+  <rect x="90" y="70" width="120" height="30" rx="3" ry="3" fill="#ffffff" stroke="#cccccc" stroke-width="1"/>
+  <text x="100" y="90" font-family="Arial" font-size="14" fill="#333333">All Statuses</text>
+  <polygon points="200,85 190,80 190,90" fill="#333333"/>
+  
+  <!-- Search box -->
+  <rect x="230" y="70" width="200" height="30" rx="3" ry="3" fill="#ffffff" stroke="#cccccc" stroke-width="1"/>
+  <text x="240" y="90" font-family="Arial" font-size="14" fill="#999999">Search namespaces...</text>
+  
+  <!-- Price range slider -->
+  <text x="450" y="85" font-family="Arial" font-size="14" fill="#333333">Price range:</text>
+  <rect x="550" y="80" width="150" height="10" rx="5" ry="5" fill="#E8E8E8"/>
+  <circle cx="580" cy="85" r="8" fill="#E74C3C" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="650" cy="85" r="8" fill="#E74C3C" stroke="#ffffff" stroke-width="2"/>
+  
+  <!-- Refresh button -->
+  <rect x="720" y="70" width="50" height="30" rx="3" ry="3" fill="#E74C3C" stroke="#c0392b" stroke-width="1"/>
+  <text x="730" y="90" font-family="Arial" font-size="14" fill="#ffffff">↻</text>
+  
+  <!-- Table header -->
+  <rect x="20" y="120" width="760" height="30" fill="#E8E8E8" stroke="#cccccc" stroke-width="1"/>
+  <text x="30" y="140" font-family="Arial" font-size="14" font-weight="bold" fill="#333333">Namespace</text>
+  <text x="180" y="140" font-family="Arial" font-size="14" font-weight="bold" fill="#333333">Status</text>
+  <text x="280" y="140" font-family="Arial" font-size="14" font-weight="bold" fill="#333333">Current Bid</text>
+  <text x="400" y="140" font-family="Arial" font-size="14" font-weight="bold" fill="#333333">Time Left</text>
+  <text x="520" y="140" font-family="Arial" font-size="14" font-weight="bold" fill="#333333">Total Bids</text>
+  <text x="620" y="140" font-family="Arial" font-size="14" font-weight="bold" fill="#333333">Actions</text>
+  
+  <!-- Table rows -->
+  <!-- Row 1 -->
+  <rect x="20" y="150" width="760" height="50" fill="#ffffff" stroke="#cccccc" stroke-width="1"/>
+  <text x="30" y="180" font-family="Arial" font-size="14" fill="#333333">crypto</text>
+  <rect x="180" y="165" width="80" height="20" rx="10" ry="10" fill="#2ECC71"/>
+  <text x="195" y="180" font-family="Arial" font-size="12" fill="#ffffff">ACTIVE</text>
+  <text x="280" y="180" font-family="Arial" font-size="14" fill="#333333">50,000 RDD</text>
+  <text x="400" y="180" font-family="Arial" font-size="14" fill="#333333">2d 14h 35m</text>
+  <text x="520" y="180" font-family="Arial" font-size="14" fill="#333333">7</text>
+  <rect x="620" y="165" width="70" height="20" rx="3" ry="3" fill="#3498DB" stroke="#2980B9" stroke-width="1"/>
+  <text x="635" y="180" font-family="Arial" font-size="12" fill="#ffffff">Bid</text>
+  <rect x="700" y="165" width="70" height="20" rx="3" ry="3" fill="#E8E8E8" stroke="#cccccc" stroke-width="1"/>
+  <text x="713" y="180" font-family="Arial" font-size="12" fill="#333333">Details</text>
+  
+  <!-- Row 2 -->
+  <rect x="20" y="200" width="760" height="50" fill="#f9f9f9" stroke="#cccccc" stroke-width="1"/>
+  <text x="30" y="230" font-family="Arial" font-size="14" fill="#333333">game</text>
+  <rect x="180" y="215" width="80" height="20" rx="10" ry="10" fill="#2ECC71"/>
+  <text x="195" y="230" font-family="Arial" font-size="12" fill="#ffffff">ACTIVE</text>
+  <text x="280" y="230" font-family="Arial" font-size="14" fill="#333333">25,000 RDD</text>
+  <text x="400" y="230" font-family="Arial" font-size="14" fill="#333333">5d 8h 12m</text>
+  <text x="520" y="230" font-family="Arial" font-size="14" fill="#333333">3</text>
+  <rect x="620" y="215" width="70" height="20" rx="3" ry="3" fill="#3498DB" stroke="#2980B9" stroke-width="1"/>
+  <text x="635" y="230" font-family="Arial" font-size="12" fill="#ffffff">Bid</text>
+  <rect x="700" y="215" width="70" height="20" rx="3" ry="3" fill="#E8E8E8" stroke="#cccccc" stroke-width="1"/>
+  <text x="713" y="230" font-family="Arial" font-size="12" fill="#333333">Details</text>
+  
+  <!-- Row 3 -->
+  <rect x="20" y="250" width="760" height="50" fill="#ffffff" stroke="#cccccc" stroke-width="1"/>
+  <text x="30" y="280" font-family="Arial" font-size="14" fill="#333333">music</text>
+  <rect x="180" y="265" width="80" height="20" rx="10" ry="10" fill="#F39C12"/>
+  <text x="188" y="280" font-family="Arial" font-size="12" fill="#ffffff">PENDING</text>
+  <text x="280" y="280" font-family="Arial" font-size="14" fill="#333333">10,000 RDD</text>
+  <text x="400" y="280" font-family="Arial" font-size="14" fill="#333333">Starts in 1d</text>
+  <text x="520" y="280" font-family="Arial" font-size="14" fill="#333333">0</text>
+  <rect x="620" y="265" width="70" height="20" rx="3" ry="3" fill="#BDC3C7" stroke="#95A5A6" stroke-width="1"/>
+  <text x="635" y="280" font-family="Arial" font-size="12" fill="#ffffff">Bid</text>
+  <rect x="700" y="265" width="70" height="20" rx="3" ry="3" fill="#E8E8E8" stroke="#cccccc" stroke-width="1"/>
+  <text x="713" y="280" font-family="Arial" font-size="12" fill="#333333">Details</text>
+  
+  <!-- Row 4 -->
+  <rect x="20" y="300" width="760" height="50" fill="#f9f9f9" stroke="#cccccc" stroke-width="1"/>
+  <text x="30" y="330" font-family="Arial" font-size="14" fill="#333333">finance</text>
+  <rect x="180" y="315" width="90" height="20" rx="10" ry="10" fill="#9B59B6"/>
+  <text x="185" y="330" font-family="Arial" font-size="12" fill="#ffffff">FINALIZED</text>
+  <text x="280" y="330" font-family="Arial" font-size="14" fill="#333333">75,000 RDD</text>
+  <text x="400" y="330" font-family="Arial" font-size="14" fill="#333333">Ended</text>
+  <text x="520" y="330" font-family="Arial" font-size="14" fill="#333333">12</text>
+  <rect x="620" y="315" width="150" height="20" rx="3" ry="3" fill="#E8E8E8" stroke="#cccccc" stroke-width="1"/>
+  <text x="645" y="330" font-family="Arial" font-size="12" fill="#333333">View Details</text>
+  
+  <!-- Row 5 -->
+  <rect x="20" y="350" width="760" height="50" fill="#ffffff" stroke="#cccccc" stroke-width="1"/>
+  <text x="30" y="380" font-family="Arial" font-size="14" fill="#333333">art</text>
+  <rect x="180" y="365" width="80" height="20" rx="10" ry="10" fill="#2ECC71"/>
+  <text x="195" y="380" font-family="Arial" font-size="12" fill="#ffffff">ACTIVE</text>
+  <text x="280" y="380" font-family="Arial" font-size="14" fill="#333333">30,000 RDD</text>
+  <text x="400" y="380" font-family="Arial" font-size="14" fill="#333333">1d 2h 45m</text>
+  <text x="520" y="380" font-family="Arial" font-size="14" fill="#333333">5</text>
+  <rect x="620" y="365" width="70" height="20" rx="3" ry="3" fill="#3498DB" stroke="#2980B9" stroke-width="1"/>
+  <text x="635" y="380" font-family="Arial" font-size="12" fill="#ffffff">Bid</text>
+  <rect x="700" y="365" width="70" height="20" rx="3" ry="3" fill="#E8E8E8" stroke="#cccccc" stroke-width="1"/>
+  <text x="713" y="380" font-family="Arial" font-size="12" fill="#333333">Details</text>
+  
+  <!-- Pagination -->
+  <rect x="300" y="420" width="200" height="30" rx="3" ry="3" fill="#ffffff" stroke="#cccccc" stroke-width="1"/>
+  <text x="320" y="440" font-family="Arial" font-size="14" fill="#333333">◀</text>
+  <text x="350" y="440" font-family="Arial" font-size="14" fill="#333333">1</text>
+  <text x="380" y="440" font-family="Arial" font-size="14" fill="#E74C3C">2</text>
+  <text x="410" y="440" font-family="Arial" font-size="14" fill="#333333">3</text>
+  <text x="440" y="440" font-family="Arial" font-size="14" fill="#333333">4</text>
+  <text x="470" y="440" font-family="Arial" font-size="14" fill="#333333">▶</text>
+  
+  <!-- Create new namespace auction button -->
+  <rect x="20" y="530" width="200" height="40" rx="5" ry="5" fill="#E74C3C" stroke="#c0392b" stroke-width="1"/>
+  <text x="45" y="555" font-family="Arial" font-size="14" fill="#ffffff">Create New Auction</text>
+  
+  <!-- Status info -->
+  <text x="620" y="555" font-family="Arial" font-size="12" fill="#666666">Total Namespaces: 28</text>
+</svg>
