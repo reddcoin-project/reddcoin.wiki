@@ -2,145 +2,184 @@
 
 The ReddID system exposes a comprehensive API for integration with external applications and services.
 
+---
+
+## Table of Contents
+
+1. [Namespace API](#namespace-api)
+    - [Namespace Management](#namespace-management)
+    - [Namespace Auctions](#namespace-auctions)
+    - [Namespace Configurations](#namespace-configurations)
+2. [User ID API](#user-id-api)
+    - [User ID Details](#user-id-details)
+    - [User ID Auctions](#user-id-auctions) 
+3. [Profile API](#profile-api)
+    - [Profile Management](#profile-management)
+    - [Social Connections](#social-connections)
+4. [Validation API](#validation-api)
+5. [Price Calculation API](#price-calculation-api)
+6. [Error Handling](#error-handling)  
+7. [API Usage Examples](#api-usage-examples)
+
+---
+
 ## Namespace API
 
 ### Namespace Management
 
-#### `getNamespaces()`
-Returns a list of all registered namespaces.
+- **`getNamespaces()`**  
+  *Returns a list of all registered namespaces.*
 
-#### `getNamespaceInfo(namespaceId)`
-Gets detailed information about a specific namespace.
+- **`getNamespaceInfo(namespaceId)`**  
+  *Gets detailed information about a specific namespace.*
 
-#### `createNamespaceAuction(namespaceId, creator, reservePrice, durationDays, type)`
-Creates a new namespace auction.
+### Namespace Auctions
 
-#### `bidOnNamespaceAuction(auctionId, bidder, bidAmount)`
-Places a bid on a namespace auction.
+- **`createNamespaceAuction(namespaceId, creator, reservePrice, durationDays, type)`**  
+  *Creates a new namespace auction.*
 
-#### `finalizeNamespaceAuction(auctionId)`
-Finalizes a namespace auction after it has ended.
+- **`bidOnNamespaceAuction(auctionId, bidder, bidAmount)`**  
+  *Places a bid on a namespace auction.*
 
-#### `cancelNamespaceAuction(auctionId, creator)`
-Cancels a namespace auction (only available for auctions with no bids).
+- **`finalizeNamespaceAuction(auctionId)`**  
+  *Finalizes a namespace auction after it has ended.*
 
-#### `updateNamespaceConfig(namespaceId, config, owner)`
-Updates configuration parameters for a namespace.
+- **`cancelNamespaceAuction(auctionId, creator)`**  
+  *Cancels a namespace auction (only available for auctions with no bids).*
 
-#### `renewNamespace(namespaceId, owner, renewalDays)`
-Renews a namespace to extend its expiration.
+### Namespace Configurations
 
-#### `transferNamespace(namespaceId, from, to)`
-Transfers ownership of a namespace to a new address.
+- **`updateNamespaceConfig(namespaceId, config, owner)`**  
+  *Updates configuration parameters for a namespace.*
 
-#### `getActiveNamespaceAuctions()`
-Gets all currently active namespace auctions.
+- **`renewNamespace(namespaceId, owner, renewalDays)`**  
+  *Renews a namespace to extend its expiration.*
+
+- **`transferNamespace(namespaceId, from, to)`**  
+  *Transfers ownership of a namespace to a new address.*
+
+- **`getActiveNamespaceAuctions()`**  
+  *Gets all currently active namespace auctions.*
+
+---
 
 ## User ID API
 
-#### `getUserIDs(namespaceId)`
-Gets all user IDs registered in a specific namespace.
+### User ID Details
 
-#### `getUserIDInfo(name, namespaceId)`
-Gets detailed information about a specific user ID.
+- **`getUserIDs(namespaceId)`**  
+  *Gets all user IDs registered in a specific namespace.*
 
-#### `createUserIDAuction(name, namespaceId, creator, reservePrice, durationDays, type)`
-Creates a new user ID auction within a namespace.
+- **`getUserIDInfo(name, namespaceId)`**  
+  *Gets detailed information about a specific user ID.*
 
-#### `bidOnUserIDAuction(auctionId, bidder, bidAmount)`
-Places a bid on a user ID auction.
+### User ID Auctions
 
-#### `finalizeUserIDAuction(auctionId)`
-Finalizes a user ID auction after it has ended.
+- **`createUserIDAuction(name, namespaceId, creator, reservePrice, durationDays, type)`**  
+  *Creates a new user ID auction within a namespace.*
 
-#### `cancelUserIDAuction(auctionId, creator)`
-Cancels a user ID auction (only available for auctions with no bids).
+- **`bidOnUserIDAuction(auctionId, bidder, bidAmount)`**  
+  *Places a bid on a user ID auction.*
 
-#### `renewUserID(name, namespaceId, owner)`
-Renews a user ID to extend its expiration.
+- **`finalizeUserIDAuction(auctionId)`**  
+  *Finalizes a user ID auction after it has ended.*
 
-#### `transferUserID(name, namespaceId, from, to)`
-Transfers ownership of a user ID to a new address.
+- **`cancelUserIDAuction(auctionId, creator)`**  
+  *Cancels a user ID auction (only available for auctions with no bids).*
 
-#### `getActiveUserIDAuctions(namespaceId)`
-Gets all currently active user ID auctions, optionally filtered by namespace.
+- **`renewUserID(name, namespaceId, owner)`**  
+  *Renews a user ID to extend its expiration.*
+
+- **`transferUserID(name, namespaceId, from, to)`**  
+  *Transfers ownership of a user ID to a new address.*
+
+- **`getActiveUserIDAuctions(namespaceId)`**  
+  *Gets all currently active user ID auctions, optionally filtered by namespace.*
+
+---
 
 ## Profile API
 
-#### `getProfile(reddId)`
-Gets the profile information for a ReddID.
+### Profile Management
 
-#### `updateProfile(reddId, profile, owner)`
-Updates a ReddID profile with new information.
+- **`getProfile(reddId)`**  
+  *Gets profile information for a ReddID.*
 
-#### `createConnection(fromReddId, toReddId, type, visibility, owner)`
-Creates a social connection between two ReddIDs.
+- **`updateProfile(reddId, profile, owner)`**  
+  *Updates a ReddID profile with new information.*
 
-#### `getConnections(reddId)`
-Gets all social connections for a ReddID.
+### Social Connections
 
-#### `getReputation(reddId)`
-Gets the reputation information for a ReddID.
+- **`createConnection(fromReddId, toReddId, type, visibility, owner)`**  
+  *Creates a social connection between two ReddIDs.*
 
-#### `calculateReputation(reddId)`
-Calculates or recalculates reputation for a ReddID.
+- **`getConnections(reddId)`**  
+  *Gets all social connections for a ReddID.*
+
+- **`getReputation(reddId)`**  
+  *Gets the reputation information for a ReddID.*
+
+- **`calculateReputation(reddId)`**  
+  *Calculates or recalculates reputation for a ReddID.*
+
+---
 
 ## Validation API
 
-#### `validateReddID(reddId)`
-Validates the format of a ReddID.
+- **`validateReddID(reddId)`**  
+  *Validates the format of a ReddID.*
 
-#### `validateNamespace(namespaceId)`
-Validates the format of a namespace ID.
+- **`validateNamespace(namespaceId)`**  
+  *Validates the format of a namespace ID.*
 
-#### `validateUserID(name, namespaceId)`
-Validates a user ID against the rules of its namespace.
+- **`validateUserID(name, namespaceId)`**  
+  *Validates a user ID against the rules of its namespace.*
+
+---
 
 ## Price Calculation API
 
-#### `calculateMinPriceForNamespace(namespaceId)`
-Calculates the minimum price for a namespace based on its length.
+- **`calculateMinPriceForNamespace(namespaceId)`**  
+  *Calculates the minimum price for a namespace based on its length.*
 
-#### `calculateMinPriceForUserID(name, namespaceId)`
-Calculates the minimum price for a user ID based on namespace pricing tiers.
+- **`calculateMinPriceForUserID(name, namespaceId)`**  
+  *Calculates the minimum price for a user ID based on namespace pricing tiers.*
 
-#### `calculateRenewalFee(name, namespaceId)`
-Calculates the renewal fee for a user ID.
+- **`calculateRenewalFee(name, namespaceId)`**  
+  *Calculates the renewal fee for a user ID.*
+
+---
 
 ## Error Handling
 
 All API methods return standard error codes and messages:
 
-- 404: Resource not found
-- 400: Invalid parameters
-- 401: Unauthorized (ownership verification failed)
-- 403: Forbidden (operation not allowed in current state)
-- 500: Internal error
+- **404**: Resource not found.  
+- **400**: Invalid parameters.  
+- **401**: Unauthorized (ownership verification failed).  
+- **403**: Forbidden (operation not allowed in current state).  
+- **500**: Internal error.  
+
+---
 
 ## API Usage Examples
 
-```js
+```javascript
 // Create a namespace auction
 const auctionId = await reddid.createNamespaceAuction(
-  "example", // namespace ID
-  myAddress, // creator address
-  50000 * COIN, // reserve price (50,000 RDD)
-  14, // duration in days
-  AUCTION_STANDARD // auction type
+  "example",        // namespace ID
+  myAddress,        // creator address
+  50000 * COIN,     // reserve price (50,000 RDD)
+  14,               // duration in days
+  AUCTION_STANDARD  // auction type
 );
 
 // Bid on a user ID auction
 const success = await reddid.bidOnUserIDAuction(
-  auctionId, // auction ID
-  myAddress, // bidder address
-  10000 * COIN // bid amount (10,000 RDD)
+  auctionId,        // auction ID
+  myAddress,        // bidder address
+  10000 * COIN      // bid amount (10,000 RDD)
 );
+```
 
-// Create a social connection
-const connected = await reddid.createConnection(
-  "alice", // from ReddID
-  "bob", // to ReddID
-  CONNECTION_FOLLOW, // connection type
-  0, // visibility (public)
-  myAddress // owner address
-);
+---
