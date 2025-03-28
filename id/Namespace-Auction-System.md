@@ -20,7 +20,7 @@ Namespaces have the following core properties:
 
 ## Auction Process
 
-![Namespace Auction Process](https://i.imgur.com/H7WbJvm.png)
+[[/id/images/reddid-auction-flow.svg]]
 
 The namespace auction follows a standard process:
 
@@ -59,8 +59,8 @@ The Namespace Auction System is implemented through the following core component
 
 ## API Reference
 
-For detailed API information, see the [Namespace API Reference](API-Reference.md#namespace-api).
+For detailed API information, see the [Namespace API Reference](API-Reference#namespace-api).
 
 ## RPC Commands
 
-See the [Namespace RPC Commands](RPC-Commands.md#namespace-commands) for command-line interface details.
+See the [Namespace RPC Commands](RPC-Namespace) for command-line interface details.
