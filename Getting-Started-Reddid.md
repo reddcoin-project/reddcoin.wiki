@@ -3,7 +3,7 @@
 * [Home](reddcoinHome)
 * [Introduction](ReddID-Introduction)
 * [Economics](ReddID-Economics)
-* [Architecture Overview](Architecture-Overview)
+* [Architecture Overview](ReddID-Architecture-Overview)
 
 ## Namespace System
 * [Namespace Overview](Namespace-Overview)](Namespace-Overview)

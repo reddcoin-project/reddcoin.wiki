@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#f8f9fa" rx="10" ry="10"/>
+  
+  <!-- Title -->
+  <text x="400" y="40" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#333">Reddcoin ID Blockchain Integration</text>
+  
+  <!-- Blockchain Layer -->
+  <rect x="100" y="480" width="600" height="70" rx="5" ry="5" fill="#1d3557" stroke="#333" stroke-width="2"/>
+  <text x="400" y="520" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="white">Reddcoin Blockchain</text>
+  
+  <!-- Transaction Handler -->
+  <rect x="325" y="380" width="150" height="60" rx="5" ry="5" fill="#457b9d" stroke="#333" stroke-width="2"/>
+  <text x="400" y="415" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Transaction Handler</text>
+  
+  <!-- OP_RETURN Structures -->
+  <rect x="120" y="280" width="150" height="60" rx="5" ry="5" fill="#a8dadc" stroke="#333" stroke-width="2"/>
+  <text x="195" y="300" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#333">Namespace OP_RETURN</text>
+  <text x="195" y="320" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#333">OP_NAMESPACE_*</text>
+  
+  <rect x="325" y="280" width="150" height="60" rx="5" ry="5" fill="#a8dadc" stroke="#333" stroke-width="2"/>
+  <text x="400" y="300" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#333">User ID OP_RETURN</text>
+  <text x="400" y="320" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#333">OP_AUCTION_*</text>
+  
+  <rect x="530" y="280" width="150" height="60" rx="5" ry="5" fill="#a8dadc" stroke="#333" stroke-width="2"/>
+  <text x="605" y="300" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#333">ReddID OP_RETURN</text>
+  <text x="605" y="320" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#333">OP_REDDID_*</text>
+  
+  <!-- Manager Components -->
+  <rect x="120" y="180" width="150" height="60" rx="5" ry="5" fill="#e63946" stroke="#333" stroke-width="2"/>
+  <text x="195" y="215" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">NamespaceManager</text>
+  
+  <rect x="325" y="180" width="150" height="60" rx="5" ry="5" fill="#e63946" stroke="#333" stroke-width="2"/>
+  <text x="400" y="215" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">AuctionManager</text>
+  
+  <rect x="530" y="180" width="150" height="60" rx="5" ry="5" fill="#e63946" stroke="#333" stroke-width="2"/>
+  <text x="605" y="215" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">ProfileManager</text>
+  
+  <!-- ReddID Manager -->
+  <rect x="300" y="80" width="200" height="60" rx="5" ry="5" fill="#e76f51" stroke="#333" stroke-width="2"/>
+  <text x="400" y="115" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="white">ReddIDManager</text>
+  
+  <!-- P2P Manager -->
+  <rect x="550" y="380" width="150" height="60" rx="5" ry="5" fill="#457b9d" stroke="#333" stroke-width="2"/>
+  <text x="625" y="415" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">P2P Manager</text>
+  
+  <!-- ConnectionS -->
+  <!-- ReddIDManager to components -->
+  <line x1="400" y1="140" x2="195" y2="180" stroke="#333" stroke-width="2"/>
+  <line x1="400" y1="140" x2="400" y2="180" stroke="#333" stroke-width="2"/>
+  <line x1="400" y1="140" x2="605" y2="180" stroke="#333" stroke-width="2"/>
+  
+  <!-- Components to OP_RETURN structures -->
+  <line x1="195" y1="240" x2="195" y2="280" stroke="#333" stroke-width="2"/>
+  <line x1="400" y1="240" x2="400" y2="280" stroke="#333" stroke-width="2"/>
+  <line x1="605" y1="240" x2="605" y2="280" stroke="#333" stroke-width="2"/>
+  
+  <!-- OP_RETURN to Transaction Handler -->
+  <line x1="195" y1="340" x2="325" y2="380" stroke="#333" stroke-width="2"/>
+  <line x1="400" y1="340" x2="400" y2="380" stroke="#333" stroke-width="2"/>
+  <line x1="605" y1="340" x2="475" y2="380" stroke="#333" stroke-width="2"/>
+  
+  <!-- Transaction Handler to Blockchain -->
+  <line x1="400" y1="440" x2="400" y2="480" stroke="#333" stroke-width="2"/>
+  
+  <!-- P2P Manager connections -->
+  <line x1="625" y1="180" x2="625" y2="380" stroke="#333" stroke-width="2" stroke-dasharray="5,5"/>
+  <line x1="625" y1="440" x2="625" y2="480" stroke="#333" stroke-width="2"/>
+  
+  <!-- Example OP_RETURN data structure -->
+  <rect x="50" y="380" width="220" height="60" rx="5" ry="5" fill="#f1faee" stroke="#333" stroke-width="2"/>
+  <text x="160" y="400" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#333">OP_RETURN Format Example</text>
+  <text x="160" y="425" font-family="Courier, monospace" font-size="10" text-anchor="middle" fill="#333">OP_RETURN 'R' opCode data...</text>
+  
+  <!-- Legend -->
+  <rect x="620" y="70" width="20" height="10" fill="#e63946"/>
+  <text x="645" y="80" font-family="Arial, sans-serif" font-size="12" fill="#333" dominant-baseline="middle">Manager Components</text>
+  
+  <rect x="620" y="90" width="20" height="10" fill="#457b9d"/>
+  <text x="645" y="100" font-family="Arial, sans-serif" font-size="12" fill="#333" dominant-baseline="middle">Interface Components</text>
+  
+  <rect x="620" y="110" width="20" height="10" fill="#a8dadc"/>
+  <text x="645" y="120" font-family="Arial, sans-serif" font-size="12" fill="#333" dominant-baseline="middle">OP_RETURN Structures</text>
+  
+  <rect x="620" y="130" width="20" height="10" fill="#1d3557"/>
+  <text x="645" y="140" font-family="Arial, sans-serif" font-size="12" fill="#333" dominant-baseline="middle">Blockchain Layer</text>
+</svg>

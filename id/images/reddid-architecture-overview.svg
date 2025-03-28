@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#f8f9fa" rx="10" ry="10"/>
+  
+  <!-- Title -->
+  <text x="400" y="40" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#333">Reddcoin ID System Architecture</text>
+  
+  <!-- Main Component: ReddIDManager -->
+  <rect x="300" y="80" width="200" height="80" rx="5" ry="5" fill="#e63946" stroke="#333" stroke-width="2"/>
+  <text x="400" y="125" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="white">ReddIDManager</text>
+  
+  <!-- Secondary Components -->
+  <rect x="100" y="200" width="170" height="70" rx="5" ry="5" fill="#457b9d" stroke="#333" stroke-width="2"/>
+  <text x="185" y="240" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">NamespaceManager</text>
+  
+  <rect x="315" y="200" width="170" height="70" rx="5" ry="5" fill="#457b9d" stroke="#333" stroke-width="2"/>
+  <text x="400" y="240" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">AuctionManager</text>
+  
+  <rect x="530" y="200" width="170" height="70" rx="5" ry="5" fill="#457b9d" stroke="#333" stroke-width="2"/>
+  <text x="615" y="240" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">ProfileManager</text>
+  
+  <!-- Support Components -->
+  <rect x="100" y="320" width="170" height="70" rx="5" ry="5" fill="#1d3557" stroke="#333" stroke-width="2"/>
+  <text x="185" y="360" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">ReddIDDB</text>
+  
+  <rect x="315" y="320" width="170" height="70" rx="5" ry="5" fill="#1d3557" stroke="#333" stroke-width="2"/>
+  <text x="400" y="360" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">ReddIDP2PManager</text>
+  
+  <!-- External Components -->
+  <rect x="530" y="320" width="170" height="70" rx="5" ry="5" fill="#a8dadc" stroke="#333" stroke-width="2"/>
+  <text x="615" y="360" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#333">NodeContext</text>
+  
+  <!-- Blockchain Layer -->
+  <rect x="150" y="450" width="500" height="60" rx="5" ry="5" fill="#f1faee" stroke="#333" stroke-width="2"/>
+  <text x="400" y="485" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#333">Reddcoin Blockchain</text>
+  
+  <!-- Connections from ReddIDManager to secondary components -->
+  <line x1="400" y1="160" x2="185" y2="200" stroke="#333" stroke-width="2"/>
+  <line x1="400" y1="160" x2="400" y2="200" stroke="#333" stroke-width="2"/>
+  <line x1="400" y1="160" x2="615" y2="200" stroke="#333" stroke-width="2"/>
+  
+  <!-- Connections from secondary components to support components -->
+  <line x1="185" y1="270" x2="185" y2="320" stroke="#333" stroke-width="2"/>
+  <line x1="400" y1="270" x2="400" y2="320" stroke="#333" stroke-width="2"/>
+  <line x1="615" y1="270" x2="615" y2="320" stroke="#333" stroke-width="2" stroke-dasharray="5,5"/>
+  
+  <!-- Connections to blockchain -->
+  <line x1="185" y1="390" x2="185" y2="450" stroke="#333" stroke-width="2"/>
+  <line x1="400" y1="390" x2="400" y2="450" stroke="#333" stroke-width="2"/>
+  <line x1="615" y1="390" x2="615" y2="450" stroke="#333" stroke-width="2" stroke-dasharray="5,5"/>
+  
+  <!-- Legend -->
+  <rect x="600" y="520" width="20" height="10" fill="#e63946"/>
+  <text x="625" y="530" font-family="Arial, sans-serif" font-size="12" fill="#333" dominant-baseline="middle">Core Manager</text>
+  
+  <rect x="600" y="540" width="20" height="10" fill="#457b9d"/>
+  <text x="625" y="550" font-family="Arial, sans-serif" font-size="12" fill="#333" dominant-baseline="middle">Feature Managers</text>
+  
+  <rect x="600" y="560" width="20" height="10" fill="#1d3557"/>
+  <text x="625" y="570" font-family="Arial, sans-serif" font-size="12" fill="#333" dominant-baseline="middle">Support Services</text>
+  
+  <rect x="600" y="580" width="20" height="10" fill="#a8dadc"/>
+  <text x="625" y="590" font-family="Arial, sans-serif" font-size="12" fill="#333" dominant-baseline="middle">External Components</text>
+</svg>
