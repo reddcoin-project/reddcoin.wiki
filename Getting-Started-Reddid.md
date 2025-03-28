@@ -12,9 +12,9 @@
 * [Pricing Tiers](Pricing-Tiers)
 
 ## User ID System
-* [User ID Overview](UserID-Overview)](UserID-Overview)
+* [User ID Overview](UserID-Overview)
 * [User ID Auctions](User-ID-Auction-System)
-* [User ID Management](UserID-Management)](UserID-Management)
+* [User ID Management](UserID-Management)
 
 ## Identity & Social
 * [ReddID Profiles](ReddID-Profiles)](ReddID-Profiles)
