@@ -13,7 +13,7 @@
 
 ## User ID System
 * [User ID Overview](UserID-Overview)
-* [User ID Auctions](User-ID-Auction-System)
+* [User ID Auctions](UserID-Auction-System)
 * [User ID Management](UserID-Management)
 
 ## Identity & Social
