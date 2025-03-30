@@ -4,7 +4,7 @@ The ReddID system uses a comprehensive database schema to store and manage all i
 
 ## Entity Relationship Diagram
 
-[[/id/images/database-erd.svg]]
+![](./images/database-erd.svg)
 
 ## Core Tables
 

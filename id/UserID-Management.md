@@ -24,7 +24,7 @@ The system architecture consists of several integrated components:
 - **ReddIDDB**: Database backend for persistent storage
 - **ReddIDP2PManager**: Handles peer-to-peer communication for the system
 
-[[/id/images/system-architecture.svg]]
+![](./images/system-architecture.svg)
 
 ### 2.2 Database Schema
 

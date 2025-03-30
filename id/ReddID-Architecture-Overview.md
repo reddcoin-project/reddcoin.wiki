@@ -41,7 +41,7 @@ The system implements a deflationary economic model:
 5. **ReddIDDB**: Persistent storage for all identity and auction data
 6. **ReddIDP2PManager**: Handles peer-to-peer communication for identity data
 
-[[/id/images/reddid-architecture-overview.svg]]
+![](./images/reddid-architecture-overview.svg)
 
 ### Blockchain Integration
 
@@ -50,7 +50,7 @@ The system implements a deflationary economic model:
 - P2P protocol extensions for efficient identity data propagation
 - Validation rules to ensure identity system integrity
 
-[[/id/images/reddid-blockchain-integration.svg]]
+![](./images/reddid-blockchain-integration.svg)
 
 ### Reputation System
 

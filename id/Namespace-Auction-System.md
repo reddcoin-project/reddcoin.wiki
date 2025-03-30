@@ -6,7 +6,7 @@ The Namespace Auction System forms the foundation of the ReddID ecosystem by est
 
 Namespaces are valuable top-level identifiers (similar to TLDs in DNS) that establish a domain of governance within the Reddcoin identity ecosystem. Namespace owners set rules for all user IDs created within their namespace and receive a portion of all auction proceeds from user ID sales.
 
-[[/id/images/namespace-integration.svg]]
+![](./images/namespace-integration.svg)
 
 ## Namespace Properties
 
@@ -20,7 +20,7 @@ Namespaces have the following core properties:
 
 ## Auction Process
 
-[[/id/images/reddid-auction-flow.svg]]
+![](./images/reddid-auction-flow.svg)
 
 The namespace auction follows a standard process:
 
