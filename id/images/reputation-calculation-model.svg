@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <!-- Background and title -->
+  <rect width="1200" height="900" fill="#f9f9f9"/>
+  <text x="600" y="45" font-family="Arial" font-size="28" font-weight="bold" text-anchor="middle" fill="#333">ReddID Reputation Calculation Model</text>
+  <text x="600" y="75" font-family="Arial" font-size="16" text-anchor="middle" fill="#555">Based on Reddcoin Integrated Auction System v3.0</text>
+  
+  <!-- Main calculation formula -->
+  <rect x="450" y="680" width="300" height="120" rx="10" fill="#354F8C" stroke="#283C7C" stroke-width="2"/>
+  <text x="600" y="710" font-family="Arial" font-size="18" font-weight="bold" text-anchor="middle" fill="white">Overall Reputation Score</text>
+  <text x="600" y="740" font-family="Arial" font-size="14" text-anchor="middle" fill="white">Weighted Average Formula</text>
+  <text x="600" y="770" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Range: 0-100</text>
+  
+  <!-- Input Components -->
+  <!-- Longevity Score -->
+  <rect x="40" y="300" width="180" height="100" rx="5" fill="#4472C4" stroke="#3A63B1" stroke-width="2"/>
+  <text x="130" y="325" font-family="Arial" font-size="16" font-weight="bold" text-anchor="middle" fill="white">Longevity Score</text>
+  <text x="130" y="350" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Account Age (Days)</text>
+  <text x="130" y="370" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Weight: 25%</text>
+  <text x="130" y="390" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Range: 0-100</text>
+  
+  <!-- Transaction Score -->
+  <rect x="270" y="300" width="180" height="100" rx="5" fill="#4472C4" stroke="#3A63B1" stroke-width="2"/>
+  <text x="360" y="325" font-family="Arial" font-size="16" font-weight="bold" text-anchor="middle" fill="white">Transaction Score</text>
+  <text x="360" y="350" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Transaction Volume</text>
+  <text x="360" y="370" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Weight: 25%</text>
+  <text x="360" y="390" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Range: 0-100</text>
+  
+  <!-- Engagement Score -->
+  <rect x="500" y="300" width="180" height="100" rx="5" fill="#4472C4" stroke="#3A63B1" stroke-width="2"/>
+  <text x="590" y="325" font-family="Arial" font-size="16" font-weight="bold" text-anchor="middle" fill="white">Engagement Score</text>
+  <text x="590" y="350" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Social Connections</text>
+  <text x="590" y="370" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Weight: 20%</text>
+  <text x="590" y="390" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Range: 0-100</text>
+  
+  <!-- Verification Score -->
+  <rect x="730" y="300" width="180" height="100" rx="5" fill="#4472C4" stroke="#3A63B1" stroke-width="2"/>
+  <text x="820" y="325" font-family="Arial" font-size="16" font-weight="bold" text-anchor="middle" fill="white">Verification Score</text>
+  <text x="820" y="350" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Verification Level</text>
+  <text x="820" y="370" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Weight: 20%</text>
+  <text x="820" y="390" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Range: 0-100</text>
+  
+  <!-- Auction Score -->
+  <rect x="960" y="300" width="180" height="100" rx="5" fill="#4472C4" stroke="#3A63B1" stroke-width="2"/>
+  <text x="1050" y="325" font-family="Arial" font-size="16" font-weight="bold" text-anchor="middle" fill="white">Auction Score</text>
+  <text x="1050" y="350" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Bidding Behavior</text>
+  <text x="1050" y="370" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Weight: 10%</text>
+  <text x="1050" y="390" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Range: 0-100</text>
+  
+  <!-- Input Sub-Components -->
+  <!-- Longevity Sub-Components -->
+  <rect x="40" y="150" width="180" height="80" rx="5" fill="#70AD47" stroke="#5E9940" stroke-width="2"/>
+  <text x="130" y="175" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Account Age</text>
+  <text x="130" y="195" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Days Since Creation</text>
+  <text x="130" y="215" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Max Value at 365 Days</text>
+  
+  <!-- Transaction Sub-Components -->
+  <rect x="240" y="150" width="120" height="80" rx="5" fill="#70AD47" stroke="#5E9940" stroke-width="2"/>
+  <text x="300" y="175" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Volume</text>
+  <text x="300" y="195" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Total RDD</text>
+  <text x="300" y="215" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Weight: 60%</text>
+  
+  <rect x="380" y="150" width="120" height="80" rx="5" fill="#70AD47" stroke="#5E9940" stroke-width="2"/>
+  <text x="440" y="175" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Frequency</text>
+  <text x="440" y="195" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Transactions</text>
+  <text x="440" y="215" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Weight: 40%</text>
+  
+  <!-- Engagement Sub-Components -->
+  <rect x="520" y="150" width="120" height="80" rx="5" fill="#70AD47" stroke="#5E9940" stroke-width="2"/>
+  <text x="580" y="175" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Connections</text>
+  <text x="580" y="195" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Number of Links</text>
+  <text x="580" y="215" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Weight: 50%</text>
+  
+  <rect x="660" y="150" width="120" height="80" rx="5" fill="#70AD47" stroke="#5E9940" stroke-width="2"/>
+  <text x="720" y="175" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Activity</text>
+  <text x="720" y="195" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Profile Updates</text>
+  <text x="720" y="215" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Weight: 50%</text>
+  
+  <!-- Verification Sub-Components -->
+  <rect x="800" y="150" width="80" height="80" rx="5" fill="#70AD47" stroke="#5E9940" stroke-width="2"/>
+  <text x="840" y="175" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="white">None</text>
+  <text x="840" y="195" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Level 0</text>
+  <text x="840" y="215" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Score: 0</text>
+  
+  <rect x="890" y="150" width="80" height="80" rx="5" fill="#70AD47" stroke="#5E9940" stroke-width="2"/>
+  <text x="930" y="175" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Self</text>
+  <text x="930" y="195" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Level 1</text>
+  <text x="930" y="215" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Score: 25</text>
+  
+  <rect x="980" y="150" width="80" height="80" rx="5" fill="#70AD47" stroke="#5E9940" stroke-width="2"/>
+  <text x="1020" y="175" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Community</text>
+  <text x="1020" y="195" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Level 2</text>
+  <text x="1020" y="215" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Score: 75</text>
+  
+  <rect x="1070" y="150" width="80" height="80" rx="5" fill="#70AD47" stroke="#5E9940" stroke-width="2"/>
+  <text x="1110" y="175" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Official</text>
+  <text x="1110" y="195" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Level 3</text>
+  <text x="1110" y="215" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Score: 100</text>
+  
+  <!-- Auction Sub-Components -->
+  <rect x="920" y="150" width="120" height="80" rx="5" fill="#70AD47" stroke="#5E9940" stroke-width="2"/>
+  <text x="980" y="175" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Bid History</text>
+  <text x="980" y="195" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Reliability</text>
+  <text x="980" y="215" font-family="Arial" font-size="12" text-anchor="middle" fill="white">Weight: 100%</text>
+  
+  <!-- Calculation formula detail -->
+  <rect x="350" y="460" width="500" height="160" rx="10" fill="#F1F1F1" stroke="#CCCCCC" stroke-width="2"/>
+  <text x="600" y="480" font-family="Arial" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">Weighted Average Formula</text>
+  <text x="600" y="510" font-family="Arial" font-size="14" text-anchor="middle" fill="#555">Overall Score = (Longevity × 0.25) + (Transaction × 0.25) +</text>
+  <text x="600" y="535" font-family="Arial" font-size="14" text-anchor="middle" fill="#555">(Engagement × 0.20) + (Verification × 0.20) + (Auction × 0.10)</text>
+  <text x="600" y="565" font-family="Arial" font-size="14" text-anchor="middle" fill="#555">Score Normalization: All values constrained to 0-100 range</text>
+  <text x="600" y="590" font-family="Arial" font-size="14" text-anchor="middle" fill="#555">Re-calculation occurs on significant profile changes or</text>
+  <text x="600" y="615" font-family="Arial" font-size="14" text-anchor="middle" fill="#555">every 30 days minimum</text>
+  
+  <!-- Connector lines - Main components to formula -->
+  <line x1="130" y1="400" x2="500" y2="680" stroke="#555" stroke-width="2" stroke-dasharray="5,5"/>
+  <line x1="360" y1="400" x2="525" y2="680" stroke="#555" stroke-width="2" stroke-dasharray="5,5"/>
+  <line x1="590" y1="400" x2="575" y2="680" stroke="#555" stroke-width="2" stroke-dasharray="5,5"/>
+  <line x1="820" y1="400" x2="625" y2="680" stroke="#555" stroke-width="2" stroke-dasharray="5,5"/>
+  <line x1="1050" y1="400" x2="650" y2="680" stroke="#555" stroke-width="2" stroke-dasharray="5,5"/>
+  
+  <!-- Connector lines - Subcomponents to main components -->
+  <line x1="130" y1="230" x2="130" y2="300" stroke="#555" stroke-width="2"/>
+  
+  <line x1="300" y1="230" x2="330" y2="300" stroke="#555" stroke-width="2"/>
+  <line x1="440" y1="230" x2="390" y2="300" stroke="#555" stroke-width="2"/>
+  
+  <line x1="580" y1="230" x2="560" y2="300" stroke="#555" stroke-width="2"/>
+  <line x1="720" y1="230" x2="620" y2="300" stroke="#555" stroke-width="2"/>
+  
+  <line x1="840" y1="230" x2="790" y2="300" stroke="#555" stroke-width="2"/>
+  <line x1="930" y1="230" x2="810" y2="300" stroke="#555" stroke-width="2"/>
+  <line x1="1020" y1="230" x2="830" y2="300" stroke="#555" stroke-width="2"/>
+  <line x1="1110" y1="230" x2="850" y2="300" stroke="#555" stroke-width="2"/>
+  
+  <line x1="980" y1="230" x2="1000" y2="300" stroke="#555" stroke-width="2"/>
+  
+  <!-- Formula to detail -->
+  <line x1="600" y1="620" x2="600" y2="680" stroke="#555" stroke-width="3" marker-end="url(#arrowhead)"/>
+  
+  <!-- Arrowhead marker -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#555"/>
+    </marker>
+  </defs>
+  
+  <!-- Legend -->
+  <rect x="800" y="810" width="360" height="60" rx="5" fill="#F9F9F9" stroke="#CCCCCC" stroke-width="1"/>
+  <text x="980" y="830" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#333">Legend</text>
+  
+  <rect x="820" y="845" width="20" height="15" fill="#4472C4"/>
+  <text x="850" y="858" font-family="Arial" font-size="12" text-anchor="start" fill="#333">Main Component</text>
+  
+  <rect x="930" y="845" width="20" height="15" fill="#70AD47"/>
+  <text x="960" y="858" font-family="Arial" font-size="12" text-anchor="start" fill="#333">Sub-Component</text>
+  
+  <rect x="1040" y="845" width="20" height="15" fill="#354F8C"/>
+  <text x="1070" y="858" font-family="Arial" font-size="12" text-anchor="start" fill="#333">Final Output</text>
+  
+  <!-- Data flow explanation -->
+  <rect x="40" y="810" width="700" height="60" rx="5" fill="#F9F9F9" stroke="#CCCCCC" stroke-width="1"/>
+  <text x="390" y="830" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#333">Reputation Calculation Process</text>
+  <text x="390" y="855" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">Data is gathered from on-chain activity, social interactions, and verification status to calculate component scores</text>
+</svg>

@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Background -->
+  <rect width="1200" height="800" fill="#f8f9fa"/>
+  
+  <!-- Title -->
+  <text x="600" y="50" font-family="Arial, sans-serif" font-size="32" text-anchor="middle" fill="#333">ReddID Social Connection Model</text>
+  <text x="600" y="80" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#666">Reddcoin Integrated Identity System</text>
+  
+  <!-- Main user profile circles - Central user -->
+  <circle cx="600" cy="400" r="80" fill="#1e88e5" opacity="0.9"/>
+  <text x="600" y="400" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="white">alice_redd</text>
+  <text x="600" y="425" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="white">Reputation: 92</text>
+  
+  <!-- Connection Types Legend -->
+  <rect x="40" y="40" width="260" height="160" rx="5" ry="5" fill="white" stroke="#ccc" stroke-width="1"/>
+  <text x="170" y="65" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#333">Connection Types</text>
+  
+  <line x1="60" y1="85" x2="100" y2="85" stroke="#4CAF50" stroke-width="3"/>
+  <text x="105" y="90" font-family="Arial, sans-serif" font-size="14" fill="#333" dx="10">Follow</text>
+  
+  <line x1="60" y1="115" x2="100" y2="115" stroke="#2196F3" stroke-width="3" stroke-dasharray="2"/>
+  <text x="105" y="120" font-family="Arial, sans-serif" font-size="14" fill="#333" dx="10">Friend (mutual)</text>
+
+  <line x1="60" y1="145" x2="100" y2="145" stroke="#FFC107" stroke-width="3"/>
+  <text x="105" y="150" font-family="Arial, sans-serif" font-size="14" fill="#333" dx="10">Endorse</text>
+
+  <line x1="60" y1="175" x2="100" y2="175" stroke="#F44336" stroke-width="3"/>
+  <text x="105" y="180" font-family="Arial, sans-serif" font-size="14" fill="#333" dx="10">Block</text>
+
+  <!-- Visibility Legend -->
+  <rect x="40" y="220" width="260" height="130" rx="5" ry="5" fill="white" stroke="#ccc" stroke-width="1"/>
+  <text x="170" y="245" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#333">Visibility Settings</text>
+  
+  <circle cx="70" y1="275" r="10" fill="#333"/>
+  <text x="85" y="280" font-family="Arial, sans-serif" font-size="14" fill="#333" dx="10">Public</text>
+  
+  <circle cx="70" y1="305" r="10" fill="#666"/>
+  <text x="85" y="310" font-family="Arial, sans-serif" font-size="14" fill="#333" dx="10">Friends Only</text>
+  
+  <circle cx="70" y1="335" r="10" fill="#999"/>
+  <text x="85" y="340" font-family="Arial, sans-serif" font-size="14" fill="#333" dx="10">Private</text>
+
+  <!-- Connected Users -->
+  <!-- Bob - Friend -->
+  <circle cx="400" cy="200" r="60" fill="#03A9F4" opacity="0.9"/>
+  <text x="400" y="200" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="white">bob_crypto</text>
+  <text x="400" y="220" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="white">Reputation: 87</text>
+  <line x1="525" y1="325" x2="420" y2="240" stroke="#2196F3" stroke-width="3" stroke-dasharray="5"/>
+  <text x="455" y="280" font-family="Arial, sans-serif" font-size="14" fill="#2196F3" font-weight="bold">Friend</text>
+  <circle cx="455" y="300" r="8" fill="#333"/> <!-- Public visibility -->
+
+  <!-- Charlie - Following -->
+  <circle cx="280" cy="400" r="60" fill="#4CAF50" opacity="0.9"/>
+  <text x="280" y="400" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="white">charlie_defi</text>
+  <text x="280" y="420" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="white">Reputation: 72</text>
+  <line x1="525" y1="400" x2="340" y2="400" stroke="#4CAF50" stroke-width="3"/>
+  <text x="430" y="390" font-family="Arial, sans-serif" font-size="14" fill="#4CAF50" font-weight="bold">Follow</text>
+  <circle cx="430" y="410" r="8" fill="#666"/> <!-- Friends only visibility -->
+
+  <!-- Dave - Blocked -->
+  <circle cx="400" cy="600" r="60" fill="#F44336" opacity="0.8"/>
+  <text x="400" y="600" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="white">dave_spam</text>
+  <text x="400" y="620" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="white">Reputation: 21</text>
+  <line x1="525" y1="475" x2="420" y2="560" stroke="#F44336" stroke-width="3"/>
+  <text x="460" y="530" font-family="Arial, sans-serif" font-size="14" fill="#F44336" font-weight="bold">Block</text>
+  <circle cx="460" y="500" r="8" fill="#333"/> <!-- Public visibility -->
+
+  <!-- Eve - Endorsed -->
+  <circle cx="800" cy="200" r="60" fill="#FFC107" opacity="0.9"/>
+  <text x="800" y="200" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="white">eve_gaming</text>
+  <text x="800" y="220" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="white">Reputation: 84</text>
+  <line x1="675" y1="325" x2="780" y2="240" stroke="#FFC107" stroke-width="3"/>
+  <text x="750" y="280" font-family="Arial, sans-serif" font-size="14" fill="#FFC107" font-weight="bold">Endorse</text>
+  <circle cx="750" y="300" r="8" fill="#333"/> <!-- Public visibility -->
+
+  <!-- Frank - Friend -->
+  <circle cx="920" cy="400" r="60" fill="#03A9F4" opacity="0.9"/>
+  <text x="920" y="400" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="white">frank_nft</text>
+  <text x="920" y="420" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="white">Reputation: 76</text>
+  <line x1="675" y1="400" x2="860" y2="400" stroke="#2196F3" stroke-width="3" stroke-dasharray="5"/>
+  <text x="775" y="390" font-family="Arial, sans-serif" font-size="14" fill="#2196F3" font-weight="bold">Friend</text>
+  <circle cx="775" y="410" r="8" fill="#666"/> <!-- Friends only visibility -->
+
+  <!-- Grace - Follower -->
+  <circle cx="800" cy="600" r="60" fill="#4CAF50" opacity="0.9"/>
+  <text x="800" y="600" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="white">grace_art</text>
+  <text x="800" y="620" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="white">Reputation: 89</text>
+  <line x1="780" y1="540" x2="675" y2="475" stroke="#4CAF50" stroke-width="3"/>
+  <text x="720" y="520" font-family="Arial, sans-serif" font-size="14" fill="#4CAF50" font-weight="bold">Follow</text>
+  <circle cx="720" y="500" r="8" fill="#999"/> <!-- Private visibility -->
+
+  <!-- Cross-namespace resolution -->
+  <rect x="900" y="40" width="260" height="160" rx="5" ry="5" fill="white" stroke="#ccc" stroke-width="1"/>
+  <text x="1030" y="65" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#333">Cross-Namespace Resolution</text>
+  
+  <rect x="920" y="85" width="220" height="30" rx="3" ry="3" fill="#e3f2fd" stroke="#90caf9"/>
+  <text x="1030" y="105" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#333">alice_redd → alice.redd</text>
+  
+  <rect x="920" y="125" width="220" height="30" rx="3" ry="3" fill="#e3f2fd" stroke="#90caf9"/>
+  <text x="1030" y="145" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#333">alice_redd → alice.crypto</text>
+  
+  <rect x="920" y="165" width="220" height="30" rx="3" ry="3" fill="#e3f2fd" stroke="#90caf9"/>
+  <text x="1030" y="185" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#333">alice_redd → art_alice.nft</text>
+
+  <!-- Reputation impact -->
+  <rect x="900" y="220" width="260" height="130" rx="5" ry="5" fill="white" stroke="#ccc" stroke-width="1"/>
+  <text x="1030" y="245" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#333">Reputation Impact</text>
+  
+  <line x1="920" y1="275" x2="960" y2="275" stroke="#4CAF50" stroke-width="3"/>
+  <text x="965" y="280" font-family="Arial, sans-serif" font-size="14" fill="#333" dx="10">Follow: +1 pt</text>
+  
+  <line x1="920" y1="305" x2="960" y2="305" stroke="#2196F3" stroke-width="3" stroke-dasharray="5"/>
+  <text x="965" y="310" font-family="Arial, sans-serif" font-size="14" fill="#333" dx="10">Friend: +5 pts</text>
+  
+  <line x1="920" y1="335" x2="960" y2="335" stroke="#FFC107" stroke-width="3"/>
+  <text x="965" y="340" font-family="Arial, sans-serif" font-size="14" fill="#333" dx="10">Endorse: +10 pts</text>
+
+  <!-- Metadata section -->
+  <rect x="900" y="370" width="260" height="130" rx="5" ry="5" fill="white" stroke="#ccc" stroke-width="1"/>
+  <text x="1030" y="395" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#333">Connection Metadata</text>
+  
+  <rect x="920" y="415" width="220" height="20" rx="3" ry="3" fill="#f5f5f5" stroke="#e0e0e0"/>
+  <text x="1030" y="430" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">Creation Time: 2025-03-15 14:32:45</text>
+  
+  <rect x="920" y="445" width="220" height="20" rx="3" ry="3" fill="#f5f5f5" stroke="#e0e0e0"/>
+  <text x="1030" y="460" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">Last Interaction: 2025-03-29 09:15:22</text>
+  
+  <rect x="920" y="475" width="220" height="20" rx="3" ry="3" fill="#f5f5f5" stroke="#e0e0e0"/>
+  <text x="1030" y="490" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333">Custom Note: "College friend"</text>
+
+  <!-- Footer -->
+  <text x="600" y="760" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#666">Reddcoin Integrated Auction System - v3.0</text>
+  <text x="600" y="780" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#666">© 2025 The Reddcoin Core developers</text>
+</svg>

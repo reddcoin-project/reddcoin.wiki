@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Background with Qt styling -->
+  <rect width="800" height="600" fill="#f5f5f5"/>
+  
+  <!-- Main window border and title bar -->
+  <rect x="10" y="10" width="780" height="580" rx="3" fill="#ffffff" stroke="#cccccc" stroke-width="1"/>
+  <rect x="10" y="10" width="780" height="30" rx="3" fill="#0078d7"/>
+  <text x="20" y="30" font-family="Arial" font-size="14" fill="white">Reddcoin ReddID Dashboard</text>
+  
+  <!-- Top navbar with account info -->
+  <rect x="10" y="40" width="780" height="50" fill="#f0f0f0" stroke="#e0e0e0" stroke-width="1"/>
+  
+  <!-- User info in navbar -->
+  <circle cx="35" cy="65" r="15" fill="#e0e0e0"/>
+  <text x="35" y="70" font-family="Arial" font-size="12" fill="#555555" text-anchor="middle">AS</text>
+  <text x="60" y="70" font-family="Arial" font-size="14" fill="#333333" font-weight="bold">alexsmith</text>
+  
+  <!-- Navigation tabs -->
+  <rect x="150" y="40" width="120" height="50" fill="#0078d7"/>
+  <text x="210" y="70" font-family="Arial" font-size="14" fill="white" text-anchor="middle">Dashboard</text>
+  
+  <rect x="270" y="40" width="120" height="50" fill="#f0f0f0"/>
+  <text x="330" y="70" font-family="Arial" font-size="14" fill="#333333" text-anchor="middle">Profile</text>
+  
+  <rect x="390" y="40" width="120" height="50" fill="#f0f0f0"/>
+  <text x="450" y="70" font-family="Arial" font-size="14" fill="#333333" text-anchor="middle">Auctions</text>
+  
+  <rect x="510" y="40" width="120" height="50" fill="#f0f0f0"/>
+  <text x="570" y="70" font-family="Arial" font-size="14" fill="#333333" text-anchor="middle">Connections</text>
+  
+  <rect x="630" y="40" width="120" height="50" fill="#f0f0f0"/>
+  <text x="690" y="70" font-family="Arial" font-size="14" fill="#333333" text-anchor="middle">Settings</text>
+  
+  <!-- Left panel: Stats & Resources -->
+  <rect x="20" y="110" width="230" height="220" rx="3" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <rect x="20" y="110" width="230" height="30" rx="3" fill="#f0f0f0"/>
+  <text x="30" y="130" font-family="Arial" font-size="14" fill="#333333" font-weight="bold">My Resources</text>
+  
+  <!-- Resource statistics -->
+  <rect x="30" y="150" width="210" height="60" rx="3" fill="#eaf4ff" stroke="#b3d4ff" stroke-width="1"/>
+  <text x="40" y="170" font-family="Arial" font-size="12" fill="#333333" font-weight="bold">User IDs Owned:</text>
+  <text x="200" y="170" font-family="Arial" font-size="16" fill="#0056b3" font-weight="bold" text-anchor="end">5</text>
+  <text x="40" y="195" font-family="Arial" font-size="12" fill="#333333">Primary: alexsmith.redd</text>
+  
+  <rect x="30" y="220" width="210" height="60" rx="3" fill="#eaf4ff" stroke="#b3d4ff" stroke-width="1"/>
+  <text x="40" y="240" font-family="Arial" font-size="12" fill="#333333" font-weight="bold">Active Bids:</text>
+  <text x="200" y="240" font-family="Arial" font-size="16" fill="#0056b3" font-weight="bold" text-anchor="end">2</text>
+  <text x="40" y="265" font-family="Arial" font-size="12" fill="#333333">1 Namespace, 1 User ID</text>
+  
+  <!-- Reputation panel -->
+  <rect x="20" y="340" width="230" height="240" rx="3" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <rect x="20" y="340" width="230" height="30" rx="3" fill="#f0f0f0"/>
+  <text x="30" y="360" font-family="Arial" font-size="14" fill="#333333" font-weight="bold">Reputation Overview</text>
+  
+  <!-- Reputation score -->
+  <circle cx="80" cy="410" r="40" fill="none" stroke="#e0e0e0" stroke-width="5"/>
+  <path d="M80,410 L80,370 A40,40 0 0,1 112,430 z" fill="#4caf50"/>
+  <text x="80" y="415" font-family="Arial" font-size="18" fill="#333333" font-weight="bold" text-anchor="middle">78</text>
+  
+  <!-- Reputation components -->
+  <text x="140" y="395" font-family="Arial" font-size="12" fill="#333333" font-weight="bold">Components:</text>
+  
+  <text x="140" y="420" font-family="Arial" font-size="11" fill="#333333">Longevity:</text>
+  <rect x="140" y="425" width="100" height="10" rx="5" fill="#e0e0e0"/>
+  <rect x="140" y="425" width="85" height="10" rx="5" fill="#4caf50"/>
+  
+  <text x="140" y="445" font-family="Arial" font-size="11" fill="#333333">Transactions:</text>
+  <rect x="140" y="450" width="100" height="10" rx="5" fill="#e0e0e0"/>
+  <rect x="140" y="450" width="70" height="10" rx="5" fill="#4caf50"/>
+  
+  <text x="140" y="470" font-family="Arial" font-size="11" fill="#333333">Engagement:</text>
+  <rect x="140" y="475" width="100" height="10" rx="5" fill="#e0e0e0"/>
+  <rect x="140" y="475" width="90" height="10" rx="5" fill="#4caf50"/>
+  
+  <text x="140" y="495" font-family="Arial" font-size="11" fill="#333333">Verification:</text>
+  <rect x="140" y="500" width="100" height="10" rx="5" fill="#e0e0e0"/>
+  <rect x="140" y="500" width="75" height="10" rx="5" fill="#4caf50"/>
+  
+  <text x="140" y="520" font-family="Arial" font-size="11" fill="#333333">Auction:</text>
+  <rect x="140" y="525" width="100" height="10" rx="5" fill="#e0e0e0"/>
+  <rect x="140" y="525" width="65" height="10" rx="5" fill="#4caf50"/>
+  
+  <rect x="30" y="545" width="210" height="25" rx="3" fill="#f0f0f0"/>
+  <text x="135" y="562" font-family="Arial" font-size="12" fill="#333333" text-anchor="middle">View Full Report</text>
+  
+  <!-- Main panel: Active items -->
+  <rect x="270" y="110" width="510" height="220" rx="3" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <rect x="270" y="110" width="510" height="30" rx="3" fill="#f0f0f0"/>
+  <text x="280" y="130" font-family="Arial" font-size="14" fill="#333333" font-weight="bold">My User IDs</text>
+  
+  <!-- User IDs table -->
+  <rect x="280" y="150" width="490" height="30" fill="#e0e0e0"/>
+  <text x="290" y="170" font-family="Arial" font-size="12" fill="#333333" font-weight="bold">User ID</text>
+  <text x="450" y="170" font-family="Arial" font-size="12" fill="#333333" font-weight="bold">Namespace</text>
+  <text x="550" y="170" font-family="Arial" font-size="12" fill="#333333" font-weight="bold">Expiration</text>
+  <text x="670" y="170" font-family="Arial" font-size="12" fill="#333333" font-weight="bold">Action</text>
+  
+  <!-- User ID rows -->
+  <rect x="280" y="180" width="490" height="30" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="290" y="200" font-family="Arial" font-size="12" fill="#333333">alexsmith</text>
+  <text x="450" y="200" font-family="Arial" font-size="12" fill="#333333">.redd</text>
+  <text x="550" y="200" font-family="Arial" font-size="12" fill="#333333">342 days</text>
+  <rect x="670" y="185" width="70" height="20" rx="3" fill="#0078d7"/>
+  <text x="705" y="200" font-family="Arial" font-size="12" fill="white" text-anchor="middle">Manage</text>
+  
+  <rect x="280" y="210" width="490" height="30" fill="#f9f9f9" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="290" y="230" font-family="Arial" font-size="12" fill="#333333">alex</text>
+  <text x="450" y="230" font-family="Arial" font-size="12" fill="#333333">.crypto</text>
+  <text x="550" y="230" font-family="Arial" font-size="12" fill="#333333">278 days</text>
+  <rect x="670" y="215" width="70" height="20" rx="3" fill="#0078d7"/>
+  <text x="705" y="230" font-family="Arial" font-size="12" fill="white" text-anchor="middle">Manage</text>
+  
+  <rect x="280" y="240" width="490" height="30" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="290" y="260" font-family="Arial" font-size="12" fill="#333333">asmith</text>
+  <text x="450" y="260" font-family="Arial" font-size="12" fill="#333333">.social</text>
+  <text x="550" y="260" font-family="Arial" font-size="12" fill="#ff8c00">47 days</text>
+  <rect x="670" y="245" width="70" height="20" rx="3" fill="#0078d7"/>
+  <text x="705" y="260" font-family="Arial" font-size="12" fill="white" text-anchor="middle">Manage</text>
+  
+  <rect x="280" y="270" width="490" height="30" fill="#f9f9f9" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="290" y="290" font-family="Arial" font-size="12" fill="#333333">alexsmith</text>
+  <text x="450" y="290" font-family="Arial" font-size="12" fill="#333333">.game</text>
+  <text x="550" y="290" font-family="Arial" font-size="12" fill="#333333">310 days</text>
+  <rect x="670" y="275" width="70" height="20" rx="3" fill="#0078d7"/>
+  <text x="705" y="290" font-family="Arial" font-size="12" fill="white" text-anchor="middle">Manage</text>
+  
+  <rect x="280" y="300" width="490" height="20" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <rect x="640" y="300" width="130" height="20" rx="0" fill="#f0f0f0"/>
+  <text x="695" y="315" font-family="Arial" font-size="12" fill="#333333" text-anchor="middle">View All</text>
+  
+  <!-- Active Auctions panel -->
+  <rect x="270" y="340" width="510" height="240" rx="3" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <rect x="270" y="340" width="510" height="30" rx="3" fill="#f0f0f0"/>
+  <text x="280" y="360" font-family="Arial" font-size="14" fill="#333333" font-weight="bold">My Active Bids</text>
+  
+  <!-- Bids table -->
+  <rect x="280" y="380" width="490" height="30" fill="#e0e0e0"/>
+  <text x="290" y="400" font-family="Arial" font-size="12" fill="#333333" font-weight="bold">Item</text>
+  <text x="420" y="400" font-family="Arial" font-size="12" fill="#333333" font-weight="bold">Your Bid</text>
+  <text x="510" y="400" font-family="Arial" font-size="12" fill="#333333" font-weight="bold">Current High</text>
+  <text x="610" y="400" font-family="Arial" font-size="12" fill="#333333" font-weight="bold">Status</text>
+  <text x="690" y="400" font-family="Arial" font-size="12" fill="#333333" font-weight="bold">Ends In</text>
+  
+  <!-- Bids rows -->
+  <rect x="280" y="410" width="490" height="40" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="290" y="435" font-family="Arial" font-size="12" fill="#333333" font-weight="bold">finance</text>
+  <text x="290" y="450" font-family="Arial" font-size="11" fill="#555555">Namespace</text>
+  <text x="420" y="435" font-family="Arial" font-size="12" fill="#333333">50,000 RDD</text>
+  <text x="510" y="435" font-family="Arial" font-size="12" fill="#333333">60,000 RDD</text>
+  <rect x="610" y="425" width="70" height="20" rx="3" fill="#ff8c00"/>
+  <text x="645" y="440" font-family="Arial" font-size="12" fill="white" text-anchor="middle">Outbid</text>
+  <text x="690" y="435" font-family="Arial" font-size="12" fill="#333333">2d 4h</text>
+  
+  <rect x="280" y="450" width="490" height="40" fill="#f9f9f9" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="290" y="475" font-family="Arial" font-size="12" fill="#333333" font-weight="bold">exchange.redd</text>
+  <text x="290" y="490" font-family="Arial" font-size="11" fill="#555555">User ID</text>
+  <text x="420" y="475" font-family="Arial" font-size="12" fill="#333333">25,000 RDD</text>
+  <text x="510" y="475" font-family="Arial" font-size="12" fill="#333333">25,000 RDD</text>
+  <rect x="610" y="465" width="70" height="20" rx="3" fill="#4caf50"/>
+  <text x="645" y="480" font-family="Arial" font-size="12" fill="white" text-anchor="middle">Leading</text>
+  <text x="690" y="475" font-family="Arial" font-size="12" fill="#333333">1d 18h</text>
+  
+  <rect x="280" y="490" width="490" height="40" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="290" y="515" font-family="Arial" font-size="12" fill="#333333" font-weight="bold">Watchlist Auctions (3)</text>
+  <rect x="450" y="505" width="150" height="20" rx="3" fill="#f0f0f0"/>
+  <text x="525" y="520" font-family="Arial" font-size="12" fill="#333333" text-anchor="middle">View Watchlist</text>
+  
+  <!-- Notifications -->
+  <rect x="280" y="540" width="490" height="30" fill="#fff4e5" stroke="#ffd79d" stroke-width="1"/>
+  <text x="290" y="560" font-family="Arial" font-size="12" fill="#b45309">Reminder: asmith.social expires in 47 days. Consider renewing soon.</text>

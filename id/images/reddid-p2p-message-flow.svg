@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Background -->
+  <rect width="1200" height="800" fill="#f8f9fa" />
+  
+  <!-- Title -->
+  <text x="600" y="40" font-family="Arial" font-size="28" font-weight="bold" text-anchor="middle" fill="#333">ReddID P2P Message Flow Architecture</text>
+  
+  <!-- Blockchain -->
+  <rect x="400" y="100" width="400" height="80" rx="8" fill="#ffd700" stroke="#d4af37" stroke-width="2" />
+  <text x="600" y="145" font-family="Arial" font-size="22" font-weight="bold" text-anchor="middle" fill="#333">Reddcoin Blockchain</text>
+  <text x="600" y="165" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">(OP_RETURN Transactions)</text>
+  
+  <!-- Node 1 -->
+  <rect x="150" y="300" width="220" height="300" rx="10" fill="#e6f7ff" stroke="#1890ff" stroke-width="2" />
+  <text x="260" y="330" font-family="Arial" font-size="20" font-weight="bold" text-anchor="middle" fill="#333">Node A</text>
+  
+  <!-- Node 1 Components -->
+  <rect x="170" y="350" width="180" height="40" rx="5" fill="#ffffff" stroke="#1890ff" stroke-width="1" />
+  <text x="260" y="375" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">ReddIDManager</text>
+  
+  <rect x="170" y="400" width="180" height="40" rx="5" fill="#ffffff" stroke="#1890ff" stroke-width="1" />
+  <text x="260" y="425" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">ReddIDP2PManager</text>
+  
+  <rect x="170" y="450" width="180" height="40" rx="5" fill="#ffffff" stroke="#1890ff" stroke-width="1" />
+  <text x="260" y="475" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">AuctionManager</text>
+  
+  <rect x="170" y="500" width="180" height="40" rx="5" fill="#ffffff" stroke="#1890ff" stroke-width="1" />
+  <text x="260" y="525" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">ProfileManager</text>
+  
+  <rect x="170" y="550" width="180" height="30" rx="5" fill="#ffffff" stroke="#1890ff" stroke-width="1" />
+  <text x="260" y="570" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">ReddIDDB</text>
+  
+  <!-- Node 2 -->
+  <rect x="490" y="300" width="220" height="300" rx="10" fill="#e6f7ff" stroke="#1890ff" stroke-width="2" />
+  <text x="600" y="330" font-family="Arial" font-size="20" font-weight="bold" text-anchor="middle" fill="#333">Node B</text>
+  
+  <!-- Node 2 Components -->
+  <rect x="510" y="350" width="180" height="40" rx="5" fill="#ffffff" stroke="#1890ff" stroke-width="1" />
+  <text x="600" y="375" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">ReddIDManager</text>
+  
+  <rect x="510" y="400" width="180" height="40" rx="5" fill="#ffffff" stroke="#1890ff" stroke-width="1" />
+  <text x="600" y="425" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">ReddIDP2PManager</text>
+  
+  <rect x="510" y="450" width="180" height="40" rx="5" fill="#ffffff" stroke="#1890ff" stroke-width="1" />
+  <text x="600" y="475" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">AuctionManager</text>
+  
+  <rect x="510" y="500" width="180" height="40" rx="5" fill="#ffffff" stroke="#1890ff" stroke-width="1" />
+  <text x="600" y="525" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">ProfileManager</text>
+  
+  <rect x="510" y="550" width="180" height="30" rx="5" fill="#ffffff" stroke="#1890ff" stroke-width="1" />
+  <text x="600" y="570" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">ReddIDDB</text>
+  
+  <!-- Node 3 -->
+  <rect x="830" y="300" width="220" height="300" rx="10" fill="#e6f7ff" stroke="#1890ff" stroke-width="2" />
+  <text x="940" y="330" font-family="Arial" font-size="20" font-weight="bold" text-anchor="middle" fill="#333">Node C</text>
+  
+  <!-- Node 3 Components -->
+  <rect x="850" y="350" width="180" height="40" rx="5" fill="#ffffff" stroke="#1890ff" stroke-width="1" />
+  <text x="940" y="375" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">ReddIDManager</text>
+  
+  <rect x="850" y="400" width="180" height="40" rx="5" fill="#ffffff" stroke="#1890ff" stroke-width="1" />
+  <text x="940" y="425" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">ReddIDP2PManager</text>
+  
+  <rect x="850" y="450" width="180" height="40" rx="5" fill="#ffffff" stroke="#1890ff" stroke-width="1" />
+  <text x="940" y="475" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">AuctionManager</text>
+  
+  <rect x="850" y="500" width="180" height="40" rx="5" fill="#ffffff" stroke="#1890ff" stroke-width="1" />
+  <text x="940" y="525" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">ProfileManager</text>
+  
+  <rect x="850" y="550" width="180" height="30" rx="5" fill="#ffffff" stroke="#1890ff" stroke-width="1" />
+  <text x="940" y="570" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">ReddIDDB</text>
+  
+  <!-- Legend -->
+  <rect x="950" y="650" width="200" height="120" rx="5" fill="#ffffff" stroke="#666666" stroke-width="1" />
+  <text x="1050" y="670" font-family="Arial" font-size="16" font-weight="bold" text-anchor="middle">Legend</text>
+  
+  <line x1="970" y1="690" x2="1000" y2="690" stroke="#ff8c00" stroke-width="2" stroke-dasharray="5,3" />
+  <text x="1080" y="695" font-family="Arial" font-size="14">Blockchain Tx</text>
+  
+  <line x1="970" y1="715" x2="1000" y2="715" stroke="#1890ff" stroke-width="2" />
+  <text x="1085" y="720" font-family="Arial" font-size="14">P2P Messages</text>
+  
+  <line x1="970" y1="740" x2="1000" y2="740" stroke="#53c41a" stroke-width="2" stroke-dasharray="1,1" />
+  <text x="1076" y="745" font-family="Arial" font-size="14">Data Request</text>
+  
+  <line x1="970" y1="765" x2="1000" y2="765" stroke="#722ed1" stroke-width="2" />
+  <text x="1083" y="770" font-family="Arial" font-size="14">Data Response</text>
+  
+  <!-- Connection Lines -->
+  <!-- 1. Node A to Blockchain (Creation) -->
+  <path d="M 260 350 C 260 180 400 150 450 150" fill="none" stroke="#ff8c00" stroke-width="2" stroke-dasharray="5,3" />
+  <polygon points="450,150 442,146 442,154" fill="#ff8c00" />
+  <text x="300" y="200" font-family="Arial" font-size="12" fill="#333">1. Create Namespace</text>
+  <text x="300" y="215" font-family="Arial" font-size="12" fill="#333">Auction (OP_RETURN)</text>
+
+  <!-- 2. Blockchain to Node B & C (Validation) -->
+  <path d="M 600 180 C 600 220 600 270 600 300" fill="none" stroke="#ff8c00" stroke-width="2" stroke-dasharray="5,3" />
+  <polygon points="600,300 596,292 604,292" fill="#ff8c00" />
+  <text x="610" y="240" font-family="Arial" font-size="12" fill="#333">2. Blockchain</text>
+  <text x="610" y="255" font-family="Arial" font-size="12" fill="#333">Validation</text>
+
+  <path d="M 700 150 C 800 150 850 200 860 300" fill="none" stroke="#ff8c00" stroke-width="2" stroke-dasharray="5,3" />
+  <polygon points="860,300 856,292 864,292" fill="#ff8c00" />
+  
+  <!-- 3. Node A to Node B (P2P Announce) -->
+  <path d="M 350 420 Q 420 420 490 420" fill="none" stroke="#1890ff" stroke-width="2" />
+  <polygon points="490,420 482,416 482,424" fill="#1890ff" />
+  <text x="400" y="405" font-family="Arial" font-size="12" fill="#333">3. MSG_NAMESPACE_AUCTION_ANNOUNCE</text>
+  
+  <!-- 4. Node B to Node C (P2P Relay) -->
+  <path d="M 690 420 Q 760 420 830 420" fill="none" stroke="#1890ff" stroke-width="2" />
+  <polygon points="830,420 822,416 822,424" fill="#1890ff" />
+  <text x="760" y="405" font-family="Arial" font-size="12" fill="#333">4. Relay</text>
+  
+  <!-- 5. Node B to Node A (Config Request) -->
+  <path d="M 510 460 Q 440 460 370 460" fill="none" stroke="#53c41a" stroke-width="2" stroke-dasharray="1,1" />
+  <polygon points="370,460 378,456 378,464" fill="#53c41a" />
+  <text x="430" y="445" font-family="Arial" font-size="12" fill="#333">5. MSG_NAMESPACE_CONFIG_REQUEST</text>
+  
+  <!-- 6. Node A to Node B (Config Response) -->
+  <path d="M 350 480 Q 420 480 490 480" fill="none" stroke="#722ed1" stroke-width="2" />
+  <polygon points="490,480 482,476 482,484" fill="#722ed1" />
+  <text x="420" y="495" font-family="Arial" font-size="12" fill="#333">6. MSG_NAMESPACE_CONFIG_RESPONSE</text>
+
+  <!-- 7. Node C to Node A (Direct Bid) -->
+  <path d="M 850 520 Q 600 550 370 520" fill="none" stroke="#1890ff" stroke-width="2" />
+  <polygon points="370,520 377,516 377,524" fill="#1890ff" />
+  <text x="550" y="570" font-family="Arial" font-size="12" fill="#333">7. MSG_NAMESPACE_AUCTION_BID</text>
+  
+  <!-- 8. Node A to Blockchain (Bid TX) -->
+  <path d="M 260 350 C 200 250 300 200 400 150" fill="none" stroke="#ff8c00" stroke-width="2" stroke-dasharray="5,3" />
+  <polygon points="400,150 394,146 394,154" fill="#ff8c00" />
+  <text x="190" y="260" font-family="Arial" font-size="12" fill="#333">8. Record Bid</text>
+  <text x="190" y="275" font-family="Arial" font-size="12" fill="#333">(OP_RETURN)</text>
+  
+  <!-- 9. Node A Broadcast Finalization -->
+  <path d="M 260 400 C 260 630 600 670 600 600" fill="none" stroke="#1890ff" stroke-width="2" />
+  <polygon points="600,600 596,608 604,608" fill="#1890ff" />
+  <text x="350" y="650" font-family="Arial" font-size="12" fill="#333">9. MSG_NAMESPACE_AUCTION_FINALIZE</text>
+  
+  <path d="M 260 400 C 100 550 700 700 940 600" fill="none" stroke="#1890ff" stroke-width="2" />
+  <polygon points="940,600 936,608 944,608" fill="#1890ff" />
+  
+  <!-- 10. Profile updates -->
+  <path d="M 830 510 C 700 440 430 440 370 510" fill="none" stroke="#722ed1" stroke-width="2" />
+  <polygon points="370,510 376,506 376,514" fill="#722ed1" />
+  <text x="600" y="510" font-family="Arial" font-size="12" fill="#333">10. MSG_REDDID_PROFILE_UPDATE</text>
+  
+  <path d="M 350 530 C 400 620 800 620 850 530" fill="none" stroke="#722ed1" stroke-width="2" />
+  <polygon points="850,530 844,526 844,534" fill="#722ed1" />
+  <text x="600" y="630" font-family="Arial" font-size="12" fill="#333">11. MSG_REDDID_CONNECTION</text>
+  
+  <!-- Traffic arrows between nodes and blockchain -->
+  <text x="100" y="670" font-family="Arial" font-size="16" font-weight="bold">Key Message Flows:</text>
+  <text x="100" y="695" font-family="Arial" font-size="14">1. Namespace/ID operations recorded on blockchain via OP_RETURN</text>
+  <text x="100" y="715" font-family="Arial" font-size="14">2. P2P network distributes auction announcements and bids</text>
+  <text x="100" y="735" font-family="Arial" font-size="14">3. Configuration data requested and shared between nodes</text>
+  <text x="100" y="755" font-family="Arial" font-size="14">4. Profile updates and social connections broadcasted across network</text>
+</svg>

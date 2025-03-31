@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Background -->
+  <rect width="1200" height="800" fill="#f8f9fa"/>
+
+  <!-- Title -->
+  <text x="600" y="40" font-family="Arial" font-size="24" font-weight="bold" text-anchor="middle" fill="#333">Reddcoin Namespace Integration Architecture</text>
+
+  <!-- System Layers Background -->
+  <rect x="50" y="80" width="1100" height="200" rx="10" fill="#e2f0ff" stroke="#3498db" stroke-width="2"/>
+  <rect x="50" y="300" width="1100" height="200" rx="10" fill="#fff0e2" stroke="#e67e22" stroke-width="2"/>
+  <rect x="50" y="520" width="1100" height="200" rx="10" fill="#e2ffe8" stroke="#2ecc71" stroke-width="2"/>
+
+  <!-- Layer Labels -->
+  <text x="100" y="110" font-family="Arial" font-size="18" font-weight="bold" fill="#3498db">Namespace Layer</text>
+  <text x="100" y="330" font-family="Arial" font-size="18" font-weight="bold" fill="#e67e22">User ID Layer</text>
+  <text x="100" y="550" font-family="Arial" font-size="18" font-weight="bold" fill="#2ecc71">ReddID Layer</text>
+
+  <!-- Namespace Layer Elements -->
+  <!-- Namespace Manager -->
+  <rect x="150" y="130" width="180" height="100" rx="5" fill="#ffffff" stroke="#3498db" stroke-width="2"/>
+  <text x="240" y="155" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#333">Namespace Manager</text>
+  <text x="240" y="175" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Registry and Ownership</text>
+  <text x="240" y="195" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Configuration</text>
+  <text x="240" y="215" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Rules Enforcement</text>
+
+  <!-- Namespace Auction System -->
+  <rect x="370" y="130" width="180" height="100" rx="5" fill="#ffffff" stroke="#3498db" stroke-width="2"/>
+  <text x="460" y="155" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#333">Namespace Auctions</text>
+  <text x="460" y="175" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Pricing Model</text>
+  <text x="460" y="195" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Bidding Process</text>
+  <text x="460" y="215" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Revenue Distribution</text>
+
+  <!-- Namespace Database -->
+  <rect x="590" y="130" width="180" height="100" rx="5" fill="#ffffff" stroke="#3498db" stroke-width="2"/>
+  <text x="680" y="155" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#333">Namespace Database</text>
+  <text x="680" y="175" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Configuration Storage</text>
+  <text x="680" y="195" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Pricing Tiers</text>
+  <text x="680" y="215" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Ownership Records</text>
+
+  <!-- Namespace Governance -->
+  <rect x="810" y="130" width="180" height="100" rx="5" fill="#ffffff" stroke="#3498db" stroke-width="2"/>
+  <text x="900" y="155" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#333">Namespace Governance</text>
+  <text x="900" y="175" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Parameter Boundaries</text>
+  <text x="900" y="195" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Policy Enforcement</text>
+  <text x="900" y="215" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Dispute Resolution</text>
+
+  <!-- User ID Layer Elements -->
+  <!-- User ID Registry -->
+  <rect x="150" y="350" width="180" height="100" rx="5" fill="#ffffff" stroke="#e67e22" stroke-width="2"/>
+  <text x="240" y="375" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#333">User ID Registry</text>
+  <text x="240" y="395" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Name Registration</text>
+  <text x="240" y="415" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Namespace Compliance</text>
+  <text x="240" y="435" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- User ID Validation</text>
+
+  <!-- User ID Auction System -->
+  <rect x="370" y="350" width="180" height="100" rx="5" fill="#ffffff" stroke="#e67e22" stroke-width="2"/>
+  <text x="460" y="375" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#333">User ID Auctions</text>
+  <text x="460" y="395" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Tiered Pricing</text>
+  <text x="460" y="415" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Namespace Rules</text>
+  <text x="460" y="435" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Revenue Sharing</text>
+
+  <!-- User ID Database -->
+  <rect x="590" y="350" width="180" height="100" rx="5" fill="#ffffff" stroke="#e67e22" stroke-width="2"/>
+  <text x="680" y="375" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#333">User ID Database</text>
+  <text x="680" y="395" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- ID Records</text>
+  <text x="680" y="415" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Ownership Data</text>
+  <text x="680" y="435" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Transaction History</text>
+
+  <!-- User ID Renewal System -->
+  <rect x="810" y="350" width="180" height="100" rx="5" fill="#ffffff" stroke="#e67e22" stroke-width="2"/>
+  <text x="900" y="375" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#333">Renewal System</text>
+  <text x="900" y="395" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Usage Tracking</text>
+  <text x="900" y="415" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Fee Calculation</text>
+  <text x="900" y="435" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Expiration Mgmt</text>
+
+  <!-- ReddID Layer Elements -->
+  <!-- Profile Manager -->
+  <rect x="150" y="570" width="180" height="100" rx="5" fill="#ffffff" stroke="#2ecc71" stroke-width="2"/>
+  <text x="240" y="595" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#333">Profile Manager</text>
+  <text x="240" y="615" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Identity Profiles</text>
+  <text x="240" y="635" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Cross-ID Linking</text>
+  <text x="240" y="655" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Metadata Storage</text>
+
+  <!-- Social Connections -->
+  <rect x="370" y="570" width="180" height="100" rx="5" fill="#ffffff" stroke="#2ecc71" stroke-width="2"/>
+  <text x="460" y="595" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#333">Social Framework</text>
+  <text x="460" y="615" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Connection Types</text>
+  <text x="460" y="635" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Privacy Controls</text>
+  <text x="460" y="655" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Social Discovery</text>
+
+  <!-- Reputation System -->
+  <rect x="590" y="570" width="180" height="100" rx="5" fill="#ffffff" stroke="#2ecc71" stroke-width="2"/>
+  <text x="680" y="595" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#333">Reputation System</text>
+  <text x="680" y="615" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Score Calculation</text>
+  <text x="680" y="635" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Verification Status</text>
+  <text x="680" y="655" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Activity Metrics</text>
+
+  <!-- Resolution System -->
+  <rect x="810" y="570" width="180" height="100" rx="5" fill="#ffffff" stroke="#2ecc71" stroke-width="2"/>
+  <text x="900" y="595" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#333">Resolution System</text>
+  <text x="900" y="615" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Cross-Namespace ID</text>
+  <text x="900" y="635" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- ID Priority Rules</text>
+  <text x="900" y="655" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">- Update Propagation</text>
+
+  <!-- Data Flow Arrows -->
+  <!-- Namespace to User ID -->
+  <path d="M240,230 L240,350" stroke="#555" stroke-width="2" stroke-dasharray="5,5" fill="none"/>
+  <path d="M235,340 L240,350 L245,340" stroke="#555" stroke-width="2" fill="none"/>
+
+  <path d="M460,230 L460,350" stroke="#555" stroke-width="2" stroke-dasharray="5,5" fill="none"/>
+  <path d="M455,340 L460,350 L465,340" stroke="#555" stroke-width="2" fill="none"/>
+
+  <path d="M680,230 L680,350" stroke="#555" stroke-width="2" stroke-dasharray="5,5" fill="none"/>
+  <path d="M675,340 L680,350 L685,340" stroke="#555" stroke-width="2" fill="none"/>
+
+  <path d="M900,230 L900,350" stroke="#555" stroke-width="2" stroke-dasharray="5,5" fill="none"/>
+  <path d="M895,340 L900,350 L905,340" stroke="#555" stroke-width="2" fill="none"/>
+
+  <!-- User ID to ReddID -->
+  <path d="M240,450 L240,570" stroke="#555" stroke-width="2" stroke-dasharray="5,5" fill="none"/>
+  <path d="M235,560 L240,570 L245,560" stroke="#555" stroke-width="2" fill="none"/>
+
+  <path d="M460,450 L460,570" stroke="#555" stroke-width="2" stroke-dasharray="5,5" fill="none"/>
+  <path d="M455,560 L460,570 L465,560" stroke="#555" stroke-width="2" fill="none"/>
+
+  <path d="M680,450 L680,570" stroke="#555" stroke-width="2" stroke-dasharray="5,5" fill="none"/>
+  <path d="M675,560 L680,570 L685,560" stroke="#555" stroke-width="2" fill="none"/>
+
+  <path d="M900,450 L900,570" stroke="#555" stroke-width="2" stroke-dasharray="5,5" fill="none"/>
+  <path d="M895,560 L900,570 L905,560" stroke="#555" stroke-width="2" fill="none"/>
+
+  <!-- Horizontal Connections Within Layers -->
+  <!-- Namespace Layer -->
+  <path d="M330,180 L370,180" stroke="#3498db" stroke-width="2" fill="none"/>
+  <path d="M360,175 L370,180 L360,185" stroke="#3498db" stroke-width="2" fill="none"/>
+
+  <path d="M550,180 L590,180" stroke="#3498db" stroke-width="2" fill="none"/>
+  <path d="M580,175 L590,180 L580,185" stroke="#3498db" stroke-width="2" fill="none"/>
+
+  <path d="M770,180 L810,180" stroke="#3498db" stroke-width="2" fill="none"/>
+  <path d="M800,175 L810,180 L800,185" stroke="#3498db" stroke-width="2" fill="none"/>
+
+  <!-- User ID Layer -->
+  <path d="M330,400 L370,400" stroke="#e67e22" stroke-width="2" fill="none"/>
+  <path d="M360,395 L370,400 L360,405" stroke="#e67e22" stroke-width="2" fill="none"/>
+
+  <path d="M550,400 L590,400" stroke="#e67e22" stroke-width="2" fill="none"/>
+  <path d="M580,395 L590,400 L580,405" stroke="#e67e22" stroke-width="2" fill="none"/>
+
+  <path d="M770,400 L810,400" stroke="#e67e22" stroke-width="2" fill="none"/>
+  <path d="M800,395 L810,400 L800,405" stroke="#e67e22" stroke-width="2" fill="none"/>
+
+  <!-- ReddID Layer -->
+  <path d="M330,620 L370,620" stroke="#2ecc71" stroke-width="2" fill="none"/>
+  <path d="M360,615 L370,620 L360,625" stroke="#2ecc71" stroke-width="2" fill="none"/>
+
+  <path d="M550,620 L590,620" stroke="#2ecc71" stroke-width="2" fill="none"/>
+  <path d="M580,615 L590,620 L580,625" stroke="#2ecc71" stroke-width="2" fill="none"/>
+
+  <path d="M770,620 L810,620" stroke="#2ecc71" stroke-width="2" fill="none"/>
+  <path d="M800,615 L810,620 L800,625" stroke="#2ecc71" stroke-width="2" fill="none"/>
+
+  <!-- Cross-Layer Cross Connections - Key Integrations -->
+  <path d="M200,230 C200,290 340,290 340,350" stroke="#8e44ad" stroke-width="2" stroke-dasharray="5,5" fill="none"/>
+  <path d="M335,340 L340,350 L345,340" stroke="#8e44ad" stroke-width="2" fill="none"/>
+
+  <path d="M420,230 C420,290 620,290 620,350" stroke="#8e44ad" stroke-width="2" stroke-dasharray="5,5" fill="none"/>
+  <path d="M615,340 L620,350 L625,340" stroke="#8e44ad" stroke-width="2" fill="none"/>
+
+  <path d="M400,450 C400,500 780,500 780,570" stroke="#8e44ad" stroke-width="2" stroke-dasharray="5,5" fill="none"/>
+  <path d="M775,560 L780,570 L785,560" stroke="#8e44ad" stroke-width="2" fill="none"/>
+
+  <path d="M650,450 C650,510 330,510 330,570" stroke="#8e44ad" stroke-width="2" stroke-dasharray="5,5" fill="none"/>
+  <path d="M325,560 L330,570 L335,560" stroke="#8e44ad" stroke-width="2" fill="none"/>
+
+  <!-- Central Integration Hub - Connection between all systems -->
+  <circle cx="1000" cy="400" r="50" fill="#ffffff" stroke="#8e44ad" stroke-width="2"/>
+  <text x="1000" y="385" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#333">ReddID</text>
+  <text x="1000" y="405" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#333">Manager</text>
+  <text x="1000" y="425" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">Central Controller</text>
+
+  <!-- Connections to Hub -->
+  <path d="M900,180 C960,180 1000,250 1000,350" stroke="#8e44ad" stroke-width="2" fill="none"/>
+  <path d="M995,340 L1000,350 L1005,340" stroke="#8e44ad" stroke-width="2" fill="none"/>
+
+  <path d="M950,400 L1000,400" stroke="#8e44ad" stroke-width="2" fill="none"/>
+  <path d="M990,395 L1000,400 L990,405" stroke="#8e44ad" stroke-width="2" fill="none"/>
+
+  <path d="M900,620 C960,620 1000,550 1000,450" stroke="#8e44ad" stroke-width="2" fill="none"/>
+  <path d="M995,460 L1000,450 L1005,460" stroke="#8e44ad" stroke-width="2" fill="none"/>
+
+  <!-- Blockchain Integration -->
+  <rect x="950" y="700" width="200" height="60" rx="5" fill="#ecf0f1" stroke="#34495e" stroke-width="2"/>
+  <text x="1050" y="730" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#333">Blockchain (ReddCoin)</text>
+  <text x="1050" y="750" font-family="Arial" font-size="12" text-anchor="middle" fill="#555">OP_RETURN Integration</text>
+
+  <!-- Blockchain Connection -->
+  <path d="M1000,450 L1000,700" stroke="#34495e" stroke-width="2" stroke-dasharray="5,5" fill="none"/>
+  <path d="M995,690 L1000,700 L1005,690" stroke="#34495e" stroke-width="2" fill="none"/>
+
+  <!-- Legend -->
+  <rect x="50" y="730" width="20" height="10" fill="#3498db"/>
+  <text x="80" y="740" font-family="Arial" font-size="12" fill="#333">Namespace Layer</text>
+
+  <rect x="200" y="730" width="20" height="10" fill="#e67e22"/>
+  <text x="230" y="740" font-family="Arial" font-size="12" fill="#333">User ID Layer</text>
+
+  <rect x="350" y="730" width="20" height="10" fill="#2ecc71"/>
+  <text x="380" y="740" font-family="Arial" font-size="12" fill="#333">ReddID Layer</text>
+
+  <rect x="500" y="730" width="20" height="10" fill="#8e44ad"/>
+  <text x="530" y="740" font-family="Arial" font-size="12" fill="#333">Cross-layer Integration</text>
+
+  <rect x="700" y="730" width="20" height="10" fill="#34495e"/>
+  <text x="730" y="740" font-family="Arial" font-size="12" fill="#333">Blockchain Integration</text>
+</svg>

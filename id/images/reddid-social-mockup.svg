@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Background with Qt styling -->
+  <rect width="800" height="600" fill="#f5f5f5"/>
+  
+  <!-- Main window border and title bar -->
+  <rect x="10" y="10" width="780" height="580" rx="3" fill="#ffffff" stroke="#cccccc" stroke-width="1"/>
+  <rect x="10" y="10" width="780" height="30" rx="3" fill="#0078d7"/>
+  <text x="20" y="30" font-family="Arial" font-size="14" fill="white">Reddcoin Social Connections</text>
+  
+  <!-- Top navbar with account info -->
+  <rect x="10" y="40" width="780" height="50" fill="#f0f0f0" stroke="#e0e0e0" stroke-width="1"/>
+  
+  <!-- User info in navbar -->
+  <circle cx="35" cy="65" r="15" fill="#e0e0e0"/>
+  <text x="35" y="70" font-family="Arial" font-size="12" fill="#555555" text-anchor="middle">AS</text>
+  <text x="60" y="70" font-family="Arial" font-size="14" fill="#333333" font-weight="bold">alexsmith</text>
+  
+  <!-- Navigation tabs -->
+  <rect x="150" y="40" width="120" height="50" fill="#f0f0f0"/>
+  <text x="210" y="70" font-family="Arial" font-size="14" fill="#333333" text-anchor="middle">Dashboard</text>
+  
+  <rect x="270" y="40" width="120" height="50" fill="#f0f0f0"/>
+  <text x="330" y="70" font-family="Arial" font-size="14" fill="#333333" text-anchor="middle">Profile</text>
+  
+  <rect x="390" y="40" width="120" height="50" fill="#f0f0f0"/>
+  <text x="450" y="70" font-family="Arial" font-size="14" fill="#333333" text-anchor="middle">Auctions</text>
+  
+  <rect x="510" y="40" width="120" height="50" fill="#0078d7"/>
+  <text x="570" y="70" font-family="Arial" font-size="14" fill="white" text-anchor="middle">Connections</text>
+  
+  <rect x="630" y="40" width="120" height="50" fill="#f0f0f0"/>
+  <text x="690" y="70" font-family="Arial" font-size="14" fill="#333333" text-anchor="middle">Settings</text>
+  
+  <!-- Left panel: Connection types and filters -->
+  <rect x="20" y="110" width="200" height="470" rx="3" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <rect x="20" y="110" width="200" height="30" rx="3" fill="#f0f0f0"/>
+  <text x="30" y="130" font-family="Arial" font-size="14" fill="#333333" font-weight="bold">Connection Types</text>
+  
+  <!-- Connection type filters -->
+  <rect x="30" y="150" width="180" height="40" rx="3" fill="#0078d7"/>
+  <text x="50" y="175" font-family="Arial" font-size="14" fill="white">All Connections (42)</text>
+  
+  <rect x="30" y="200" width="180" height="40" rx="3" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="50" y="225" font-family="Arial" font-size="14" fill="#333333">Following (36)</text>
+  
+  <rect x="30" y="250" width="180" height="40" rx="3" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="50" y="275" font-family="Arial" font-size="14" fill="#333333">Friends (18)</text>
+  
+  <rect x="30" y="300" width="180" height="40" rx="3" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="50" y="325" font-family="Arial" font-size="14" fill="#333333">Endorsed (5)</text>
+  
+  <rect x="30" y="350" width="180" height="40" rx="3" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="50" y="375" font-family="Arial" font-size="14" fill="#333333">Blocked (1)</text>
+  
+  <line x1="30" y1="410" x2="190" y2="410" stroke="#e0e0e0" stroke-width="1"/>
+  
+  <rect x="30" y="430" width="180" height="40" rx="3" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="50" y="455" font-family="Arial" font-size="14" fill="#333333">Followers (29)</text>
+  
+  <rect x="30" y="480" width="180" height="40" rx="3" fill="#0078d7"/>
+  <text x="120" y="505" font-family="Arial" font-size="14" fill="white" text-anchor="middle">Add Connection</text>
+  
+  <!-- Main panel: Connection list -->
+  <rect x="240" y="110" width="540" height="470" rx="3" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  
+  <!-- Search box -->
+  <rect x="250" y="120" width="400" height="30" rx="3" fill="white" stroke="#cccccc" stroke-width="1"/>
+  <text x="265" y="140" font-family="Arial" font-size="12" fill="#999999">Search connections...</text>
+  <rect x="660" y="120" width="110" height="30" rx="3" fill="#0078d7"/>
+  <text x="715" y="140" font-family="Arial" font-size="12" fill="white" text-anchor="middle">Search</text>
+  
+  <!-- Sort options -->
+  <text x="250" y="170" font-family="Arial" font-size="12" fill="#333333">Sort by:</text>
+  <rect x="300" y="155" width="150" height="25" rx="2" fill="white" stroke="#cccccc" stroke-width="1"/>
+  <text x="310" y="172" font-family="Arial" font-size="12" fill="#333333">Recent Activity</text>
+  <polygon points="440,167 450,162 450,172" fill="#555555"/>
+  
+  <!-- Connection list -->
+  <rect x="250" y="190" width="520" height="380" fill="#f9f9f9" stroke="#e0e0e0" stroke-width="1"/>
+  
+  <!-- Connection items -->
+  <rect x="260" y="200" width="500" height="70" rx="3" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <circle cx="295" cy="235" r="25" fill="#e0e0e0"/>
+  <text x="295" y="240" font-family="Arial" font-size="14" fill="#555555" text-anchor="middle">JD</text>
+  <text x="330" y="225" font-family="Arial" font-size="14" fill="#333333" font-weight="bold">johndoe</text>
+  <rect x="390" y="215" width="60" height="20" rx="10" fill="#0078d7"/>
+  <text x="420" y="230" font-family="Arial" font-size="12" fill="white" text-anchor="middle">Friend</text>
+  <text x="330" y="245" font-family="Arial" font-size="12" fill="#555555">Last active: 2 hours ago</text>
+  <rect x="650" y="220" width="100" height="30" rx="3" fill="#f0f0f0"/>
+  <text x="700" y="240" font-family="Arial" font-size="12" fill="#333333" text-anchor="middle">Message</text>
+  
+  <rect x="260" y="280" width="500" height="70" rx="3" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <circle cx="295" cy="315" r="25" fill="#e0e0e0"/>
+  <text x="295" y="320" font-family="Arial" font-size="14" fill="#555555" text-anchor="middle">SM</text>
+  <text x="330" y="305" font-family="Arial" font-size="14" fill="#333333" font-weight="bold">sarahmiller</text>
+  <rect x="390" y="295" width="70" height="20" rx="10" fill="#4caf50"/>
+  <text x="425" y="310" font-family="Arial" font-size="12" fill="white" text-anchor="middle">Endorsed</text>
+  <text x="330" y="325" font-family="Arial" font-size="12" fill="#555555">Last active: 1 day ago</text>
+  <rect x="650" y="300" width="100" height="30" rx="3" fill="#f0f0f0"/>
+  <text x="700" y="320" font-family="Arial" font-size="12" fill="#333333" text-anchor="middle">Message</text>
+  
+  <rect x="260" y="360" width="500" height="70" rx="3" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <circle cx="295" cy="395" r="25" fill="#e0e0e0"/>
+  <text x="295" y="400" font-family="Arial" font-size="14" fill="#555555" text-anchor="middle">RH</text>
+  <text x="330" y="385" font-family="Arial" font-size="14" fill="#333333" font-weight="bold">roberthall</text>
+  <rect x="390" y="375" width="80" height="20" rx="10" fill="#0078d7"/>
+  <text x="430" y="390" font-family="Arial" font-size="12" fill="white" text-anchor="middle">Following</text>
+  <text x="330" y="405" font-family="Arial" font-size="12" fill="#555555">Last active: 3 days ago</text>
+  <rect x="650" y="380" width="100" height="30" rx="3" fill="#f0f0f0"/>
+  <text x="700" y="400" font-family="Arial" font-size="12" fill="#333333" text-anchor="middle">Message</text>
+  
+  <rect x="260" y="440" width="500" height="70" rx="3" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <circle cx="295" cy="475" r="25" fill="#e0e0e0"/>
+  <text x="295" y="480" font-family="Arial" font-size="14" fill="#555555" text-anchor="middle">AW</text>
+  <text x="330" y="465" font-family="Arial" font-size="14" fill="#333333" font-weight="bold">amywilson</text>
+  <rect x="390" y="455" width="80" height="20" rx="10" fill="#0078d7"/>
+  <text x="430" y="470" font-family="Arial" font-size="12" fill="white" text-anchor="middle">Following</text>
+  <text x="330" y="485" font-family="Arial" font-size="12" fill="#555555">Last active: 1 week ago</text>
+  <rect x="650" y="460" width="100" height="30" rx="3" fill="#f0f0f0"/>
+  <text x="700" y="480" font-family="Arial" font-size="12" fill="#333333" text-anchor="middle">Message</text>
+  
+  <!-- Pagination -->
+  <rect x="450" y="550" width="30" height="30" rx="3" fill="#e0e0e0"/>
+  <text x="465" y="570" font-family="Arial" font-size="12" fill="#333333" text-anchor="middle">1</text>
+  <rect x="490" y="550" width="30" height="30" rx="3" fill="white" stroke="#cccccc" stroke-width="1"/>
+  <text x="505" y="570" font-family="Arial" font-size="12" fill="#333333" text-anchor="middle">2</text>
+  <rect x="530" y="550" width="30" height="30" rx="3" fill="white" stroke="#cccccc" stroke-width="1"/>
+  <text x="545" y="570" font-family="Arial" font-size="12" fill="#333333" text-anchor="middle">3</text>
+  <rect x="570" y="550" width="30" height="30" rx="3" fill="white" stroke="#cccccc" stroke-width="1"/>
+  <text x="585" y="570" font-family="Arial" font-size="12" fill="#333333" text-anchor="middle">></text>
+</svg>
