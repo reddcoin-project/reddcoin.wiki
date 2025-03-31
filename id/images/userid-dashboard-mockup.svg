@@ -168,3 +168,4 @@
   <!-- Notifications -->
   <rect x="280" y="540" width="490" height="30" fill="#fff4e5" stroke="#ffd79d" stroke-width="1"/>
   <text x="290" y="560" font-family="Arial" font-size="12" fill="#b45309">Reminder: asmith.social expires in 47 days. Consider renewing soon.</text>
+</svg>

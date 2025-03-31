@@ -1,178 +1,885 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700">
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 900 700"
+   version="1.1"
+   id="svg69"
+   sodipodi:docname="reddid-user-dashboard-complete.svg"
+   inkscape:version="1.4 (e7c3feb, 2024-10-09)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs69" />
+  <sodipodi:namedview
+     id="namedview69"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="2.7014286"
+     inkscape:cx="450.13221"
+     inkscape:cy="350"
+     inkscape:window-width="3786"
+     inkscape:window-height="2096"
+     inkscape:window-x="54"
+     inkscape:window-y="27"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg69" />
   <!-- Background -->
-  <rect width="900" height="700" fill="#f0f0f0"/>
-  
+  <rect
+     width="900"
+     height="700"
+     fill="#f0f0f0"
+     id="rect1" />
   <!-- Main Window Border -->
-  <rect x="10" y="10" width="880" height="680" rx="5" fill="#ffffff" stroke="#d0d0d0" stroke-width="1"/>
-  
+  <rect
+     x="10"
+     y="10"
+     width="880"
+     height="680"
+     rx="5"
+     fill="#ffffff"
+     stroke="#d0d0d0"
+     stroke-width="1"
+     id="rect2" />
   <!-- Window Title Bar -->
-  <rect x="10" y="10" width="880" height="32" rx="5" fill="#e74c3c"/>
-  <text x="30" y="32" font-family="Arial" font-size="14" fill="white" font-weight="bold">Reddcoin Core - ReddID User Dashboard</text>
-  
+  <rect
+     x="10"
+     y="10"
+     width="880"
+     height="32"
+     rx="5"
+     fill="#e74c3c"
+     id="rect3" />
+  <text
+     x="30"
+     y="32"
+     font-family="Arial"
+     font-size="14"
+     fill="white"
+     font-weight="bold"
+     id="text3">Reddcoin Core - ReddID User Dashboard</text>
   <!-- Window Controls -->
-  <circle cx="860" cy="26" r="8" fill="#ffffff" opacity="0.8"/>
-  <circle cx="835" cy="26" r="8" fill="#ffffff" opacity="0.8"/>
-  <circle cx="810" cy="26" r="8" fill="#ffffff" opacity="0.8"/>
-  
+  <circle
+     cx="860"
+     cy="26"
+     r="8"
+     fill="#ffffff"
+     opacity="0.8"
+     id="circle3" />
+  <circle
+     cx="835"
+     cy="26"
+     r="8"
+     fill="#ffffff"
+     opacity="0.8"
+     id="circle4" />
+  <circle
+     cx="810"
+     cy="26"
+     r="8"
+     fill="#ffffff"
+     opacity="0.8"
+     id="circle5" />
   <!-- Left Navigation Menu -->
-  <rect x="10" y="42" width="200" height="648" fill="#f8f8f8" stroke="#e0e0e0" stroke-width="1"/>
-  
+  <rect
+     x="10"
+     y="42"
+     width="200"
+     height="648"
+     fill="#f8f8f8"
+     stroke="#e0e0e0"
+     stroke-width="1"
+     id="rect5" />
   <!-- Navigation Menu Items -->
-  <rect x="10" y="42" width="200" height="45" fill="#e74c3c"/>
-  <text x="25" y="70" font-family="Arial" font-size="14" fill="white">Dashboard</text>
-  
-  <rect x="10" y="87" width="200" height="45" fill="#f8f8f8"/>
-  <text x="25" y="115" font-family="Arial" font-size="14" fill="#333333">Profile Manager</text>
-  
-  <rect x="10" y="132" width="200" height="45" fill="#f8f8f8"/>
-  <text x="25" y="160" font-family="Arial" font-size="14" fill="#333333">Auction Browser</text>
-  
-  <rect x="10" y="177" width="200" height="45" fill="#f8f8f8"/>
-  <text x="25" y="205" font-family="Arial" font-size="14" fill="#333333">My Bids</text>
-  
-  <rect x="10" y="222" width="200" height="45" fill="#f8f8f8"/>
-  <text x="25" y="250" font-family="Arial" font-size="14" fill="#333333">My Connections</text>
-  
-  <rect x="10" y="267" width="200" height="45" fill="#f8f8f8"/>
-  <text x="25" y="295" font-family="Arial" font-size="14" fill="#333333">Notifications</text>
-  
-  <rect x="10" y="312" width="200" height="45" fill="#f8f8f8"/>
-  <text x="25" y="340" font-family="Arial" font-size="14" fill="#333333">Settings</text>
-  
+  <rect
+     x="10"
+     y="42"
+     width="200"
+     height="45"
+     fill="#e74c3c"
+     id="rect6" />
+  <text
+     x="25"
+     y="70"
+     font-family="Arial"
+     font-size="14"
+     fill="white"
+     id="text6">Dashboard</text>
+  <rect
+     x="10"
+     y="87"
+     width="200"
+     height="45"
+     fill="#f8f8f8"
+     id="rect7" />
+  <text
+     x="25"
+     y="115"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text7">Profile Manager</text>
+  <rect
+     x="10"
+     y="132"
+     width="200"
+     height="45"
+     fill="#f8f8f8"
+     id="rect8" />
+  <text
+     x="25"
+     y="160"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text8">Auction Browser</text>
+  <rect
+     x="10"
+     y="177"
+     width="200"
+     height="45"
+     fill="#f8f8f8"
+     id="rect9" />
+  <text
+     x="25"
+     y="205"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text9">My Bids</text>
+  <rect
+     x="10"
+     y="222"
+     width="200"
+     height="45"
+     fill="#f8f8f8"
+     id="rect10" />
+  <text
+     x="25"
+     y="250"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text10">My Connections</text>
+  <rect
+     x="10"
+     y="267"
+     width="200"
+     height="45"
+     fill="#f8f8f8"
+     id="rect11" />
+  <text
+     x="25"
+     y="295"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text11">Notifications</text>
+  <rect
+     x="10"
+     y="312"
+     width="200"
+     height="45"
+     fill="#f8f8f8"
+     id="rect12" />
+  <text
+     x="25"
+     y="340"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text12">Settings</text>
   <!-- Main Content Area -->
-  <rect x="210" y="42" width="680" height="648" fill="#ffffff"/>
-  
+  <rect
+     x="210"
+     y="42"
+     width="680"
+     height="648"
+     fill="#ffffff"
+     id="rect13" />
   <!-- User Overview Section -->
-  <rect x="230" y="62" width="640" height="120" rx="5" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
-  
+  <rect
+     x="230"
+     y="62"
+     width="640"
+     height="120"
+     rx="5"
+     fill="#ffffff"
+     stroke="#e0e0e0"
+     stroke-width="1"
+     id="rect14" />
   <!-- User Avatar -->
-  <circle cx="290" cy="122" r="40" fill="#e0e0e0" stroke="#d0d0d0" stroke-width="1"/>
-  <text x="290" y="132" font-family="Arial" font-size="30" fill="#888888" text-anchor="middle">AK</text>
-  
+  <circle
+     cx="290"
+     cy="122"
+     r="40"
+     fill="#e0e0e0"
+     stroke="#d0d0d0"
+     stroke-width="1"
+     id="circle14" />
+  <text
+     x="290"
+     y="132"
+     font-family="Arial"
+     font-size="30"
+     fill="#888888"
+     text-anchor="middle"
+     id="text14">AK</text>
   <!-- User Info -->
-  <text x="350" y="95" font-family="Arial" font-size="20" fill="#333333" font-weight="bold">Alice Kensington</text>
-  <text x="350" y="120" font-family="Arial" font-size="14" fill="#666666">@alice_reddcoin</text>
-  
+  <text
+     x="350"
+     y="95"
+     font-family="Arial"
+     font-size="20"
+     fill="#333333"
+     font-weight="bold"
+     id="text15">Alice Kensington</text>
+  <text
+     x="350"
+     y="120"
+     font-family="Arial"
+     font-size="14"
+     fill="#666666"
+     id="text16">@alice_reddcoin</text>
   <!-- User Stats -->
-  <rect x="350" y="130" width="100" height="40" fill="#ffffff"/>
-  <text x="350" y="150" font-family="Arial" font-size="12" fill="#888888">User IDs</text>
-  <text x="380" y="170" font-family="Arial" font-size="16" fill="#333333" font-weight="bold">5</text>
-  
-  <rect x="450" y="130" width="100" height="40" fill="#ffffff"/>
-  <text x="450" y="150" font-family="Arial" font-size="12" fill="#888888">Connections</text>
-  <text x="480" y="170" font-family="Arial" font-size="16" fill="#333333" font-weight="bold">38</text>
-  
-  <rect x="550" y="130" width="100" height="40" fill="#ffffff"/>
-  <text x="550" y="150" font-family="Arial" font-size="12" fill="#888888">Active Bids</text>
-  <text x="580" y="170" font-family="Arial" font-size="16" fill="#333333" font-weight="bold">2</text>
-  
+  <rect
+     x="350"
+     y="130"
+     width="100"
+     height="40"
+     fill="#ffffff"
+     id="rect16" />
+  <text
+     x="350"
+     y="150"
+     font-family="Arial"
+     font-size="12"
+     fill="#888888"
+     id="text17">User IDs</text>
+  <text
+     x="380"
+     y="170"
+     font-family="Arial"
+     font-size="16"
+     fill="#333333"
+     font-weight="bold"
+     id="text18">5</text>
+  <rect
+     x="450"
+     y="130"
+     width="100"
+     height="40"
+     fill="#ffffff"
+     id="rect18" />
+  <text
+     x="450"
+     y="150"
+     font-family="Arial"
+     font-size="12"
+     fill="#888888"
+     id="text19">Connections</text>
+  <text
+     x="480"
+     y="170"
+     font-family="Arial"
+     font-size="16"
+     fill="#333333"
+     font-weight="bold"
+     id="text20">38</text>
+  <rect
+     x="550"
+     y="130"
+     width="100"
+     height="40"
+     fill="#ffffff"
+     id="rect20" />
+  <text
+     x="550"
+     y="150"
+     font-family="Arial"
+     font-size="12"
+     fill="#888888"
+     id="text21">Active Bids</text>
+  <text
+     x="580"
+     y="170"
+     font-family="Arial"
+     font-size="16"
+     fill="#333333"
+     font-weight="bold"
+     id="text22">2</text>
   <!-- Reputation Badge -->
-  <circle cx="760" cy="122" r="40" fill="#e74c3c"/>
-  <text x="760" y="132" font-family="Arial" font-size="22" fill="white" text-anchor="middle" font-weight="bold">78</text>
-  <text x="760" y="75" font-family="Arial" font-size="12" fill="#333333" text-anchor="middle">Reputation</text>
-  
+  <circle
+     cx="760"
+     cy="122"
+     r="40"
+     fill="#e74c3c"
+     id="circle22" />
+  <text
+     x="760"
+     y="132"
+     font-family="Arial"
+     font-size="22"
+     fill="white"
+     text-anchor="middle"
+     font-weight="bold"
+     id="text23">78</text>
+  <text
+     x="760"
+     y="75"
+     font-family="Arial"
+     font-size="12"
+     fill="#333333"
+     text-anchor="middle"
+     id="text24">Reputation</text>
   <!-- My Resources Section -->
-  <text x="230" y="210" font-family="Arial" font-size="18" fill="#333333" font-weight="bold">My Resources</text>
-  
+  <text
+     x="230"
+     y="210"
+     font-family="Arial"
+     font-size="18"
+     fill="#333333"
+     font-weight="bold"
+     id="text25">My Resources</text>
   <!-- Resource Cards -->
   <!-- Namespace Card -->
-  <rect x="230" y="225" width="200" height="130" rx="5" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
-  <rect x="230" y="225" width="200" height="35" rx="5" fill="#f9f9f9" stroke="#e0e0e0" stroke-width="1"/>
-  <text x="240" y="247" font-family="Arial" font-size="14" fill="#333333" font-weight="bold">Namespaces</text>
-  
-  <text x="240" y="280" font-family="Arial" font-size="14" fill="#888888">Total Owned:</text>
-  <text x="330" y="280" font-family="Arial" font-size="14" fill="#333333">1</text>
-  
-  <text x="240" y="305" font-family="Arial" font-size="14" fill="#888888">Next Renewal:</text>
-  <text x="330" y="305" font-family="Arial" font-size="14" fill="#333333">42 days</text>
-  
-  <rect x="240" y="320" width="80" height="25" rx="3" fill="#e74c3c"/>
-  <text x="280" y="337" font-family="Arial" font-size="12" fill="white" text-anchor="middle">Manage</text>
-  
+  <rect
+     x="230"
+     y="225"
+     width="200"
+     height="130"
+     rx="5"
+     fill="#ffffff"
+     stroke="#e0e0e0"
+     stroke-width="1"
+     id="rect25" />
+  <rect
+     x="230"
+     y="225"
+     width="200"
+     height="35"
+     rx="5"
+     fill="#f9f9f9"
+     stroke="#e0e0e0"
+     stroke-width="1"
+     id="rect26" />
+  <text
+     x="240"
+     y="247"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     font-weight="bold"
+     id="text26">Namespaces</text>
+  <text
+     x="240"
+     y="280"
+     font-family="Arial"
+     font-size="14"
+     fill="#888888"
+     id="text27">Total Owned:</text>
+  <text
+     x="330"
+     y="280"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text28">1</text>
+  <text
+     x="240"
+     y="305"
+     font-family="Arial"
+     font-size="14"
+     fill="#888888"
+     id="text29">Next Renewal:</text>
+  <text
+     x="330"
+     y="305"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text30">42 days</text>
+  <rect
+     x="240"
+     y="320"
+     width="80"
+     height="25"
+     rx="3"
+     fill="#e74c3c"
+     id="rect30" />
+  <text
+     x="280"
+     y="337"
+     font-family="Arial"
+     font-size="12"
+     fill="white"
+     text-anchor="middle"
+     id="text31">Manage</text>
   <!-- User IDs Card -->
-  <rect x="450" y="225" width="200" height="130" rx="5" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
-  <rect x="450" y="225" width="200" height="35" rx="5" fill="#f9f9f9" stroke="#e0e0e0" stroke-width="1"/>
-  <text x="460" y="247" font-family="Arial" font-size="14" fill="#333333" font-weight="bold">User IDs</text>
-  
-  <text x="460" y="280" font-family="Arial" font-size="14" fill="#888888">Total Owned:</text>
-  <text x="550" y="280" font-family="Arial" font-size="14" fill="#333333">5</text>
-  
-  <text x="460" y="305" font-family="Arial" font-size="14" fill="#888888">Expiring Soon:</text>
-  <text x="550" y="305" font-family="Arial" font-size="14" fill="#333333">1</text>
-  
-  <rect x="460" y="320" width="80" height="25" rx="3" fill="#e74c3c"/>
-  <text x="500" y="337" font-family="Arial" font-size="12" fill="white" text-anchor="middle">Manage</text>
-  
+  <rect
+     x="450"
+     y="225"
+     width="200"
+     height="130"
+     rx="5"
+     fill="#ffffff"
+     stroke="#e0e0e0"
+     stroke-width="1"
+     id="rect31" />
+  <rect
+     x="450"
+     y="225"
+     width="200"
+     height="35"
+     rx="5"
+     fill="#f9f9f9"
+     stroke="#e0e0e0"
+     stroke-width="1"
+     id="rect32" />
+  <text
+     x="460"
+     y="247"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     font-weight="bold"
+     id="text32">User IDs</text>
+  <text
+     x="460"
+     y="280"
+     font-family="Arial"
+     font-size="14"
+     fill="#888888"
+     id="text33">Total Owned:</text>
+  <text
+     x="550"
+     y="280"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text34">5</text>
+  <text
+     x="460"
+     y="305"
+     font-family="Arial"
+     font-size="14"
+     fill="#888888"
+     id="text35">Expiring Soon:</text>
+  <text
+     x="550"
+     y="305"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text36">1</text>
+  <rect
+     x="460"
+     y="320"
+     width="80"
+     height="25"
+     rx="3"
+     fill="#e74c3c"
+     id="rect36" />
+  <text
+     x="500"
+     y="337"
+     font-family="Arial"
+     font-size="12"
+     fill="white"
+     text-anchor="middle"
+     id="text37">Manage</text>
   <!-- ReddIDs Card -->
-  <rect x="670" y="225" width="200" height="130" rx="5" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
-  <rect x="670" y="225" width="200" height="35" rx="5" fill="#f9f9f9" stroke="#e0e0e0" stroke-width="1"/>
-  <text x="680" y="247" font-family="Arial" font-size="14" fill="#333333" font-weight="bold">ReddIDs</text>
-  
-  <text x="680" y="280" font-family="Arial" font-size="14" fill="#888888">Active Profile:</text>
-  <text x="770" y="280" font-family="Arial" font-size="14" fill="#333333">1</text>
-  
-  <text x="680" y="305" font-family="Arial" font-size="14" fill="#888888">Verification:</text>
-  <text x="770" y="305" font-family="Arial" font-size="14" fill="#333333">Community</text>
-  
-  <rect x="680" y="320" width="80" height="25" rx="3" fill="#e74c3c"/>
-  <text x="720" y="337" font-family="Arial" font-size="12" fill="white" text-anchor="middle">Profile</text>
-  
+  <rect
+     x="670"
+     y="225"
+     width="200"
+     height="130"
+     rx="5"
+     fill="#ffffff"
+     stroke="#e0e0e0"
+     stroke-width="1"
+     id="rect37" />
+  <rect
+     x="670"
+     y="225"
+     width="200"
+     height="35"
+     rx="5"
+     fill="#f9f9f9"
+     stroke="#e0e0e0"
+     stroke-width="1"
+     id="rect38" />
+  <text
+     x="680"
+     y="247"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     font-weight="bold"
+     id="text38">ReddIDs</text>
+  <text
+     x="680"
+     y="280"
+     font-family="Arial"
+     font-size="14"
+     fill="#888888"
+     id="text39">Active Profile:</text>
+  <text
+     x="770"
+     y="280"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text40">1</text>
+  <text
+     x="680"
+     y="305"
+     font-family="Arial"
+     font-size="14"
+     fill="#888888"
+     id="text41">Verification:</text>
+  <text
+     x="770"
+     y="305"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text42">Community</text>
+  <rect
+     x="680"
+     y="320"
+     width="80"
+     height="25"
+     rx="3"
+     fill="#e74c3c"
+     id="rect42" />
+  <text
+     x="720"
+     y="337"
+     font-family="Arial"
+     font-size="12"
+     fill="white"
+     text-anchor="middle"
+     id="text43">Profile</text>
   <!-- Active Auctions Section -->
-  <text x="230" y="385" font-family="Arial" font-size="18" fill="#333333" font-weight="bold">Active Auctions & Bids</text>
-  
+  <text
+     x="230"
+     y="385"
+     font-family="Arial"
+     font-size="18px"
+     fill="#333333"
+     font-weight="bold"
+     id="text44">Active Auctions &amp; Bids</text>
   <!-- Auctions Table -->
-  <rect x="230" y="400" width="640" height="35" rx="5" fill="#f5f5f5" stroke="#e0e0e0" stroke-width="1"/>
-  <text x="245" y="422" font-family="Arial" font-size="14" fill="#333333" font-weight="bold">Type</text>
-  <text x="350" y="422" font-family="Arial" font-size="14" fill="#333333" font-weight="bold">Name</text>
-  <text x="470" y="422" font-family="Arial" font-size="14" fill="#333333" font-weight="bold">Current Bid</text>
-  <text x="600" y="422" font-family="Arial" font-size="14" fill="#333333" font-weight="bold">Time Remaining</text>
-  <text x="750" y="422" font-family="Arial" font-size="14" fill="#333333" font-weight="bold">Status</text>
-  
+  <rect
+     x="230"
+     y="400"
+     width="640"
+     height="35"
+     rx="5"
+     fill="#f5f5f5"
+     stroke="#e0e0e0"
+     stroke-width="1"
+     id="rect44" />
+  <text
+     x="245"
+     y="422"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     font-weight="bold"
+     id="text45">Type</text>
+  <text
+     x="350"
+     y="422"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     font-weight="bold"
+     id="text46">Name</text>
+  <text
+     x="470"
+     y="422"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     font-weight="bold"
+     id="text47">Current Bid</text>
+  <text
+     x="600"
+     y="422"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     font-weight="bold"
+     id="text48">Time Remaining</text>
+  <text
+     x="750"
+     y="422"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     font-weight="bold"
+     id="text49">Status</text>
   <!-- Row 1 -->
-  <rect x="230" y="435" width="640" height="40" fill="white" stroke="#e0e0e0" stroke-width="1"/>
-  <text x="245" y="457" font-family="Arial" font-size="14" fill="#333333">User ID</text>
-  <text x="350" y="457" font-family="Arial" font-size="14" fill="#333333">premium.finance</text>
-  <text x="470" y="457" font-family="Arial" font-size="14" fill="#333333">15,000 RDD</text>
-  <text x="600" y="457" font-family="Arial" font-size="14" fill="#333333">1 day 4 hours</text>
-  <rect x="750" y="442" width="100" height="25" rx="10" fill="#ffe6cc" stroke="#ffd4aa" stroke-width="1"/>
-  <text x="800" y="457" font-family="Arial" font-size="12" fill="#cc6600" text-anchor="middle">Highest Bidder</text>
-  
+  <rect
+     x="230"
+     y="435"
+     width="640"
+     height="40"
+     fill="white"
+     stroke="#e0e0e0"
+     stroke-width="1"
+     id="rect49" />
+  <text
+     x="245"
+     y="457"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text50">User ID</text>
+  <text
+     x="350"
+     y="457"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text51">premium.finance</text>
+  <text
+     x="470"
+     y="457"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text52">15,000 RDD</text>
+  <text
+     x="600"
+     y="457"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text53">1 day 4 hours</text>
+  <rect
+     x="750"
+     y="442"
+     width="100"
+     height="25"
+     rx="10"
+     fill="#ffe6cc"
+     stroke="#ffd4aa"
+     stroke-width="1"
+     id="rect53" />
+  <text
+     x="800"
+     y="457"
+     font-family="Arial"
+     font-size="12"
+     fill="#cc6600"
+     text-anchor="middle"
+     id="text54">Highest Bidder</text>
   <!-- Row 2 -->
-  <rect x="230" y="475" width="640" height="40" fill="white" stroke="#e0e0e0" stroke-width="1"/>
-  <text x="245" y="497" font-family="Arial" font-size="14" fill="#333333">ReddID</text>
-  <text x="350" y="497" font-family="Arial" font-size="14" fill="#333333">elite_trader</text>
-  <text x="470" y="497" font-family="Arial" font-size="14" fill="#333333">25,000 RDD</text>
-  <text x="600" y="497" font-family="Arial" font-size="14" fill="#333333">12 hours 37 min</text>
-  <rect x="750" y="482" width="100" height="25" rx="10" fill="#e6f2ff" stroke="#b3d9ff" stroke-width="1"/>
-  <text x="800" y="497" font-family="Arial" font-size="12" fill="#0066cc" text-anchor="middle">Outbid</text>
-  
+  <rect
+     x="230"
+     y="475"
+     width="640"
+     height="40"
+     fill="white"
+     stroke="#e0e0e0"
+     stroke-width="1"
+     id="rect54" />
+  <text
+     x="245"
+     y="497"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text55">ReddID</text>
+  <text
+     x="350"
+     y="497"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text56">elite_trader</text>
+  <text
+     x="470"
+     y="497"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text57">25,000 RDD</text>
+  <text
+     x="600"
+     y="497"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text58">12 hours 37 min</text>
+  <rect
+     x="750"
+     y="482"
+     width="100"
+     height="25"
+     rx="10"
+     fill="#e6f2ff"
+     stroke="#b3d9ff"
+     stroke-width="1"
+     id="rect58" />
+  <text
+     x="800"
+     y="497"
+     font-family="Arial"
+     font-size="12"
+     fill="#0066cc"
+     text-anchor="middle"
+     id="text59">Outbid</text>
   <!-- Row 3 -->
-  <rect x="230" y="515" width="640" height="40" fill="white" stroke="#e0e0e0" stroke-width="1"/>
-  <text x="245" y="537" font-family="Arial" font-size="14" fill="#333333">Namespace</text>
-  <text x="350" y="537" font-family="Arial" font-size="14" fill="#333333">trade</text>
-  <text x="470" y="537" font-family="Arial" font-size="14" fill="#333333">45,500 RDD</text>
-  <text x="600" y="537" font-family="Arial" font-size="14" fill="#333333">4 days 12 hours</text>
-  <rect x="750" y="522" width="100" height="25" rx="10" fill="#ffe6e6" stroke="#ffb3b3" stroke-width="1"/>
-  <text x="800" y="537" font-family="Arial" font-size="12" fill="#cc0000" text-anchor="middle">Watching</text>
-  
+  <rect
+     x="230"
+     y="515"
+     width="640"
+     height="40"
+     fill="white"
+     stroke="#e0e0e0"
+     stroke-width="1"
+     id="rect59" />
+  <text
+     x="245"
+     y="537"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text60">Namespace</text>
+  <text
+     x="350"
+     y="537"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text61">trade</text>
+  <text
+     x="470"
+     y="537"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text62">45,500 RDD</text>
+  <text
+     x="600"
+     y="537"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text63">4 days 12 hours</text>
+  <rect
+     x="750"
+     y="522"
+     width="100"
+     height="25"
+     rx="10"
+     fill="#ffe6e6"
+     stroke="#ffb3b3"
+     stroke-width="1"
+     id="rect63" />
+  <text
+     x="800"
+     y="537"
+     font-family="Arial"
+     font-size="12"
+     fill="#cc0000"
+     text-anchor="middle"
+     id="text64">Watching</text>
   <!-- Find More Auctions Button -->
-  <rect x="230" y="565" width="180" height="35" rx="5" fill="#e74c3c"/>
-  <text x="320" y="587" font-family="Arial" font-size="14" fill="white" text-anchor="middle">Find More Auctions</text>
-  
+  <rect
+     x="230"
+     y="565"
+     width="180"
+     height="35"
+     rx="5"
+     fill="#e74c3c"
+     id="rect64" />
+  <text
+     x="320"
+     y="587"
+     font-family="Arial"
+     font-size="14"
+     fill="white"
+     text-anchor="middle"
+     id="text65">Find More Auctions</text>
   <!-- Notifications Section -->
-  <text x="230" y="630" font-family="Arial" font-size="18" fill="#333333" font-weight="bold">Notifications</text>
-  
+  <text
+     x="230"
+     y="630"
+     font-family="Arial"
+     font-size="18"
+     fill="#333333"
+     font-weight="bold"
+     id="text66">Notifications</text>
   <!-- Notifications Panel -->
-  <rect x="230" y="645" width="640" height="40" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
-  <circle cx="250" cy="665" r="8" fill="#e74c3c"/>
-  <text x="270" y="670" font-family="Arial" font-size="14" fill="#333333">Your bid on premium.finance has been confirmed (15 min ago)</text>
-  
+  <rect
+     x="230"
+     y="645"
+     width="640"
+     height="40"
+     fill="#ffffff"
+     stroke="#e0e0e0"
+     stroke-width="1"
+     id="rect66" />
+  <circle
+     cx="250"
+     cy="665"
+     r="8"
+     fill="#e74c3c"
+     id="circle66" />
+  <text
+     x="270"
+     y="670"
+     font-family="Arial"
+     font-size="14"
+     fill="#333333"
+     id="text67">Your bid on premium.finance has been confirmed (15 min ago)</text>
   <!-- Second Notification -->
-  <rect x="230" y="685" width="640" height="40" fill="#ffffff" stroke="#e0e0e0" stroke-width="1" opacity="0.8"/>
-  <circle cx="250" cy="705" r="8" fill="#e0e0e0"/>
-  <text x="270" y="710" font-family="Arial" font-size="14" fill="#666666">Auction ended: social.redd awarded to bob.redd (2 hours ago)</text>
-  
+  <rect
+     x="230"
+     y="685"
+     width="640"
+     height="40"
+     fill="#ffffff"
+     stroke="#e0e0e0"
+     stroke-width="1"
+     opacity="0.8"
+     id="rect67" />
+  <circle
+     cx="250"
+     cy="705"
+     r="8"
+     fill="#e0e0e0"
+     id="circle67" />
+  <text
+     x="270"
+     y="710"
+     font-family="Arial"
+     font-size="14"
+     fill="#666666"
+     id="text68">Auction ended: social.redd awarded to bob.redd (2 hours ago)</text>
   <!-- Status Bar -->
-  <rect x="10" y="690" width="880" height="20" fill="#f8f8f8"/>
-  <text x="20" y="704" font-family="Arial" font-size="12" fill="#666666">Connected to 8 peers | Staking: Active | Last block: #3,465,890 | Wallet: 25,432.45 RDD available</text>
+  <rect
+     x="10"
+     y="690"
+     width="880"
+     height="20"
+     fill="#f8f8f8"
+     id="rect68" />
+  <text
+     x="20"
+     y="704"
+     font-family="Arial"
+     font-size="12"
+     fill="#666666"
+     id="text69">Connected to 8 peers | Staking: Active | Last block: #3,465,890 | Wallet: 25,432.45 RDD available</text>
 </svg>
