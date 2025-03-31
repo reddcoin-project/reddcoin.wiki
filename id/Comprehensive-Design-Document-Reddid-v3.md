@@ -929,7 +929,7 @@ Key elements include:
 
 #### 9.3.1 User Dashboard
 
-![User Dashboard](./images/reddid-user-dashboard-complete.svg)
+![User Dashboard](./images/userid-dashboard-mockup.svg)
 
 Key features include:
 - Organization of owned resources by type (namespaces, user IDs, ReddIDs)
@@ -964,7 +964,9 @@ Key features include:
 ### 9.4 Mobile Experience
 
 ![Mobile Interface Concepts](mobile_concepts.png)
+
 TBD
+
 Key aspects include:
 - Simplified profile view and editing
 - QR code for easy identity sharing
@@ -1216,7 +1218,7 @@ The system exposes a comprehensive API:
 - [User ID Auction Browser Interface](./images/userid-browser-mockup.svg)
 - [ReddID Auction Browser Interface](reddid_browser.png) TBD
 - [Bid Placement Interface](./images/bid-interface-mockup.svg)
-- [User Dashboard](./images/user-dashboard-mockup.svg)
+- [User Dashboard](./images/userid-dashboard-mockup.svg)
 - [Identity Profile Manager](./images/reddid-profile-mockup.svg)
 - [Social Dashboard](./images/reddid-social-mockup.svg)
 - [Mobile Interface Concepts](mobile_concepts.png) TBD
