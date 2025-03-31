@@ -881,7 +881,7 @@ The system implements multiple anti-squatting mechanisms across all tiers:
 
 #### 9.1.1 Namespace Auction Browser
 
-![Namespace Auction Browser Interface](namespace_browser.png)
+![Namespace Auction Browser Interface](./images/namespace-browser-mockup.svg)
 
 Key features include:
 - Filtering by namespace status and characteristics
@@ -891,7 +891,7 @@ Key features include:
 
 #### 9.1.2 User ID Auction Browser
 
-![User ID Auction Browser Interface](auction_browser.png)
+![User ID Auction Browser Interface](./images/userid-browser-mockup.svg)
 
 Key features include:
 - Primary organization by namespace
@@ -903,7 +903,7 @@ Key features include:
 #### 9.1.3 ReddID Auction Browser
 
 ![ReddID Auction Browser Interface](reddid_browser.png)
-
+TDB
 Key features include:
 - Categorization by ID type and characteristics
 - Visual indicators for verification-ready IDs
@@ -915,7 +915,7 @@ Key features include:
 
 #### 9.2.1 Bid Placement Interface
 
-![Bid Placement Interface](bid_interface.png)
+![Bid Placement Interface](./images/bid-interface-mockup.svg)
 
 Key elements include:
 - Clear auction information and status
@@ -929,7 +929,7 @@ Key elements include:
 
 #### 9.3.1 User Dashboard
 
-![User Dashboard](user_dashboard.png)
+![User Dashboard](./images/reddid-user-dashboard-complete.svg)
 
 Key features include:
 - Organization of owned resources by type (namespaces, user IDs, ReddIDs)
@@ -940,7 +940,7 @@ Key features include:
 
 #### 9.3.2 Identity Profile Manager
 
-![Identity Profile Manager](reddid_profile_manager.png)
+![Identity Profile Manager](./images/reddid-profile-mockup.svg)
 
 Key sections include:
 - Basic profile editor with avatar and bio
@@ -952,7 +952,7 @@ Key sections include:
 
 #### 9.3.3 Social Dashboard
 
-![Social Dashboard](reddid_social_dashboard.png)
+![Social Dashboard](./images/reddid-social-mockup.svg)
 
 Key features include:
 - Connection visualization and management
@@ -964,7 +964,7 @@ Key features include:
 ### 9.4 Mobile Experience
 
 ![Mobile Interface Concepts](mobile_concepts.png)
-
+TBD
 Key aspects include:
 - Simplified profile view and editing
 - QR code for easy identity sharing
@@ -1201,32 +1201,31 @@ The system exposes a comprehensive API:
 
 ### 13.1 Technical Diagrams
 
-- [System Architecture Diagram](system_architecture.png)
-- [Database Entity Relationship Diagram](database_erd.png)
-- [P2P Protocol Message Flow](p2p_message_flow.png)
-- [Auction System Flow Chart](auction_flow.png)
-- [Namespace Integration Diagram](namespace_integration.png)
-- [Reputation Calculation Model](reputation_calculation.png)
-- [Cross-Namespace Resolution Diagram](reddid_resolution.png)
-- [Social Connection Model](social_connection_model.png)
+- [System Architecture Diagram](./images/reddid-architecture-overview.svg)
+- [Database Entity Relationship Diagram](./images/database-erd.svg)
+- [P2P Protocol Message Flow](./images/reddid-p2p-message-flow.svg)
+- [Auction System Flow Chart](./images/reddid-auction-flow.svg)
+- [Namespace Integration Diagram](./images/namespace-integration-diagram.svg)
+- [Reputation Calculation Model](./images/reputation-calculation-model.svg)
+- [Cross-Namespace Resolution Diagram](./images/cross-namespace-resolution-diagram.svg)
+- [Social Connection Model](./images/social-connection-model.svg)
 
 ### 13.2 UI/UX Mockups
 
-- [Namespace Auction Browser Interface](namespace_browser.png)
-- [User ID Auction Browser Interface](auction_browser.png)
-- [ReddID Auction Browser Interface](reddid_browser.png)
-- [Bid Placement Interface](bid_interface.png)
-- [User Dashboard](user_dashboard.png)
-- [Identity Profile Manager](reddid_profile_manager.png)
-- [Social Dashboard](reddid_social_dashboard.png)
-- [Mobile Interface Concepts](mobile_concepts.png)
+- [Namespace Auction Browser Interface](./images/namespace-browser-mockup.svg)
+- [User ID Auction Browser Interface](./images/userid-browser-mockup.svg)
+- [ReddID Auction Browser Interface](reddid_browser.png) TBD
+- [Bid Placement Interface](./images/bid-interface-mockup.svg)
+- [User Dashboard](./images/user-dashboard-mockup.svg)
+- [Identity Profile Manager](./images/reddid-profile-mockup.svg)
+- [Social Dashboard](./images/reddid-social-mockup.svg)
+- [Mobile Interface Concepts](mobile_concepts.png) TBD
 
 ### 13.3 Economic Models
 
-- [Namespace Valuation Analysis](namespace_valuation.pdf)
-- [User ID Price Discovery Simulation](price_simulation.pdf)
-- [ReddID Valuation Analysis](reddid_valuation.pdf)
-- [Revenue Distribution Model](revenue_distribution.pdf)
+- [Namespace Valuation Analysis](./resources/namespace-valuation-analysis.pdf)
+- [User ID Price Discovery Simulation](./resources/price-discovery-simulation.pdf)
+- [Revenue Distribution Model](./resources/revenue-distribution-model.pdf)
 - [Renewal Economics Study](renewal_economics.pdf)
 - [Anti-Squatting Effectiveness Model](anti_squatting_model.pdf)
 - [Reputation Economic Impact Study](reputation_economic_impact.pdf)
