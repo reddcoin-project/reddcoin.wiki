@@ -1,6 +1,5 @@
 
 ## ReddID System
-* [Home](reddcoinHome)
 * [Introduction](ReddID-Introduction)
 * [Economics](ReddID-Economics)
 * [Architecture Overview](ReddID-Architecture-Overview)
