@@ -96,7 +96,7 @@ The system implements a strict hierarchical relationship where:
 ## 2. Core Architecture
 
 ### 2.1 System Components
-![](./images/reddcoin-system-architecture.svg)
+![](./id/images/reddcoin-system-architecture.svg)
 
 The core architecture consists of the following components:
 
@@ -247,7 +247,7 @@ Key state transitions include:
 5. **Settlement**: Highest bidder wins, proceeds distributed, losing bids refunded
 6. **Ownership Period**: Winner receives ownership with renewal requirements
 
-![](./images/reddid-auction-flow.svg)
+![](./id/images/reddid-auction-flow.svg)
 
 ### 3.3 Bidding Rules
 
@@ -881,7 +881,7 @@ The system implements multiple anti-squatting mechanisms across all tiers:
 
 #### 9.1.1 Namespace Auction Browser
 
-![Namespace Auction Browser Interface](./images/namespace-browser-mockup.svg)
+![Namespace Auction Browser Interface](./id/images/namespace-browser-mockup.svg)
 
 Key features include:
 - Filtering by namespace status and characteristics
@@ -891,7 +891,7 @@ Key features include:
 
 #### 9.1.2 User ID Auction Browser
 
-![User ID Auction Browser Interface](./images/userid-browser-mockup.svg)
+![User ID Auction Browser Interface](./id/images/userid-browser-mockup.svg)
 
 Key features include:
 - Primary organization by namespace
@@ -915,7 +915,7 @@ Key features include:
 
 #### 9.2.1 Bid Placement Interface
 
-![Bid Placement Interface](./images/bid-interface-mockup.svg)
+![Bid Placement Interface](./id/images/bid-interface-mockup.svg)
 
 Key elements include:
 - Clear auction information and status
@@ -929,7 +929,7 @@ Key elements include:
 
 #### 9.3.1 User Dashboard
 
-![User Dashboard](./images/userid-dashboard-mockup.svg)
+![User Dashboard](./id/images/userid-dashboard-mockup.svg)
 
 Key features include:
 - Organization of owned resources by type (namespaces, user IDs, ReddIDs)
@@ -940,7 +940,7 @@ Key features include:
 
 #### 9.3.2 Identity Profile Manager
 
-![Identity Profile Manager](./images/reddid-profile-mockup.svg)
+![Identity Profile Manager](./id/images/reddid-profile-mockup.svg)
 
 Key sections include:
 - Basic profile editor with avatar and bio
@@ -952,7 +952,7 @@ Key sections include:
 
 #### 9.3.3 Social Dashboard
 
-![Social Dashboard](./images/reddid-social-mockup.svg)
+![Social Dashboard](./id/images/reddid-social-mockup.svg)
 
 Key features include:
 - Connection visualization and management
@@ -1203,24 +1203,24 @@ The system exposes a comprehensive API:
 
 ### 13.1 Technical Diagrams
 
-- [System Architecture Diagram](./images/reddid-architecture-overview.svg)
-- [Database Entity Relationship Diagram](./images/database-erd.svg)
-- [P2P Protocol Message Flow](./images/reddid-p2p-message-flow.svg)
-- [Auction System Flow Chart](./images/reddid-auction-flow.svg)
-- [Namespace Integration Diagram](./images/namespace-integration-diagram.svg)
-- [Reputation Calculation Model](./images/reputation-calculation-model.svg)
-- [Cross-Namespace Resolution Diagram](./images/cross-namespace-resolution-diagram.svg)
-- [Social Connection Model](./images/social-connection-model.svg)
+- [System Architecture Diagram](./id/images/reddid-architecture-overview.svg)
+- [Database Entity Relationship Diagram](./id/images/database-erd.svg)
+- [P2P Protocol Message Flow](./id/images/reddid-p2p-message-flow.svg)
+- [Auction System Flow Chart](./id/images/reddid-auction-flow.svg)
+- [Namespace Integration Diagram](./id/images/namespace-integration-diagram.svg)
+- [Reputation Calculation Model](./id/images/reputation-calculation-model.svg)
+- [Cross-Namespace Resolution Diagram](./id/images/cross-namespace-resolution-diagram.svg)
+- [Social Connection Model](./id/images/social-connection-model.svg)
 
 ### 13.2 UI/UX Mockups
 
-- [Namespace Auction Browser Interface](./images/namespace-browser-mockup.svg)
-- [User ID Auction Browser Interface](./images/userid-browser-mockup.svg)
+- [Namespace Auction Browser Interface](./id/images/namespace-browser-mockup.svg)
+- [User ID Auction Browser Interface](./id/images/userid-browser-mockup.svg)
 - [ReddID Auction Browser Interface](reddid_browser.png) TBD
-- [Bid Placement Interface](./images/bid-interface-mockup.svg)
-- [User Dashboard](./images/userid-dashboard-mockup.svg)
-- [Identity Profile Manager](./images/reddid-profile-mockup.svg)
-- [Social Dashboard](./images/reddid-social-mockup.svg)
+- [Bid Placement Interface](./id/images/bid-interface-mockup.svg)
+- [User Dashboard](./id/images/userid-dashboard-mockup.svg)
+- [Identity Profile Manager](./id/images/reddid-profile-mockup.svg)
+- [Social Dashboard](./id/images/reddid-social-mockup.svg)
 - [Mobile Interface Concepts](mobile_concepts.png) TBD
 
 ### 13.3 Economic Models

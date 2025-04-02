@@ -44,7 +44,7 @@ The ReddID Auction System extends the existing auction infrastructure with speci
 
 ### 1.1 System Components
 
-![](./images/system-architecture.svg)
+![](./id/images/system-architecture.svg)
 
 The system consists of the following core components:
 

@@ -6,7 +6,7 @@ The User ID Auction System manages the creation and transfer of individual ident
 
 User IDs are second-level identifiers that exist within specific namespaces (e.g., "alice.redd", where "alice" is the user ID within the "redd" namespace). These identifiers are allocated through a competitive auction process, with rules and economic parameters defined by each namespace owner.
 
-![](./images/reddid-auction-flow.svg)
+![](./id/images/reddid-auction-flow.svg)
 
 ## User ID Properties
 

@@ -44,7 +44,7 @@ The Namespace Auction System extends the Reddcoin Core protocol to facilitate th
 
 ### 1.1 System Components
 
-![](./images/system-architecture.svg)
+![](./id/images/system-architecture.svg)
 
 The system consists of the following core components:
 

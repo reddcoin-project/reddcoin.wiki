@@ -43,7 +43,7 @@ The User ID Auction system extends the Reddcoin Core protocol to facilitate the 
 
 ### 1.1 System Components
 
-![](./images/system-architecture.svg)
+![](./id/images/system-architecture.svg)
 
 The system consists of the following core components:
 
@@ -399,7 +399,7 @@ Several mechanisms discourage name squatting, configurable by namespace:
 
 The Namespace auction browser provides a clear view of available namespaces:
 
-![](./images/namespace-auction-screen.svg)
+![](./id/images/namespace-auction-screen.svg)
 
 Key features include:
 - Primary organization by namespace
