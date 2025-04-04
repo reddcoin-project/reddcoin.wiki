@@ -19,7 +19,7 @@ All these components are accessed through an auction-based system, which ensures
 
 The RPC commands are organized into four main categories:
 
-### [Namespace Commands](RPC-Namespace)
+### [Namespace Commands](ReddID-RPC-Documentation#namespace-commands)
 
 Commands for managing namespaces, including:
 - Creating and participating in namespace auctions
@@ -27,20 +27,20 @@ Commands for managing namespaces, including:
 - Configuring namespace parameters
 - Transferring and renewing namespaces
 
-### [User ID Commands](RPC-UserID)
+### [User ID Commands](ReddID-RPC-Documentation#user-id-commands)
 
 Commands for managing user IDs within namespaces, including:
 - Creating and participating in user ID auctions
 - Retrieving user ID information
 - Transferring and renewing user IDs
 
-### [Profile Commands](RPC-Profile)
+### [Profile Commands](ReddID-RPC-Documentation#profile-commands)
 
 Commands for managing social connections between users, including:
 - Creating, updating, and removing connections
 - Retrieving connection information
 
-### [Reputation Commands](RPC-Reputation)
+### [Reputation Commands](ReddID-RPC-Documentation#putation-commands)
 
 Commands for managing user reputation, including:
 - Retrieving reputation information and history
