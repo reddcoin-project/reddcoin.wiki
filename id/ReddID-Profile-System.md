@@ -67,7 +67,7 @@ The ReddID Profile System is implemented through:
 
 ## API Reference
 
-For detailed API information, see the [ReddID Profile API Reference](API-Reference.md#profile-api).
+For detailed API information, see the [ReddID Profile API Reference](Reddid-API-Reference.md#profile-api).
 
 ## RPC Commands
 

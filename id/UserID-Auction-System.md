@@ -58,7 +58,7 @@ The User ID Auction System is implemented through these components:
 
 ## API Reference
 
-For detailed API information, see the [User ID API Reference](API-Reference#user-id-api).
+For detailed API information, see the [User ID API Reference](ReddID-API-Reference#user-id-api).
 
 ## RPC Commands
 

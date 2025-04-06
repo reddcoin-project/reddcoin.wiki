@@ -59,7 +59,7 @@ The Namespace Auction System is implemented through the following core component
 
 ## API Reference
 
-For detailed API information, see the [Namespace API Reference](API-Reference#namespace-api).
+For detailed API information, see the [Namespace API Reference](Reddid-API-Reference#namespace-api).
 
 ## RPC Commands
 
