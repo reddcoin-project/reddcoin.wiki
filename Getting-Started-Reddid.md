@@ -5,10 +5,11 @@
 * [Architecture Overview](ReddID-Architecture-Overview)
 
 ## Design Documents
-* [Comprehensive Design Document Reddid v3](Comprehensive-Design-Document-Reddid-v3)
+* [Comprehensive Design Document Reddid](Comprehensive-Design-Document-Reddid)
 * Obsolete
+  * [Comprehensive Design Document Reddid v3](Comprehensive-Design-Document-Reddid-v3)
   * [Comprehensive Design Document Reddid v2](Comprehensive-Design-Document-Reddid-v2)
-  * [Comprehensive Design Document Reddid](Comprehensive-Design-Document-Reddid)
+  * [Comprehensive Design Document Reddid v1](Comprehensive-Design-Document-Reddid-v1)
   * [Comprehensive Design Document Namespaces](Comprehensive-Design-Document-Namespaces)
 
 ## Namespace System
