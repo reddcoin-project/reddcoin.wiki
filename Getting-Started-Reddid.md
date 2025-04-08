@@ -6,7 +6,7 @@
 
 ## Design Documents
 * [Comprehensive Design Document Reddid](Comprehensive-Design-Document-Reddid)
-* [Technical Architecture Specification](./id/Reddid-Technical-Architecture-Specification.md)
+* [Technical Architecture Specification](Reddid-Technical-Architecture-Specification)
 * Obsolete
   * [Comprehensive Design Document Reddid v3](Comprehensive-Design-Document-Reddid-v3)
   * [Comprehensive Design Document Reddid v2](Comprehensive-Design-Document-Reddid-v2)
