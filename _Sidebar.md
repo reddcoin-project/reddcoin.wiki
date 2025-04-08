@@ -5,11 +5,10 @@
 
 ## Reddid
 Redd Identity & Social Tipping Project 2025
-+ [Home]()
-+ [Comprehensive Design Document](https://github.com/reddcoin-project/reddcoin/wiki/Comprehensive-Design-Document-Reddid)
-+ [Namespace configuration](https://github.com/reddcoin-project/reddcoin/wiki/Namespace-Configuration)
 + [Introduction](https://github.com/reddcoin-project/reddcoin/wiki/Redd-Identity-&-Social-Tipping-Project)
 + [Getting Started](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Getting-Started-Reddid)
++ [Comprehensive Design Document](https://github.com/reddcoin-project/reddcoin/wiki/Comprehensive-Design-Document-Reddid)
++ [Technical Architecture Specification](https://github.com/reddcoin-project/reddcoin/wiki/Reddid-Technical-Architecture-Specification)
 
 ## Reddcoin
 + [Getting Started](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Getting-Started)
