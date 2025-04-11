@@ -14,8 +14,9 @@ Redd Identity & Social Tipping Project 2025
 + [Getting Started](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Getting-Started)
 + [Staking](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Staking)
 + [Encountering Issues](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Encountering-Issues)
-+ [Raspberry Pi](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Raspberry-Pi)
 + [Windows](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Windows)
 + [Reddcoin 4.22.8](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Reddcoin-4.22.8)
 
 
+## Guides
++ [Raspberry Pi Install Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Reddcoin-Install-Guide-Raspberrypi)
