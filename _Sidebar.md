@@ -1,8 +1,5 @@
 + [Home](https://github.com/reddcoin-project/reddcoin-0.22/wiki)
 
-## Meetings
-+ [Redd Team Meetings](https://github.com/reddcoin-project/reddcoin/wiki/ReddCoin-Team-Meetings-%E2%80%90-Public)
-
 ## Reddid
 Redd Identity & Social Tipping Project 2025
 + [Introduction](https://github.com/reddcoin-project/reddcoin/wiki/Redd-Identity-&-Social-Tipping-Project)
@@ -20,3 +17,6 @@ Redd Identity & Social Tipping Project 2025
 
 ## Guides
 + [Raspberry Pi Install Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Reddcoin-Install-Guide-Raspberrypi)
+
+## Meetings
++ [Redd Team Meetings](https://github.com/reddcoin-project/reddcoin/wiki/ReddCoin-Team-Meetings-%E2%80%90-Public)
