@@ -9,8 +9,8 @@
 * [Raspberry Pi Install Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Reddcoin-Install-Guide-Raspberrypi)
 
 ## 💰 Wallet Management
-* [Import Private Key](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Import-Private-Key)
-* [Dump Private Key](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Dump-Private-Key)
+* [Import Private Key](https://github.com/reddcoin-project/reddcoin-0.22/wiki/docs_rpc_importprivkey)
+* [Dump Private Key](https://github.com/reddcoin-project/reddcoin-0.22/wiki/docs_rpc_dumpprivkey)
 * [Staking Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Staking)
 
 ## 🆔 Reddid - Identity & Social Tipping
