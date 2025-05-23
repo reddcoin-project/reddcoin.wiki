@@ -1,22 +1,35 @@
-+ [Home](https://github.com/reddcoin-project/reddcoin-0.22/wiki)
+# Reddcoin Wiki
+🏠 [Home](https://github.com/reddcoin-project/reddcoin-0.22/wiki)
 
+## 🚀 Getting Started
+* [Getting Started with Reddcoin](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Getting-Started)
+* [Windows Install Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Windows)
+* [OSx Install Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/OSx)
+* [Linux Install Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Linux)
+* [Raspberry Pi Install Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Reddcoin-Install-Guide-Raspberrypi)
 
-## Guides
-+ [Raspberry Pi Install Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Reddcoin-Install-Guide-Raspberrypi)
+## 💰 Wallet Management
+* [Import Private Key](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Import-Private-Key)
+* [Dump Private Key](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Dump-Private-Key)
+* [Staking Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Staking)
 
-## Reddid
-Redd Identity & Social Tipping Project 2025
-+ [Introduction](https://github.com/reddcoin-project/reddcoin/wiki/Redd-Identity-&-Social-Tipping-Project)
-+ [Getting Started](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Getting-Started-Reddid)
-+ [Comprehensive Design Document](https://github.com/reddcoin-project/reddcoin/wiki/Comprehensive-Design-Document-Reddid)
-+ [Technical Architecture Specification](https://github.com/reddcoin-project/reddcoin/wiki/Reddid-Technical-Architecture-Specification)
+## 🆔 Reddid - Identity & Social Tipping
+* [Introduction](https://github.com/reddcoin-project/reddcoin/wiki/Redd-Identity-&-Social-Tipping-Project)
+* [Getting Started with Reddid](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Getting-Started-Reddid)
+* [Comprehensive Design Document](https://github.com/reddcoin-project/reddcoin/wiki/Comprehensive-Design-Document-Reddid)
+* [Technical Architecture](https://github.com/reddcoin-project/reddcoin/wiki/Reddid-Technical-Architecture-Specification)
 
-## Reddcoin
-+ [Getting Started](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Getting-Started)
-+ [Staking](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Staking)
-+ [Encountering Issues](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Encountering-Issues)
-+ [Windows](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Windows)
-+ [Reddcoin 4.22.8](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Reddcoin-4.22.8)
+## 📦 Software Releases
+* [Reddcoin 4.22.9](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Reddcoin-4.22.9)
+* [Reddcoin 4.22.8](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Reddcoin-4.22.8)
 
-## Meetings
-+ [Redd Team Meetings](https://github.com/reddcoin-project/reddcoin/wiki/ReddCoin-Team-Meetings-%E2%80%90-Public)
+## 🛠️ Support & Troubleshooting
+* [Encountering Issues](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Encountering-Issues)
+
+## 📅 Community
+* [Redd Team Meetings](https://github.com/reddcoin-project/reddcoin/wiki/ReddCoin-Team-Meetings-%E2%80%90-Public)
+
+## 🔗 External Resources
+* [Official Website](https://reddcoin.com)
+* [Twitter/X](https://x.com/reddcoin)
+* [Telegram](https://t.me/ReddcoinOfficial)
