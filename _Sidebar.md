@@ -3,9 +3,9 @@
 
 ## 🚀 Getting Started
 * [Getting Started with Reddcoin](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Getting-Started)
-* [Windows Install Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Windows)
-* [OSx Install Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/OSx)
-* [Linux Install Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Linux)
+* [Windows Install Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/reddcoin_windows_guide)
+* [OSx Install Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/reddcoin_macos_guide)
+* [Linux Install Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/reddcoin_linux_guide.md)
 * [Raspberry Pi Install Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Reddcoin-Install-Guide-Raspberrypi)
 
 ## 💰 Wallet Management

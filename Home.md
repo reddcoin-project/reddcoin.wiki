@@ -8,9 +8,9 @@ Reddcoin (RDD) is the original social cryptocurrency that makes digital currency
 
 ### 🚀 Getting Started
 - [Getting Started with Reddcoin](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Getting-Started) - Essential information for new users
-- [Windows Setup Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Windows) - Installation and setup on Windows
-- [OSx Setup Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/OSx) - Installation and setup on OSx
-- [Linux Setup Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Linux) - Installation and setup on Linux
+- [Windows Setup Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/reddcoin_windows_guide) - Installation and setup on Windows
+- [OSx Setup Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/reddcoin_macos_guide) - Installation and setup on OSx
+- [Linux Setup Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/reddcoin_linux_guide.md) - Installation and setup on Linux
 - [Raspberry Pi Installation](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Reddcoin-Install-Guide-Raspberrypi) - Run Reddcoin on your Raspberry Pi
 
 ### 💰 Wallet & Staking
