@@ -12,6 +12,7 @@
 * [Import Private Key](https://github.com/reddcoin-project/reddcoin-0.22/wiki/docs_rpc_importprivkey)
 * [Dump Private Key](https://github.com/reddcoin-project/reddcoin-0.22/wiki/docs_rpc_dumpprivkey)
 * [Staking Guide](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Staking)
+* [Migrate from Guarda Wallet](https://github.com/reddcoin-project/reddcoin-0.22/wiki/guide_migrate_guarda)
 
 ## 🆔 Reddid - Identity & Social Tipping
 * [Introduction](https://github.com/reddcoin-project/reddcoin/wiki/Redd-Identity-&-Social-Tipping-Project)
