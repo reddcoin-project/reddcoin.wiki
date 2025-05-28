@@ -18,6 +18,7 @@ Reddcoin (RDD) is the original social cryptocurrency that makes digital currency
 - [Import Private Key](https://github.com/reddcoin-project/reddcoin-0.22/wiki/docs_rpc_importprivkey) - Instructions for importing a private key
 - [Dump Private Key](https://github.com/reddcoin-project/reddcoin-0.22/wiki/docs_rpc_dumpprivkey) - How to extract your private key
 - [Migrate from Guarda Wallet](https://github.com/reddcoin-project/reddcoin-0.22/wiki/guide_migrate_guarda) - Moving your funds from Guarda to Reddcoin
+- [Wallet Forked](https://github.com/reddcoin-project/reddcoin-0.22/wiki/guide_invalidate_fork) - Checking when you are on a wrong fork 
 
 ### 🆔 Reddid - Identity & Social Tipping
 - [Introduction to Reddid](https://github.com/reddcoin-project/reddcoin/wiki/Redd-Identity-&-Social-Tipping-Project) - Learn about Redd Identity & Social Tipping
