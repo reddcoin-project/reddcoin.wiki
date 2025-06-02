@@ -1,4 +1,4 @@
-# Welcome to the Reddcoin Wiki
+# Welcome to Reddcoin
 
 ## About Reddcoin
 
@@ -36,7 +36,7 @@ If you encounter any issues with Reddcoin, please check our [Troubleshooting Gui
 - [Twitter/X](https://x.com/reddcoin)
 - [Telegram](https://t.me/ReddcoinOfficial)
 
-## Contribute to this Wiki
+## Contribute to this Documentation
 
 We welcome contributions from the community to help improve this documentation. To contribute:
 
@@ -44,7 +44,7 @@ We welcome contributions from the community to help improve this documentation. 
 2. Make your changes
 3. Submit a pull request
 
-For more information, join our [community meetings](https://github.com/reddcoin-project/reddcoin/wiki/ReddCoin-Team-Meetings-%E2%80%90-Public) to discuss wiki improvements.
+For more information, join our [community meetings](https://github.com/reddcoin-project/reddcoin/wiki/ReddCoin-Team-Meetings-%E2%80%90-Public) to discuss documentation improvements.
 
 ---
 

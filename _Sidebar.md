@@ -1,4 +1,4 @@
-# Reddcoin Wiki
+# Reddcoin Documentation
 🏠 [Home](https://github.com/reddcoin-project/reddcoin-0.22/wiki)
 
 ## 🚀 Getting Started
