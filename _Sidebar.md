@@ -15,7 +15,7 @@
 * [Migrate from Guarda Wallet](https://github.com/reddcoin-project/reddcoin-0.22/wiki/guide_migrate_guarda)
 * [Wallet Forked](https://github.com/reddcoin-project/reddcoin-0.22/wiki/guide_invalidate_fork)
 
-## Telegram Tipbot
+## 🤖 Telegram Tipbot
 * [Telegram Tipbot](https://github.com/reddcoin-project/reddcoin-0.22/wiki/telegram_tipbot)
 
 ## 🆔 Reddid - Identity & Social Tipping
