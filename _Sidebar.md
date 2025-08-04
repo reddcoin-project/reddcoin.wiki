@@ -18,6 +18,9 @@
 ## 🤖 Telegram Tipbot
 * [Telegram Tipbot](https://github.com/reddcoin-project/reddcoin-0.22/wiki/telegram_tipbot)
 
+## 🔄 Exchanges
+* [Exchanges](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Reddcoin_Exchanges)
+
 ## 🆔 Reddid - Identity & Social Tipping
 * [Introduction](https://github.com/reddcoin-project/reddcoin/wiki/Redd-Identity-&-Social-Tipping-Project)
 * [Getting Started with Reddid](https://github.com/reddcoin-project/reddcoin-0.22/wiki/Getting-Started-Reddid)
