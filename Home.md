@@ -1,8 +1,12 @@
 # Welcome to Reddcoin
 
-## About Reddcoin
+## What is ReddCoin?
 
-Reddcoin (RDD) is the original social cryptocurrency that makes digital currency easy for the general public. Reddcoin achieves this by integrating a digital currency platform seamlessly with major social networks to make the process of sending and receiving money fun and rewarding for everyone.
+ReddCoin (RDD) is a cryptocurrency that operates on its own decentralized blockchain and is designed for social payments, tipping, and micro-transactions. The network enables fast, low-cost value transfers intended for everyday digital interactions.
+
+ReddCoin uses a Proof-of-Stake-Velocity (PoSV) consensus mechanism, which secures the network through staking while encouraging active participation. The blockchain produces blocks at regular intervals and has been operating continuously since its launch in 2014.
+
+The network is community-run and maintained by contributors who support its ongoing operation and development. ReddCoin functions as a payment-focused blockchain optimized for frequent, small-value transactions rather than speculative use.
 
 ## Quick Navigation
 
