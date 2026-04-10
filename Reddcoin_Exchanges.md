@@ -6,7 +6,6 @@ This document lists the currently active cryptocurrency exchanges where Reddcoin
 
 | Exchange | URL | Notes | Details |
 |----------|-----|-------|---------|
-| SLEX | https://slex.io/ | Standard crypto exchange | [More info](#slex) |
 | NonKYC | https://nonkyc.io/ | No KYC requirements | [More info](#nonkyc) |
 | StakeCube | https://stakecube.net/ | Includes staking services | [More info](#stakecube) |
 | FreiExchange | https://freiexchange.com/ | German-based exchange | [More info](#freiexchange) |
