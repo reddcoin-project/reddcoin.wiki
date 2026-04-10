@@ -40,11 +40,6 @@ This document lists the currently active cryptocurrency exchanges where Reddcoin
 
 ## Detailed Exchange Information
 
-### SLEX
-- **Website:** https://slex.io/
-- **Type:** Cryptocurrency Exchange
-- **Description:** Standard cryptocurrency trading platform
-
 ### NonKYC
 - **Website:** https://nonkyc.io/
 - **Type:** Non-KYC Exchange
