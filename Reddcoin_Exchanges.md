@@ -24,11 +24,6 @@ This document lists the currently active cryptocurrency exchanges where Reddcoin
 
 **Important:** The following exchanges are no longer available for trading:
 
-#### TradeOgre - **UNREACHABLE**
-- **Status:** Website not accessible
-- **Situation:** No public communication explaining the current situation
-- **Recommendation:** Avoid attempting to access until official communication is provided
-
 > **Always verify exchange status** before attempting to deposit funds or trade. Exchange situations can change rapidly in the cryptocurrency space.
 
 ---
