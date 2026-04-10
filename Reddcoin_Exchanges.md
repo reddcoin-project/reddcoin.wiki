@@ -24,11 +24,6 @@ This document lists the currently active cryptocurrency exchanges where Reddcoin
 
 **Important:** The following exchanges are no longer available for trading:
 
-#### XeggeX (xeggex.com) - **CLOSED**
-- **Status:** Permanently shut down
-- **Reason:** According to their official statement: *"Due to the hack in February and other recent issues, XeggeX has shut down and filed for insolvency."*
-- **Action Required:** If you had funds on XeggeX, contact their support regarding the insolvency process
-
 #### TradeOgre - **UNREACHABLE**
 - **Status:** Website not accessible
 - **Situation:** No public communication explaining the current situation
